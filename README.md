@@ -2,7 +2,7 @@
 
 Per-item scores behind Tables 3-7 of the manuscript *AeroProc-Bench: ...* (Knowledge-Based Systems,
 submission), the per-line judge verdicts of the frozen precondition gold, the copy baselines, and a
-script that recomputes every table from this folder alone.
+script that recomputes the results the released records support from this folder alone (cells released only as archived aggregates are printed as such).
 
 ## What is here, and what is not
 
@@ -24,7 +24,7 @@ tied to a task number.
 
 | File | Content |
 | --- | --- |
-| `recompute_tables.py` | Recomputes Tables 3-7, the paired differences, the per-item association and the audit counts from this folder (numpy, scipy). |
+| `recompute_tables.py` | Recomputes the results the released records support - the per-item cells of Tables 3-7 and the paired differences, per-item association and audit counts (numpy, scipy); aggregate-only cells are printed as such. |
 | `evaluate_example.py` | A runnable example of the reusable entry point: a fictional procedure (synthetic reference numbers, no manual text) with two answers of the same citation recall, one drifting into the wrong causal branch and dropping a mandated line. `--mine answers.json` scores your own procedure text and answers the same way. |
 | `scoring_rules.py` | The deterministic scoring rules as the evaluation scripts use them: reference extraction, citation recall and precision, causal-branch and attribution scoring, the gold precondition cleaning rule, the judge prompt and verdict parser, the bootstrap interval. Self-contained; no path, endpoint or credential. |
 | `per_item/cef_240.json` | Citation recall per item for the 240-row pool (219 identifiers with gold references), one entry per system. |
@@ -34,7 +34,7 @@ tied to a task number.
 | `per_item/sef_154_lines.json` | The frozen precondition gold (154 lines on 53 items) and the verdict of every judge on each line: the main judge for 33 systems, the V4.1-Flash re-judge, and two second judges on stratified samples. Lines are grouped by item. |
 | `per_item/sef_copy_visibility.json` | Per frozen line: whether its first 60 normalised characters occur verbatim in the prompt the model saw. |
 | `per_item/cef_copy_visibility.json` | Per item of the 240 pool: whether every gold reference occurs in the prompt. |
-| `per_item/table4_scales.json` | Table 4: the 7B column refers to `cef_240.json` (per item); the 0.5B and 1.5B columns carry per-row records for cc, DoLa and bon and stored aggregates for base, few-shot, CAA and ITI. |
+| `per_item/table4_scales.json` | Table 4: the 7B column refers to `cef_240.json` (per item); the 0.5B and 1.5B columns carry per-row records for DoLa and bon and stored aggregates for base, few-shot, CAA, ITI and cc. |
 | `per_item/sft_overlap.json` | Per evaluation item: text similarity to the nearest fine-tuning item and whether a training item has the same gold set; per probe and per pair: whether it appears in the fine-tuning data. |
 | `expert_audit/aggregate_counts.json` | Counts of the blinded audits: judge validation, precondition gold validation, and the citation audit. No audited sentence is included. |
 | `expert_audit/PROTOCOL.md` | What the expert was shown and asked in each audit, and the design of each. |
