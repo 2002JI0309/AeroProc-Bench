@@ -86,6 +86,8 @@ records: the de-overlapped SFT retrain (its Table 3 robustness row reports the a
 and the CLC cells of cc-union and cchyb in Table 7. Each printed value is the mean over that run's stored
 rows, under the convention of its producing script; the stored-summaries of some July runs differ from
 their final checkpoints by up to 0.005 (resumed appends), and the printed values follow the checkpoints.
+`recompute_tables.py` reproduces the results these records support; the cells released only as archived
+summaries (listed above) are printed as such and sit outside its recomputation.
 
 ## Conventions of the rerun cells
 
