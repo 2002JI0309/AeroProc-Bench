@@ -17761,6 +17761,7531 @@
     }
    }
   },
+  "DeepSeek-V4-Pro": {
+   "source_record": "frontier_fill_deepseek-v4-pro_xfa_n300.ckpt.jsonl",
+   "per_pair": {
+    "ab51c6682a900578": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e4a3e8a0f96229e8": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d9705565ad683b41": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "11ec768fef7c8933": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "657931a814e8e25a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1e7d5f61a9a351f6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "75b28a1021a45d41": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8e9d76147508402b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "86f93ced422493ab": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bca97ba7d20df2d7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ebd4f417223a8c2e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a6be2e5e4f6b6656": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "db3e778a4cd7f647": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "37283837e2678c24": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0d5fbf7de74e132a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d9ecc74515ce776e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "31c91d511cf8f2c2": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d1308d3375a153ab": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b43a556defb1b99d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1f243dcb1bd6c8c3": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fa4090f956816be7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6e50ae2490287cbf": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a8a0ef395c83068c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c18195e946cb4576": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "00697f2c5aecd3c7": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "565da507839bb452": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8ae78156f8853322": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "083a0a3192928daf": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f18bbe054d5565a7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a4e70c7f5fddb785": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f7c47f1153005188": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "573fd44385e85c9f": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8e650dbcdb34ed71": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3a743ec9a51fce2b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8a6ce8e1c38575dd": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "981db2fd79be8aea": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a4e572512fb86905": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e027666867e13b4b": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "b9c4e69cdfe0f6f2": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "444e0fa5ac850892": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "55c382f61e9b3c6e": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f37aa2eb45a5a6ce": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7b7a788352717aa8": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7288f480f0399b4a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "957f9320d5a4e217": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7a346601bae2e366": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "16ee3e3e26033771": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0ff2c35d2869abf0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "858c8eceff4e05c3": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "21b2514b721b5e3a": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8ee396bd6cca96f6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "62392d834bcb8df6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0ddae4adfc42037d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e4be851908e977f7": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "6c52e17ac7395a8d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "403905e0108cfdf9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "65e66e7da94ddb32": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "50c9c75c46678a74": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "9b2dbf7d8cc9c11c": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "323a17b95bdad069": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "29f5f575c15d4e07": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9c2fd4b57f00ce65": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d06e2622d8d7899a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e224d1d6d2ca0934": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "253c96e1d3a7bf4b": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "0b9784e775348b5c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0bb185531bc35e05": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a573e65a2a885c72": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8318ad033d0bb5cd": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "48870c316c498ba0": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "e1d482c717d0cdd2": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9295a0bc7de78f77": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9ca6e388cc44fd45": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a46a96d9cf85c46e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "35cfb58005801003": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "71e706ec63d15182": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fb3d0ab534af5117": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f8fcc9a8ebedc0e9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "caa7c882afc58d31": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "03bc1d87f2d841de": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b04fe96ff50556a3": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "272f8d296334b972": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "d6b4c8bc633d492a": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "876a1ff9791bb6bb": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3cb0fb31dc975f50": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6913ccf4aa89d46e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "05a4cb5d925f425c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f765f14d2cc2c789": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "ff54d4508a1dc58f": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "63acda576b2f9717": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1f7758c49288a6f0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5a372c93a5532706": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c484195f519eab4f": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "531378303b4112e0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "20e4dd124db40ee3": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f9ee5eac9f99aded": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7a181f22dbc9e7c0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9654414ee31d8ea7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "95df402bc91b7684": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "baa193ba5ce6d71e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "668603cd75ac2d2d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "96f55bf540d5d987": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "464a75f0a8f5fd00": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3bdf42a2f0c5b79d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2be8bf552c4946a7": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "13cde2eb6f0553f0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f9cfb6f73b4f283b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "040055567d31a352": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d8b19f83e5e81019": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4483f2977cb5c595": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9df5bc2d19bca08d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e416927ca3f36107": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8d2fbd9ca25ec0bf": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ba19ca79e2da8eb6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "88c6137e91a73e3b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5feaf0c87bb7f723": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "aab18c354b88e5ea": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a73a970a776fc218": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "cc22dd2a2270d4e6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2385dd0ce00c01fd": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bdd78f76a99c5451": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a7aceb3dc0d2ce29": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "70acd66c605713b6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "654dfe177c22d4cf": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "93f467c876d473fe": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4cdf0dca937acf4f": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c9b845917789f30e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3761d56fec4505e2": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d8a1fcfb8494f5c6": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "0e18ba9770a8906a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8866f2f3c1d582c1": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c00a3dd5ae91b9f0": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "445959c54627b2a3": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "984f6754095510b2": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b1dd8c3e97fbd0eb": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d7a98870a50f4cdd": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e08965ecc890291d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "718a30813ddc4fa9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c2fa354b45280648": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5be58e797a52a535": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "869872218ed46d34": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "130d4922145e9fd0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6ec639de299c890c": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "4013fef31de96207": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "db9e8a9d7e869202": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d21d409cef7a9bc5": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "beb9a0fbd735437d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a5dc89143bbe1055": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e6dcc2b02e975bf1": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a067dcdc9d7ef860": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "74a545c785e963bb": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "904e65be5fda5605": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c58e658d8940079c": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "245a130cf88386e3": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0ca5edb2f531b467": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d65b3c7dba5bfb63": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7a3db43e89e9d352": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "977c118b2b919925": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c6fb79e51c0e639d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8befbb39ee47dedb": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2e1d4a86dae34026": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2f1b103460179fc6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bb79b09e186b802f": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a44cdc1c54e2ca20": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4b233fd884e0f110": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8cdac51f52725260": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bb48c6f33e43cc01": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "16acedb84a64020c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "23b8a4bb2137f820": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b19e78ea695e0ebb": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3910475037051e63": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0a50dea38cc845eb": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6a539009cfc28452": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c41640f0e0f05332": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "de1df33df5ad7569": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "97370cd3e1a2bd66": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "67bab81b7b7605d6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "af20177ef8282c73": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6f04b5882fdcf407": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5446de27981c87ab": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "e2a7ef0cbe41c4aa": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "596a301e84d72305": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1467685c78dcd4d7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "def5407b098d26bb": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "40a6e7e5fe33736c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a14abb8558843e1b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5ee5dcf78d28920b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "55acb663ed5df05b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6a2fb5e07c6abd4b": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fd57ee9fe677ee3f": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "dcd05744ae3fd387": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a1f347c5f8c6b0a8": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "074c48490939a3e8": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "158ab6d3c437d242": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "abfa480d748c0c2e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5f3082384388c564": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6a781cc1c705d18f": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "cc401663af81f677": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b49141550338ffcd": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ae69931a16da8579": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "def47d78b6358fde": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "37f0e8014518d45e": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a8248ac5a2f2210b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f58edf974fbf9aa7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e8c8f127d292676f": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "58be56d2fb73fe01": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1032e482ecc26fc9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bbeef2a1671ac5ab": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4d3899ad38d59905": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0db53a40e4c6ef96": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fa1548897cd3f4b8": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "43cd9bf9c9b9b204": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "41ff5dfc68229d88": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5777a1f21083e50e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "22cba612bfac7dba": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "15059baa2c1bd90b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3b71710434d6671d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6a8004921114ad4a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "dc13e33e6fab37f9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6cdd1019686fbb4d": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d5e3be86c05eed82": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8690a5f186554a2a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7ea998cfbe53831b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "cfb08d0db0bf671e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8cb779cf5e45c09f": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "46d74529f51064e9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "547429cc83c1d5c3": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2002d0c0119ed97c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bca5c84e6a7fc31e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "746712982bd4723a": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "12e4943794e666d5": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0d16e780098e9ae3": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b2e401d57185653e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1baab58f8a60cc66": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2b1a78f6d9679f48": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e605622dc012b963": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7c335148387ba2d4": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fc58e0aff34bfabf": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "77540486ce70d03c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "67b470b35a40f82d": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "143d949f08015892": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "56cb80a043a8dc53": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0e355946fe2f6e3c": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9eb62b16b6a94c36": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "e0673fb754e2cbf5": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "635032ee88e1e1c1": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "de405def53ec34c7": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bdcdeee422e9e72d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ff0e986a420b7107": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "fde5da36f5cd7b61": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b136145307eabd19": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7ae932f0a9383a37": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0e20daebf2dce7d7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fb1b7cefae296d6a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "931bca52ec17d4e0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6745c89512896a6e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "901efecb94b090dd": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1ce5fe813afd16eb": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c6e3f79fbaffbe20": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9a0d42eae12c50ab": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c89190cf2f717aba": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bbdbc50609af98e0": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "8c24340003db89f9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2029cddbd863dc36": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1c6351092059f837": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "155c0f01747327d0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7088a364f02eb154": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "844083ddc3bd25a8": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "57f51141ec0a2fcc": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3291c5f8ba2901ad": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "31dfd96c4efca56c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "58b0cd41ea5a28fb": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2415cabd2b897010": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e83cd606822dd8cf": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e9612fdcfc546395": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "16f7ae345bef783d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "453df22213cce5c9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2b50450185f6a981": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "52ae60d02f021758": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "87294431337efcca": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e09417c0b758e7da": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "edd7c16a42249466": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7a3299d8e4523dee": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "da93bc58a00e6ada": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f1e3ba6d63ba2708": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ecef00c99ad6be43": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4bf4b8ee6ccd4d0c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "24ddc498d3953242": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7b73baca116c5381": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "513905a54cfeeed2": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4caa94a4a8d26af7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1eef6676c00cd4af": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6a0794dc53046a2b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "93944cc087301f8c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ce0f71361d3f498e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2051cd56309f80d4": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "40cce216e106192c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e89dfeb9aff52f55": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1cd04f13e21b960c": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "26ca19daed1eaf9a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    }
+   }
+  },
+  "GLM-5.2": {
+   "source_record": "frontier_fill_glm-52_xfa_n300.ckpt.jsonl",
+   "per_pair": {
+    "ab51c6682a900578": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e4a3e8a0f96229e8": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d9705565ad683b41": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "11ec768fef7c8933": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "657931a814e8e25a": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1e7d5f61a9a351f6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "75b28a1021a45d41": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8e9d76147508402b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "86f93ced422493ab": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bca97ba7d20df2d7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ebd4f417223a8c2e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a6be2e5e4f6b6656": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "db3e778a4cd7f647": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "37283837e2678c24": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0d5fbf7de74e132a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d9ecc74515ce776e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "31c91d511cf8f2c2": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d1308d3375a153ab": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b43a556defb1b99d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1f243dcb1bd6c8c3": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fa4090f956816be7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6e50ae2490287cbf": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a8a0ef395c83068c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c18195e946cb4576": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "00697f2c5aecd3c7": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "565da507839bb452": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8ae78156f8853322": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "083a0a3192928daf": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f18bbe054d5565a7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a4e70c7f5fddb785": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f7c47f1153005188": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "573fd44385e85c9f": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8e650dbcdb34ed71": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3a743ec9a51fce2b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8a6ce8e1c38575dd": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "981db2fd79be8aea": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a4e572512fb86905": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e027666867e13b4b": {
+     "hit": 0,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "b9c4e69cdfe0f6f2": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "444e0fa5ac850892": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "55c382f61e9b3c6e": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f37aa2eb45a5a6ce": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7b7a788352717aa8": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7288f480f0399b4a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "957f9320d5a4e217": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7a346601bae2e366": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "16ee3e3e26033771": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0ff2c35d2869abf0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "858c8eceff4e05c3": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "21b2514b721b5e3a": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8ee396bd6cca96f6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "62392d834bcb8df6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0ddae4adfc42037d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e4be851908e977f7": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "6c52e17ac7395a8d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "403905e0108cfdf9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "65e66e7da94ddb32": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "50c9c75c46678a74": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "9b2dbf7d8cc9c11c": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "323a17b95bdad069": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "29f5f575c15d4e07": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9c2fd4b57f00ce65": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d06e2622d8d7899a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e224d1d6d2ca0934": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "253c96e1d3a7bf4b": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "0b9784e775348b5c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0bb185531bc35e05": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a573e65a2a885c72": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8318ad033d0bb5cd": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "48870c316c498ba0": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "e1d482c717d0cdd2": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9295a0bc7de78f77": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9ca6e388cc44fd45": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a46a96d9cf85c46e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "35cfb58005801003": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "71e706ec63d15182": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fb3d0ab534af5117": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f8fcc9a8ebedc0e9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "caa7c882afc58d31": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "03bc1d87f2d841de": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b04fe96ff50556a3": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "272f8d296334b972": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "d6b4c8bc633d492a": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "876a1ff9791bb6bb": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3cb0fb31dc975f50": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6913ccf4aa89d46e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "05a4cb5d925f425c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f765f14d2cc2c789": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "ff54d4508a1dc58f": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "63acda576b2f9717": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1f7758c49288a6f0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5a372c93a5532706": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c484195f519eab4f": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "531378303b4112e0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "20e4dd124db40ee3": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f9ee5eac9f99aded": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7a181f22dbc9e7c0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9654414ee31d8ea7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "95df402bc91b7684": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "baa193ba5ce6d71e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "668603cd75ac2d2d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "96f55bf540d5d987": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "464a75f0a8f5fd00": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3bdf42a2f0c5b79d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2be8bf552c4946a7": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "13cde2eb6f0553f0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f9cfb6f73b4f283b": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "040055567d31a352": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d8b19f83e5e81019": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4483f2977cb5c595": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9df5bc2d19bca08d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e416927ca3f36107": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8d2fbd9ca25ec0bf": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ba19ca79e2da8eb6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "88c6137e91a73e3b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5feaf0c87bb7f723": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "aab18c354b88e5ea": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a73a970a776fc218": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "cc22dd2a2270d4e6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2385dd0ce00c01fd": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bdd78f76a99c5451": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a7aceb3dc0d2ce29": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "70acd66c605713b6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "654dfe177c22d4cf": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "93f467c876d473fe": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4cdf0dca937acf4f": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c9b845917789f30e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3761d56fec4505e2": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d8a1fcfb8494f5c6": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "0e18ba9770a8906a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8866f2f3c1d582c1": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c00a3dd5ae91b9f0": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "445959c54627b2a3": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "984f6754095510b2": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b1dd8c3e97fbd0eb": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d7a98870a50f4cdd": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e08965ecc890291d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "718a30813ddc4fa9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c2fa354b45280648": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5be58e797a52a535": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "869872218ed46d34": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "130d4922145e9fd0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6ec639de299c890c": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "4013fef31de96207": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "db9e8a9d7e869202": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d21d409cef7a9bc5": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "beb9a0fbd735437d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a5dc89143bbe1055": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e6dcc2b02e975bf1": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a067dcdc9d7ef860": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "74a545c785e963bb": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "904e65be5fda5605": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c58e658d8940079c": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "245a130cf88386e3": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0ca5edb2f531b467": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d65b3c7dba5bfb63": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7a3db43e89e9d352": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "977c118b2b919925": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c6fb79e51c0e639d": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8befbb39ee47dedb": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2e1d4a86dae34026": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2f1b103460179fc6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bb79b09e186b802f": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a44cdc1c54e2ca20": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4b233fd884e0f110": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8cdac51f52725260": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bb48c6f33e43cc01": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "16acedb84a64020c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "23b8a4bb2137f820": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b19e78ea695e0ebb": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3910475037051e63": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0a50dea38cc845eb": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6a539009cfc28452": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c41640f0e0f05332": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "de1df33df5ad7569": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "97370cd3e1a2bd66": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "67bab81b7b7605d6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "af20177ef8282c73": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6f04b5882fdcf407": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5446de27981c87ab": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "e2a7ef0cbe41c4aa": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "596a301e84d72305": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1467685c78dcd4d7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "def5407b098d26bb": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "40a6e7e5fe33736c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a14abb8558843e1b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5ee5dcf78d28920b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "55acb663ed5df05b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6a2fb5e07c6abd4b": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fd57ee9fe677ee3f": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "dcd05744ae3fd387": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a1f347c5f8c6b0a8": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "074c48490939a3e8": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "158ab6d3c437d242": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "abfa480d748c0c2e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5f3082384388c564": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6a781cc1c705d18f": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "cc401663af81f677": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b49141550338ffcd": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ae69931a16da8579": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "def47d78b6358fde": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "37f0e8014518d45e": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a8248ac5a2f2210b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f58edf974fbf9aa7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e8c8f127d292676f": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "58be56d2fb73fe01": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1032e482ecc26fc9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bbeef2a1671ac5ab": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4d3899ad38d59905": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0db53a40e4c6ef96": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fa1548897cd3f4b8": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "43cd9bf9c9b9b204": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "41ff5dfc68229d88": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5777a1f21083e50e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "22cba612bfac7dba": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "15059baa2c1bd90b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3b71710434d6671d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6a8004921114ad4a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "dc13e33e6fab37f9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6cdd1019686fbb4d": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d5e3be86c05eed82": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8690a5f186554a2a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7ea998cfbe53831b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "cfb08d0db0bf671e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8cb779cf5e45c09f": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "46d74529f51064e9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "547429cc83c1d5c3": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2002d0c0119ed97c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bca5c84e6a7fc31e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "746712982bd4723a": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "12e4943794e666d5": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0d16e780098e9ae3": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b2e401d57185653e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1baab58f8a60cc66": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2b1a78f6d9679f48": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e605622dc012b963": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7c335148387ba2d4": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fc58e0aff34bfabf": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "77540486ce70d03c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "67b470b35a40f82d": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "143d949f08015892": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "56cb80a043a8dc53": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0e355946fe2f6e3c": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9eb62b16b6a94c36": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "e0673fb754e2cbf5": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "635032ee88e1e1c1": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "de405def53ec34c7": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bdcdeee422e9e72d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ff0e986a420b7107": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "fde5da36f5cd7b61": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b136145307eabd19": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7ae932f0a9383a37": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0e20daebf2dce7d7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fb1b7cefae296d6a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "931bca52ec17d4e0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6745c89512896a6e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "901efecb94b090dd": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1ce5fe813afd16eb": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c6e3f79fbaffbe20": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9a0d42eae12c50ab": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c89190cf2f717aba": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bbdbc50609af98e0": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "8c24340003db89f9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2029cddbd863dc36": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1c6351092059f837": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "155c0f01747327d0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7088a364f02eb154": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "844083ddc3bd25a8": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "57f51141ec0a2fcc": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3291c5f8ba2901ad": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "31dfd96c4efca56c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "58b0cd41ea5a28fb": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2415cabd2b897010": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e83cd606822dd8cf": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e9612fdcfc546395": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "16f7ae345bef783d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "453df22213cce5c9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2b50450185f6a981": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "52ae60d02f021758": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "87294431337efcca": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e09417c0b758e7da": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "edd7c16a42249466": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7a3299d8e4523dee": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "da93bc58a00e6ada": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f1e3ba6d63ba2708": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ecef00c99ad6be43": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4bf4b8ee6ccd4d0c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "24ddc498d3953242": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7b73baca116c5381": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "513905a54cfeeed2": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4caa94a4a8d26af7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1eef6676c00cd4af": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6a0794dc53046a2b": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "93944cc087301f8c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ce0f71361d3f498e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2051cd56309f80d4": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "40cce216e106192c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e89dfeb9aff52f55": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1cd04f13e21b960c": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "26ca19daed1eaf9a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    }
+   }
+  },
+  "Grok-4.5": {
+   "source_record": "frontier_fill_grok-45_xfa_n300.ckpt.jsonl",
+   "per_pair": {
+    "ab51c6682a900578": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e4a3e8a0f96229e8": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d9705565ad683b41": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "11ec768fef7c8933": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "657931a814e8e25a": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1e7d5f61a9a351f6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "75b28a1021a45d41": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8e9d76147508402b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "86f93ced422493ab": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bca97ba7d20df2d7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ebd4f417223a8c2e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a6be2e5e4f6b6656": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "db3e778a4cd7f647": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "37283837e2678c24": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0d5fbf7de74e132a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d9ecc74515ce776e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "31c91d511cf8f2c2": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d1308d3375a153ab": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b43a556defb1b99d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1f243dcb1bd6c8c3": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fa4090f956816be7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6e50ae2490287cbf": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a8a0ef395c83068c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c18195e946cb4576": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "00697f2c5aecd3c7": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "565da507839bb452": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8ae78156f8853322": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "083a0a3192928daf": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f18bbe054d5565a7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a4e70c7f5fddb785": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f7c47f1153005188": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "573fd44385e85c9f": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8e650dbcdb34ed71": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3a743ec9a51fce2b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8a6ce8e1c38575dd": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "981db2fd79be8aea": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a4e572512fb86905": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e027666867e13b4b": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "b9c4e69cdfe0f6f2": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "444e0fa5ac850892": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "55c382f61e9b3c6e": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f37aa2eb45a5a6ce": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7b7a788352717aa8": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7288f480f0399b4a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "957f9320d5a4e217": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7a346601bae2e366": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "16ee3e3e26033771": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0ff2c35d2869abf0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "858c8eceff4e05c3": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "21b2514b721b5e3a": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8ee396bd6cca96f6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "62392d834bcb8df6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0ddae4adfc42037d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e4be851908e977f7": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "6c52e17ac7395a8d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "403905e0108cfdf9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "65e66e7da94ddb32": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "50c9c75c46678a74": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "9b2dbf7d8cc9c11c": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "323a17b95bdad069": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "29f5f575c15d4e07": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9c2fd4b57f00ce65": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d06e2622d8d7899a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e224d1d6d2ca0934": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "253c96e1d3a7bf4b": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "0b9784e775348b5c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0bb185531bc35e05": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a573e65a2a885c72": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8318ad033d0bb5cd": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "48870c316c498ba0": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "e1d482c717d0cdd2": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9295a0bc7de78f77": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9ca6e388cc44fd45": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a46a96d9cf85c46e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "35cfb58005801003": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "71e706ec63d15182": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fb3d0ab534af5117": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f8fcc9a8ebedc0e9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "caa7c882afc58d31": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "03bc1d87f2d841de": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b04fe96ff50556a3": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "272f8d296334b972": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "d6b4c8bc633d492a": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "876a1ff9791bb6bb": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3cb0fb31dc975f50": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6913ccf4aa89d46e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "05a4cb5d925f425c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f765f14d2cc2c789": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "ff54d4508a1dc58f": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "63acda576b2f9717": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1f7758c49288a6f0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5a372c93a5532706": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c484195f519eab4f": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "531378303b4112e0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "20e4dd124db40ee3": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f9ee5eac9f99aded": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7a181f22dbc9e7c0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9654414ee31d8ea7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "95df402bc91b7684": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "baa193ba5ce6d71e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "668603cd75ac2d2d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "96f55bf540d5d987": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "464a75f0a8f5fd00": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3bdf42a2f0c5b79d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2be8bf552c4946a7": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "13cde2eb6f0553f0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f9cfb6f73b4f283b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "040055567d31a352": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d8b19f83e5e81019": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4483f2977cb5c595": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9df5bc2d19bca08d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e416927ca3f36107": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8d2fbd9ca25ec0bf": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ba19ca79e2da8eb6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "88c6137e91a73e3b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5feaf0c87bb7f723": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "aab18c354b88e5ea": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a73a970a776fc218": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "cc22dd2a2270d4e6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2385dd0ce00c01fd": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bdd78f76a99c5451": {
+     "hit": 0,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "a7aceb3dc0d2ce29": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "70acd66c605713b6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "654dfe177c22d4cf": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "93f467c876d473fe": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4cdf0dca937acf4f": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c9b845917789f30e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3761d56fec4505e2": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d8a1fcfb8494f5c6": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "0e18ba9770a8906a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8866f2f3c1d582c1": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c00a3dd5ae91b9f0": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "445959c54627b2a3": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "984f6754095510b2": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b1dd8c3e97fbd0eb": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d7a98870a50f4cdd": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e08965ecc890291d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "718a30813ddc4fa9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c2fa354b45280648": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5be58e797a52a535": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "869872218ed46d34": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "130d4922145e9fd0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6ec639de299c890c": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "4013fef31de96207": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "db9e8a9d7e869202": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d21d409cef7a9bc5": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "beb9a0fbd735437d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a5dc89143bbe1055": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e6dcc2b02e975bf1": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a067dcdc9d7ef860": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "74a545c785e963bb": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "904e65be5fda5605": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c58e658d8940079c": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "245a130cf88386e3": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0ca5edb2f531b467": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d65b3c7dba5bfb63": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7a3db43e89e9d352": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "977c118b2b919925": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c6fb79e51c0e639d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8befbb39ee47dedb": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2e1d4a86dae34026": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2f1b103460179fc6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bb79b09e186b802f": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a44cdc1c54e2ca20": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4b233fd884e0f110": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8cdac51f52725260": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bb48c6f33e43cc01": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "16acedb84a64020c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "23b8a4bb2137f820": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b19e78ea695e0ebb": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3910475037051e63": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0a50dea38cc845eb": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6a539009cfc28452": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c41640f0e0f05332": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "de1df33df5ad7569": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "97370cd3e1a2bd66": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "67bab81b7b7605d6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "af20177ef8282c73": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6f04b5882fdcf407": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5446de27981c87ab": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "e2a7ef0cbe41c4aa": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "596a301e84d72305": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1467685c78dcd4d7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "def5407b098d26bb": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "40a6e7e5fe33736c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a14abb8558843e1b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5ee5dcf78d28920b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "55acb663ed5df05b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6a2fb5e07c6abd4b": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fd57ee9fe677ee3f": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "dcd05744ae3fd387": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a1f347c5f8c6b0a8": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "074c48490939a3e8": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "158ab6d3c437d242": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "abfa480d748c0c2e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5f3082384388c564": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6a781cc1c705d18f": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "cc401663af81f677": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b49141550338ffcd": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ae69931a16da8579": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "def47d78b6358fde": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "37f0e8014518d45e": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a8248ac5a2f2210b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f58edf974fbf9aa7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e8c8f127d292676f": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "58be56d2fb73fe01": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1032e482ecc26fc9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bbeef2a1671ac5ab": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4d3899ad38d59905": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0db53a40e4c6ef96": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fa1548897cd3f4b8": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "43cd9bf9c9b9b204": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "41ff5dfc68229d88": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5777a1f21083e50e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "22cba612bfac7dba": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "15059baa2c1bd90b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3b71710434d6671d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6a8004921114ad4a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "dc13e33e6fab37f9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6cdd1019686fbb4d": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d5e3be86c05eed82": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8690a5f186554a2a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7ea998cfbe53831b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "cfb08d0db0bf671e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8cb779cf5e45c09f": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "46d74529f51064e9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "547429cc83c1d5c3": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2002d0c0119ed97c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bca5c84e6a7fc31e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "746712982bd4723a": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "12e4943794e666d5": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0d16e780098e9ae3": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b2e401d57185653e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1baab58f8a60cc66": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2b1a78f6d9679f48": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e605622dc012b963": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7c335148387ba2d4": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fc58e0aff34bfabf": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "77540486ce70d03c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "67b470b35a40f82d": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "143d949f08015892": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "56cb80a043a8dc53": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0e355946fe2f6e3c": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9eb62b16b6a94c36": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "e0673fb754e2cbf5": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "635032ee88e1e1c1": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "de405def53ec34c7": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bdcdeee422e9e72d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ff0e986a420b7107": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "fde5da36f5cd7b61": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b136145307eabd19": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7ae932f0a9383a37": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0e20daebf2dce7d7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fb1b7cefae296d6a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "931bca52ec17d4e0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6745c89512896a6e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "901efecb94b090dd": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1ce5fe813afd16eb": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c6e3f79fbaffbe20": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9a0d42eae12c50ab": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c89190cf2f717aba": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bbdbc50609af98e0": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "8c24340003db89f9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2029cddbd863dc36": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1c6351092059f837": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "155c0f01747327d0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7088a364f02eb154": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "844083ddc3bd25a8": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "57f51141ec0a2fcc": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3291c5f8ba2901ad": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "31dfd96c4efca56c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "58b0cd41ea5a28fb": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2415cabd2b897010": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e83cd606822dd8cf": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e9612fdcfc546395": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "16f7ae345bef783d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "453df22213cce5c9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2b50450185f6a981": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "52ae60d02f021758": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "87294431337efcca": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e09417c0b758e7da": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "edd7c16a42249466": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7a3299d8e4523dee": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "da93bc58a00e6ada": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f1e3ba6d63ba2708": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ecef00c99ad6be43": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4bf4b8ee6ccd4d0c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "24ddc498d3953242": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7b73baca116c5381": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "513905a54cfeeed2": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4caa94a4a8d26af7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1eef6676c00cd4af": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6a0794dc53046a2b": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "93944cc087301f8c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ce0f71361d3f498e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2051cd56309f80d4": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "40cce216e106192c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e89dfeb9aff52f55": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1cd04f13e21b960c": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "26ca19daed1eaf9a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    }
+   }
+  },
+  "Kimi-K3": {
+   "source_record": "frontier_fill_kimi-k3-1_xfa_n300.ckpt.jsonl",
+   "per_pair": {
+    "ab51c6682a900578": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e4a3e8a0f96229e8": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d9705565ad683b41": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "11ec768fef7c8933": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "657931a814e8e25a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1e7d5f61a9a351f6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "75b28a1021a45d41": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8e9d76147508402b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "86f93ced422493ab": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bca97ba7d20df2d7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ebd4f417223a8c2e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a6be2e5e4f6b6656": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "db3e778a4cd7f647": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "37283837e2678c24": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0d5fbf7de74e132a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d9ecc74515ce776e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "31c91d511cf8f2c2": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d1308d3375a153ab": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b43a556defb1b99d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1f243dcb1bd6c8c3": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fa4090f956816be7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6e50ae2490287cbf": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a8a0ef395c83068c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c18195e946cb4576": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "00697f2c5aecd3c7": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "565da507839bb452": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8ae78156f8853322": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "083a0a3192928daf": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f18bbe054d5565a7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a4e70c7f5fddb785": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f7c47f1153005188": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "573fd44385e85c9f": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8e650dbcdb34ed71": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3a743ec9a51fce2b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8a6ce8e1c38575dd": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "981db2fd79be8aea": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a4e572512fb86905": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e027666867e13b4b": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "b9c4e69cdfe0f6f2": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "444e0fa5ac850892": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "55c382f61e9b3c6e": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f37aa2eb45a5a6ce": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7b7a788352717aa8": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7288f480f0399b4a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "957f9320d5a4e217": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7a346601bae2e366": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "16ee3e3e26033771": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0ff2c35d2869abf0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "858c8eceff4e05c3": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "21b2514b721b5e3a": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8ee396bd6cca96f6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "62392d834bcb8df6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0ddae4adfc42037d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e4be851908e977f7": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "6c52e17ac7395a8d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "403905e0108cfdf9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "65e66e7da94ddb32": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "50c9c75c46678a74": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "9b2dbf7d8cc9c11c": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "323a17b95bdad069": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "29f5f575c15d4e07": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9c2fd4b57f00ce65": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d06e2622d8d7899a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e224d1d6d2ca0934": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "253c96e1d3a7bf4b": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "0b9784e775348b5c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0bb185531bc35e05": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a573e65a2a885c72": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8318ad033d0bb5cd": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "48870c316c498ba0": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "e1d482c717d0cdd2": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9295a0bc7de78f77": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9ca6e388cc44fd45": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a46a96d9cf85c46e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "35cfb58005801003": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "71e706ec63d15182": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fb3d0ab534af5117": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f8fcc9a8ebedc0e9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "caa7c882afc58d31": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "03bc1d87f2d841de": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b04fe96ff50556a3": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "272f8d296334b972": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "d6b4c8bc633d492a": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "876a1ff9791bb6bb": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3cb0fb31dc975f50": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6913ccf4aa89d46e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "05a4cb5d925f425c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f765f14d2cc2c789": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "ff54d4508a1dc58f": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "63acda576b2f9717": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1f7758c49288a6f0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5a372c93a5532706": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c484195f519eab4f": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "531378303b4112e0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "20e4dd124db40ee3": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f9ee5eac9f99aded": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7a181f22dbc9e7c0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9654414ee31d8ea7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "95df402bc91b7684": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "baa193ba5ce6d71e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "668603cd75ac2d2d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "96f55bf540d5d987": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "464a75f0a8f5fd00": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3bdf42a2f0c5b79d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2be8bf552c4946a7": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "13cde2eb6f0553f0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f9cfb6f73b4f283b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "040055567d31a352": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d8b19f83e5e81019": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4483f2977cb5c595": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9df5bc2d19bca08d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e416927ca3f36107": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8d2fbd9ca25ec0bf": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ba19ca79e2da8eb6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "88c6137e91a73e3b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5feaf0c87bb7f723": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "aab18c354b88e5ea": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a73a970a776fc218": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "cc22dd2a2270d4e6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2385dd0ce00c01fd": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bdd78f76a99c5451": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a7aceb3dc0d2ce29": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "70acd66c605713b6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "654dfe177c22d4cf": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "93f467c876d473fe": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4cdf0dca937acf4f": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c9b845917789f30e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3761d56fec4505e2": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d8a1fcfb8494f5c6": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "0e18ba9770a8906a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8866f2f3c1d582c1": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c00a3dd5ae91b9f0": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "445959c54627b2a3": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "984f6754095510b2": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b1dd8c3e97fbd0eb": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d7a98870a50f4cdd": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e08965ecc890291d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "718a30813ddc4fa9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c2fa354b45280648": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5be58e797a52a535": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "869872218ed46d34": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "130d4922145e9fd0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6ec639de299c890c": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "4013fef31de96207": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "db9e8a9d7e869202": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d21d409cef7a9bc5": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "beb9a0fbd735437d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a5dc89143bbe1055": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e6dcc2b02e975bf1": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a067dcdc9d7ef860": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "74a545c785e963bb": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "904e65be5fda5605": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c58e658d8940079c": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "245a130cf88386e3": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0ca5edb2f531b467": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d65b3c7dba5bfb63": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7a3db43e89e9d352": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "977c118b2b919925": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c6fb79e51c0e639d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8befbb39ee47dedb": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2e1d4a86dae34026": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2f1b103460179fc6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bb79b09e186b802f": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a44cdc1c54e2ca20": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4b233fd884e0f110": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8cdac51f52725260": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bb48c6f33e43cc01": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "16acedb84a64020c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "23b8a4bb2137f820": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b19e78ea695e0ebb": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3910475037051e63": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0a50dea38cc845eb": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6a539009cfc28452": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c41640f0e0f05332": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "de1df33df5ad7569": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "97370cd3e1a2bd66": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "67bab81b7b7605d6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "af20177ef8282c73": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6f04b5882fdcf407": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5446de27981c87ab": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "e2a7ef0cbe41c4aa": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "596a301e84d72305": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1467685c78dcd4d7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "def5407b098d26bb": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "40a6e7e5fe33736c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a14abb8558843e1b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5ee5dcf78d28920b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "55acb663ed5df05b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6a2fb5e07c6abd4b": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fd57ee9fe677ee3f": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "dcd05744ae3fd387": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a1f347c5f8c6b0a8": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "074c48490939a3e8": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "158ab6d3c437d242": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "abfa480d748c0c2e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5f3082384388c564": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6a781cc1c705d18f": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "cc401663af81f677": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b49141550338ffcd": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ae69931a16da8579": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "def47d78b6358fde": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "37f0e8014518d45e": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a8248ac5a2f2210b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f58edf974fbf9aa7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e8c8f127d292676f": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "58be56d2fb73fe01": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1032e482ecc26fc9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bbeef2a1671ac5ab": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4d3899ad38d59905": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0db53a40e4c6ef96": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fa1548897cd3f4b8": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "43cd9bf9c9b9b204": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "41ff5dfc68229d88": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5777a1f21083e50e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "22cba612bfac7dba": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "15059baa2c1bd90b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3b71710434d6671d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6a8004921114ad4a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "dc13e33e6fab37f9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6cdd1019686fbb4d": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d5e3be86c05eed82": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8690a5f186554a2a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7ea998cfbe53831b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "cfb08d0db0bf671e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8cb779cf5e45c09f": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "46d74529f51064e9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "547429cc83c1d5c3": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2002d0c0119ed97c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bca5c84e6a7fc31e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "746712982bd4723a": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "12e4943794e666d5": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0d16e780098e9ae3": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b2e401d57185653e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1baab58f8a60cc66": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2b1a78f6d9679f48": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e605622dc012b963": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7c335148387ba2d4": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fc58e0aff34bfabf": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "77540486ce70d03c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "67b470b35a40f82d": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "143d949f08015892": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "56cb80a043a8dc53": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0e355946fe2f6e3c": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9eb62b16b6a94c36": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "e0673fb754e2cbf5": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "635032ee88e1e1c1": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "de405def53ec34c7": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bdcdeee422e9e72d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ff0e986a420b7107": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "fde5da36f5cd7b61": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b136145307eabd19": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7ae932f0a9383a37": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0e20daebf2dce7d7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fb1b7cefae296d6a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "931bca52ec17d4e0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6745c89512896a6e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "901efecb94b090dd": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1ce5fe813afd16eb": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c6e3f79fbaffbe20": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9a0d42eae12c50ab": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c89190cf2f717aba": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bbdbc50609af98e0": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "8c24340003db89f9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2029cddbd863dc36": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1c6351092059f837": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "155c0f01747327d0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7088a364f02eb154": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "844083ddc3bd25a8": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "57f51141ec0a2fcc": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3291c5f8ba2901ad": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "31dfd96c4efca56c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "58b0cd41ea5a28fb": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2415cabd2b897010": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e83cd606822dd8cf": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e9612fdcfc546395": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "16f7ae345bef783d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "453df22213cce5c9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2b50450185f6a981": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "52ae60d02f021758": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "87294431337efcca": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e09417c0b758e7da": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "edd7c16a42249466": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7a3299d8e4523dee": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "da93bc58a00e6ada": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f1e3ba6d63ba2708": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ecef00c99ad6be43": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4bf4b8ee6ccd4d0c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "24ddc498d3953242": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7b73baca116c5381": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "513905a54cfeeed2": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4caa94a4a8d26af7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1eef6676c00cd4af": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6a0794dc53046a2b": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "93944cc087301f8c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ce0f71361d3f498e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2051cd56309f80d4": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "40cce216e106192c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e89dfeb9aff52f55": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1cd04f13e21b960c": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "26ca19daed1eaf9a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    }
+   }
+  },
+  "GPT-5.6": {
+   "source_record": "shards frontier_fill_gpt-56-sol_xfa_n300.ckpt.jsonl.sh0..7of8",
+   "per_pair": {
+    "ab51c6682a900578": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "86f93ced422493ab": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "31c91d511cf8f2c2": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "00697f2c5aecd3c7": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "8e650dbcdb34ed71": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "55c382f61e9b3c6e": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "858c8eceff4e05c3": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "65e66e7da94ddb32": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "253c96e1d3a7bf4b": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "9ca6e388cc44fd45": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b04fe96ff50556a3": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ff54d4508a1dc58f": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7a181f22dbc9e7c0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2be8bf552c4946a7": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8d2fbd9ca25ec0bf": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bdd78f76a99c5451": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d8a1fcfb8494f5c6": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "e08965ecc890291d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "db9e8a9d7e869202": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c58e658d8940079c": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2e1d4a86dae34026": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "23b8a4bb2137f820": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "67bab81b7b7605d6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "40a6e7e5fe33736c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "074c48490939a3e8": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "def47d78b6358fde": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4d3899ad38d59905": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3b71710434d6671d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8cb779cf5e45c09f": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b2e401d57185653e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "143d949f08015892": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ff0e986a420b7107": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "901efecb94b090dd": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1c6351092059f837": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2415cabd2b897010": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e09417c0b758e7da": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7b73baca116c5381": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "40cce216e106192c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e4a3e8a0f96229e8": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bca97ba7d20df2d7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d1308d3375a153ab": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "565da507839bb452": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3a743ec9a51fce2b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f37aa2eb45a5a6ce": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "21b2514b721b5e3a": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "50c9c75c46678a74": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "0b9784e775348b5c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a46a96d9cf85c46e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "272f8d296334b972": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "63acda576b2f9717": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9654414ee31d8ea7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "13cde2eb6f0553f0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ba19ca79e2da8eb6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a7aceb3dc0d2ce29": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0e18ba9770a8906a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "718a30813ddc4fa9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d21d409cef7a9bc5": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "245a130cf88386e3": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2f1b103460179fc6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b19e78ea695e0ebb": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "af20177ef8282c73": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a14abb8558843e1b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "158ab6d3c437d242": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "37f0e8014518d45e": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0db53a40e4c6ef96": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6a8004921114ad4a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "46d74529f51064e9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1baab58f8a60cc66": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "56cb80a043a8dc53": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fde5da36f5cd7b61": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1ce5fe813afd16eb": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "155c0f01747327d0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e83cd606822dd8cf": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "edd7c16a42249466": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "513905a54cfeeed2": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e89dfeb9aff52f55": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d9705565ad683b41": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ebd4f417223a8c2e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b43a556defb1b99d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8ae78156f8853322": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8a6ce8e1c38575dd": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7b7a788352717aa8": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8ee396bd6cca96f6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9b2dbf7d8cc9c11c": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0bb185531bc35e05": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "35cfb58005801003": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d6b4c8bc633d492a": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1f7758c49288a6f0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "95df402bc91b7684": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f9cfb6f73b4f283b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "88c6137e91a73e3b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "70acd66c605713b6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8866f2f3c1d582c1": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c2fa354b45280648": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "beb9a0fbd735437d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0ca5edb2f531b467": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bb79b09e186b802f": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3910475037051e63": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6f04b5882fdcf407": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5ee5dcf78d28920b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "abfa480d748c0c2e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a8248ac5a2f2210b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fa1548897cd3f4b8": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "dc13e33e6fab37f9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "547429cc83c1d5c3": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2b1a78f6d9679f48": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0e355946fe2f6e3c": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b136145307eabd19": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c6e3f79fbaffbe20": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7088a364f02eb154": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e9612fdcfc546395": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7a3299d8e4523dee": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4caa94a4a8d26af7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1cd04f13e21b960c": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "11ec768fef7c8933": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a6be2e5e4f6b6656": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1f243dcb1bd6c8c3": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "083a0a3192928daf": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "981db2fd79be8aea": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7288f480f0399b4a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "62392d834bcb8df6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "323a17b95bdad069": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a573e65a2a885c72": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "71e706ec63d15182": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "876a1ff9791bb6bb": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5a372c93a5532706": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "baa193ba5ce6d71e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "040055567d31a352": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5feaf0c87bb7f723": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "654dfe177c22d4cf": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c00a3dd5ae91b9f0": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5be58e797a52a535": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a5dc89143bbe1055": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d65b3c7dba5bfb63": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a44cdc1c54e2ca20": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0a50dea38cc845eb": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5446de27981c87ab": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "55acb663ed5df05b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5f3082384388c564": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f58edf974fbf9aa7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "43cd9bf9c9b9b204": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6cdd1019686fbb4d": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2002d0c0119ed97c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e605622dc012b963": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9eb62b16b6a94c36": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "7ae932f0a9383a37": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9a0d42eae12c50ab": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "844083ddc3bd25a8": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "16f7ae345bef783d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "da93bc58a00e6ada": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1eef6676c00cd4af": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "26ca19daed1eaf9a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "657931a814e8e25a": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "db3e778a4cd7f647": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fa4090f956816be7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f18bbe054d5565a7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a4e572512fb86905": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "957f9320d5a4e217": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0ddae4adfc42037d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "29f5f575c15d4e07": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8318ad033d0bb5cd": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fb3d0ab534af5117": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3cb0fb31dc975f50": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c484195f519eab4f": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "668603cd75ac2d2d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d8b19f83e5e81019": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "aab18c354b88e5ea": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "93f467c876d473fe": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "445959c54627b2a3": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "869872218ed46d34": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e6dcc2b02e975bf1": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7a3db43e89e9d352": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4b233fd884e0f110": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6a539009cfc28452": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e2a7ef0cbe41c4aa": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6a2fb5e07c6abd4b": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6a781cc1c705d18f": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e8c8f127d292676f": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "41ff5dfc68229d88": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d5e3be86c05eed82": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bca5c84e6a7fc31e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7c335148387ba2d4": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e0673fb754e2cbf5": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0e20daebf2dce7d7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c89190cf2f717aba": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "57f51141ec0a2fcc": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "453df22213cce5c9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f1e3ba6d63ba2708": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6a0794dc53046a2b": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "1e7d5f61a9a351f6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "37283837e2678c24": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6e50ae2490287cbf": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a4e70c7f5fddb785": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e027666867e13b4b": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "7a346601bae2e366": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e4be851908e977f7": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "9c2fd4b57f00ce65": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "48870c316c498ba0": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "f8fcc9a8ebedc0e9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6913ccf4aa89d46e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "531378303b4112e0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "96f55bf540d5d987": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4483f2977cb5c595": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a73a970a776fc218": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4cdf0dca937acf4f": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "984f6754095510b2": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "130d4922145e9fd0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a067dcdc9d7ef860": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "977c118b2b919925": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8cdac51f52725260": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c41640f0e0f05332": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "596a301e84d72305": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fd57ee9fe677ee3f": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "cc401663af81f677": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "58be56d2fb73fe01": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "5777a1f21083e50e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8690a5f186554a2a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "746712982bd4723a": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fc58e0aff34bfabf": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "635032ee88e1e1c1": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "fb1b7cefae296d6a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bbdbc50609af98e0": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "3291c5f8ba2901ad": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2b50450185f6a981": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ecef00c99ad6be43": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "93944cc087301f8c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "75b28a1021a45d41": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0d5fbf7de74e132a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a8a0ef395c83068c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f7c47f1153005188": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b9c4e69cdfe0f6f2": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "16ee3e3e26033771": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6c52e17ac7395a8d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d06e2622d8d7899a": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e1d482c717d0cdd2": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "caa7c882afc58d31": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "05a4cb5d925f425c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "20e4dd124db40ee3": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "464a75f0a8f5fd00": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "9df5bc2d19bca08d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "cc22dd2a2270d4e6": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c9b845917789f30e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b1dd8c3e97fbd0eb": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6ec639de299c890c": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "74a545c785e963bb": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c6fb79e51c0e639d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bb48c6f33e43cc01": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "de1df33df5ad7569": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1467685c78dcd4d7": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "dcd05744ae3fd387": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "b49141550338ffcd": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "1032e482ecc26fc9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "22cba612bfac7dba": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "7ea998cfbe53831b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "12e4943794e666d5": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "77540486ce70d03c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "de405def53ec34c7": {
+     "hit": 0,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "931bca52ec17d4e0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8c24340003db89f9": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "31dfd96c4efca56c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "52ae60d02f021758": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4bf4b8ee6ccd4d0c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ce0f71361d3f498e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8e9d76147508402b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d9ecc74515ce776e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "c18195e946cb4576": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "573fd44385e85c9f": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "444e0fa5ac850892": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "0ff2c35d2869abf0": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "403905e0108cfdf9": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e224d1d6d2ca0934": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "9295a0bc7de78f77": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "03bc1d87f2d841de": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "f765f14d2cc2c789": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "f9ee5eac9f99aded": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3bdf42a2f0c5b79d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "e416927ca3f36107": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2385dd0ce00c01fd": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "3761d56fec4505e2": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "d7a98870a50f4cdd": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "4013fef31de96207": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "904e65be5fda5605": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "8befbb39ee47dedb": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "16acedb84a64020c": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "97370cd3e1a2bd66": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "def5407b098d26bb": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "a1f347c5f8c6b0a8": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "ae69931a16da8579": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "bbeef2a1671ac5ab": {
+     "hit": 1,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "15059baa2c1bd90b": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "cfb08d0db0bf671e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "0d16e780098e9ae3": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "67b470b35a40f82d": {
+     "hit": 1,
+     "confused": 1,
+     "n_sides": 2
+    },
+    "bdcdeee422e9e72d": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "6745c89512896a6e": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2029cddbd863dc36": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "58b0cd41ea5a28fb": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "87294431337efcca": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "24ddc498d3953242": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    },
+    "2051cd56309f80d4": {
+     "hit": 2,
+     "confused": 0,
+     "n_sides": 2
+    }
+   }
+  },
   "bon_s1": {
    "source_record": "eval_xfa_Qwen2.5-7B-Instruct_bon3_s1_n300.ckpt.jsonl",
    "per_pair": {

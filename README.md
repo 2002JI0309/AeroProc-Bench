@@ -25,14 +25,16 @@ tied to a task number.
 | File | Content |
 | --- | --- |
 | `recompute_tables.py` | Recomputes Tables 3-7, the paired differences, the per-item association and the audit counts from this folder (numpy, scipy). |
+| `evaluate_example.py` | A runnable example of the reusable entry point: a fictional procedure (synthetic reference numbers, no manual text) with two answers of the same citation recall, one drifting into the wrong causal branch and dropping a mandated line. `--mine answers.json` scores your own procedure text and answers the same way. |
 | `scoring_rules.py` | The deterministic scoring rules as the evaluation scripts use them: reference extraction, citation recall and precision, causal-branch and attribution scoring, the gold precondition cleaning rule, the judge prompt and verdict parser, the bootstrap interval. Self-contained; no path, endpoint or credential. |
 | `per_item/cef_240.json` | Citation recall per item for the 240-row pool (219 identifiers with gold references), one entry per system. |
 | `per_item/cef_80_subset.json` | Citation recall per item on the 80-item precondition run, recomputed from the archived outputs (subset of the 240 pool). |
-| `per_item/clc_300.json` | Causal-branch recall and confusion per probe, 300 probes, one entry per system. |
-| `per_item/xfa_300.json` | Attribution hit and confusion per pair (two sides each), 300 pairs; plus the four-outcome decomposition (only-own / both / only-other / neither) for the systems whose outputs are archived and for the copy baseline. |
+| `per_item/clc_300.json` | Causal-branch recall and confusion for every system as a list of its stored probe rows (292-300 rows; a task number shared by two probes contributes both). The printed value of each system is the mean over these rows. |
+| `per_item/xfa_300.json` | Attribution hit and confusion per pair (two sides each), 300 pairs, for the twelve-method grid, SFT and the five frontier subjects; plus the four-outcome decomposition (only-own / both / only-other / neither) for the systems whose outputs are archived and for the copy baseline. |
 | `per_item/sef_154_lines.json` | The frozen precondition gold (154 lines on 53 items) and the verdict of every judge on each line: the main judge for 33 systems, the V4.1-Flash re-judge, and two second judges on stratified samples. Lines are grouped by item. |
 | `per_item/sef_copy_visibility.json` | Per frozen line: whether its first 60 normalised characters occur verbatim in the prompt the model saw. |
 | `per_item/cef_copy_visibility.json` | Per item of the 240 pool: whether every gold reference occurs in the prompt. |
+| `per_item/table4_scales.json` | Table 4: the 7B column refers to `cef_240.json` (per item); the 0.5B and 1.5B columns carry per-row records for cc, DoLa and bon and stored aggregates for base, few-shot, CAA and ITI. |
 | `per_item/sft_overlap.json` | Per evaluation item: text similarity to the nearest fine-tuning item and whether a training item has the same gold set; per probe and per pair: whether it appears in the fine-tuning data. |
 | `expert_audit/aggregate_counts.json` | Counts of the blinded audits: judge validation, precondition gold validation, and the citation audit. No audited sentence is included. |
 | `expert_audit/PROTOCOL.md` | What the expert was shown and asked in each audit, and the design of each. |
@@ -73,6 +75,15 @@ estimates are unaffected.
   row holds two. Each cell follows its own producing script, so `cef_240.json` has 219 scored
   entries for most systems and 222 for SFT and fs+cc. The difference is below one thousandth.
 
+## Coverage and version
+
+This folder is the artifact of the Knowledge-Based Systems submission; the manuscript's data-availability
+statement refers to this state of the repository (7 December 2026). Per-item records back every cell of
+Tables 3, 5, 6 and 7 and Table 4 except its small-scale base, few-shot, CAA and ITI cells, which are the
+producing scripts' stored aggregates. Each printed value is the mean over that run's stored rows, under the
+convention of its producing script; the stored-summaries of some July runs differ from their final
+checkpoints by up to 0.005 (resumed appends), and the printed values follow the checkpoints.
+
 ## Conventions of the rerun cells
 
 The cells that were first stored only as summaries were rerun per item on 2026-12-05 with the
@@ -82,9 +93,20 @@ confusion of the base model and of few-shot, and attribution of the base model a
 `per_item/cef_80_subset.json` keeps the earlier per-item records of the 80-item precondition run.
 
 Averages follow each producing script: most citation cells average over the 240 evaluation rows (a
-task number shared by two items enters twice; 222 scored entries for few-shot, cc, DoLa, SFT and
-fs+cc, 219 for the others), the intervention cell of ITI averages over the 237 identifiers (first
-row of each), and the causal-branch and attribution cells follow `eval_clc_xfa.py`.
+task number shared by two items enters twice; 222 scored rows for few-shot, cc, DoLa, SFT and fs+cc,
+219 scored identifiers for the others - Table 3 states n as scored identifiers), the intervention cell
+of ITI averages over the 237 identifiers (first row of each), the causal-branch cells over the stored
+probe rows (292-300), and the attribution cells as sums over the 600 sides.
+
+## Reusing the evaluation on your own data
+
+`evaluate_example.py --mine answers.json` applies the paper's three separation axes to your own
+procedure text: give it your gold references, the references of a confusable wrong branch and the
+mandated precondition lines, plus any answers you want to compare, and it reports citation recall,
+wrong-branch citations and mandated-line coverage per answer - item by item, never merged into one
+score. The precondition judge of the paper is not part of the example; for precondition coverage on
+your own data, supply per-line verdicts from your own judge or annotator and combine them with
+`precondition_recall` and `bootstrap_ci` from `scoring_rules.py`.
 
 ## Licence
 

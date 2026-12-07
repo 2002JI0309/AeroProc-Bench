@@ -128,8 +128,9 @@ print("=" * 78)
 
 
 def clc_of(system):
-    d = clc["systems"][system]["per_probe"]
-    return nm([v["recall"] for v in d.values()]), nm([v["confusion"] for v in d.values()])
+    """Mean over the system's stored probe rows - the convention of every producing script."""
+    d = clc["systems"][system]["per_row"]
+    return nm([np.nan if v["recall"] is None else v["recall"] for v in d]),            nm([np.nan if v["confusion"] is None else v["confusion"] for v in d])
 
 
 def xfa_of(system):
@@ -205,6 +206,19 @@ print("  precondition gold validation (must carry / explicit check or precaution
 for k in ("scored_set", "corpus_sample", "missed_by_lexicon"):
     g = gv[k]
     print(f"    {k:<18} {g['must_carry']} of {g['n']} ({g['must_carry'] / g['n']:.0%}) / {g['explicit_check_or_precaution']} ({g['explicit_check_or_precaution'] / g['n']:.0%})")
+
+# ---------------------------------------------------------------- Table 4: scales
+print()
+print("=" * 78)
+print("Table 4 - citation recall across scales")
+print("=" * 78)
+t4 = J("per_item", "table4_scales.json")["cells"]
+for tag in ("0.5B", "1.5B", "7B"):
+    parts = []
+    for m, v in t4[tag].items():
+        per = "per item" if v["per_item"] else "aggregate"
+        parts.append(f"{m} {v['value']:.3f} ({per})")
+    print(f"  {tag:<4} " + ", ".join(parts))
 
 # ---------------------------------------------------------------- CFR probe set
 print()
