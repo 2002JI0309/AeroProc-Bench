@@ -1,0 +1,696 @@
+{
+ "note": "public cross-domain probe set: 40 items from 21 CFR Parts 800-899 (US medical-device regulation, public via govinfo). Only citation recall is defined on it.",
+ "items": [
+  {
+   "section_no": "808.35",
+   "part": 808,
+   "title": "Revocation of an exemption.",
+   "procedure": "§ 808.35 \n                             Revocation of an exemption. \n                             (a) An exemption from preemption pursuant to a regulation under this part shall remain effective until the Commissioner revokes such exemption. \n                             (b) The Commissioner may by regulation, in accordance with § 808.25, revoke an exemption from preemption for any of the following reasons: \n                             (1) An exemption may be revoked upon the effective date of a newly established requirement under the Federal Food, Drug, and Cosmetic Act which, in the Commissioner's view, addresses the objectives of an exempt requirement and which is described, when issued, as preempting a previously exempt State or local requirement. \n                             (2) An exemption may be revoked upon a finding that there has occurred a change in the bases listed in § 808.20(c)(4) upon which the exemption was granted. \n                             (3) An exemption may be revoked if it is determined that a condition placed on the exemption by the regulation under which the exemption was granted has not been met or is no longer being met. \n                             (4) An exemption may be revoked if a State or local jurisdiction fails to submit records as provided in § 808.20(c)(6). \n                             (5) An exemption may be revoked if a State or local jurisdiction to whom the exemption was originally granted requests revocation. \n                             (6) An exemption may be revoked if it is determined that it is no longer in the best interests of the public health to continue the exemption. \n                             \n                                (c) An exemption that has been revoked may be reinstated, upon request from the State or political subdivision, if the Commissioner, in accordance with the procedures in § 808.25, determines that the grounds for revocation are no longer applicable except that the Commissioner may permit abbreviated submissions of the documents and materials normally required for an \n                                 \n                                application for exemption under § 808.20.\n                             \n                             [43 FR 18665, May 2, 1978, as amended at 87 FR 50761, Aug. 17, 2022]",
+   "gold_refs": [
+    "808.20",
+    "808.25"
+   ]
+  },
+  {
+   "section_no": "866.573",
+   "part": 866,
+   "title": "Prothrombin immunological test system.",
+   "procedure": "§ 866.5735 \n                             Prothrombin immunological test system. \n                             \n                                (a) \n                                 Identification. \n                                 A prothrombin immunological test system is a device that consists of the reagents used to measure by immunochemical techniques the prothrombin (clotting factor II) in serum. Measurements of the amount of antigenically competent (ability to react with protein antibodies) prothrombin aid in the diagnosis of blood-clotting disorders.\n                             \n                             \n                                (b) \n                                 Classification. \n                                 Class I (general controls). The device is exempt from the premarket notification procedures in subpart E of part 807 of this chapter subject to § 866.9. This exemption does not apply to multipurpose systems for in vitro coagulation studies classified under § 864.5425 of this chapter or prothrombin time tests classified under § 864.7750 of this chapter.\n                             \n                             [47 FR 50823, Nov. 9, 1982, as amended at 65 FR 2313, Jan. 14, 2000]",
+   "gold_refs": [
+    "864.542",
+    "864.775",
+    "866.9"
+   ]
+  },
+  {
+   "section_no": "861.20",
+   "part": 861,
+   "title": "Summary of standards development process.",
+   "procedure": "§ 861.20 \n                             Summary of standards development process. \n                             The procedure by which a performance standard for a device may be established, amended, or revoked is as follows: \n                             \n                                (a) The Food and Drug Administration (FDA) will publish in the \n                                 \n                                    Federal \n                                     \n                                    Register\n                                 \n                                 a notice of proposed rulemaking for the establishment, amendment, or revocation of any performance standard for a device.\n                             \n                             (1) A notice of proposed rulemaking for the establishment or amendment of a performance standard for a device will: \n                             (i) Set forth a finding, with supporting justification, that the performance standard is appropriate and necessary to provide reasonable assurance of the safety and effectiveness of the device; \n                             (ii) Set forth proposed findings with respect to the risk of illness or injury that the performance standard is intended to reduce or eliminate; \n                             (iii) Invite interested persons to submit to the Food and Drug Administration, within 30 days of the publication of the notice, requests for changes in the classification of the device pursuant to § 860.132 of this chapter, based on new information relevant to the classification; and \n                             (iv) Invite interested persons to submit an existing performance standard for the device, including a draft or proposed performance standard, for consideration by the Commissioner of Food and Drugs. \n                             (2) A notice of proposed rulemaking for the revocation of a performance standard will set forth a finding, with supporting justification, that the performance standard is no longer necessary to provide reasonable assurance of the safety and effectiveness of a device. \n                             (b) A notice under this section will provide for a comment period of not less than 60 days. \n                             (c) If, after publication of a notice under paragraph (a) of this section, FDA receives a request to change the classification of the device, FDA will, within 60 days of the publication of the notice and after consultation with the appropriate panel under § 860.125 of this chapter, either deny the request or give notice of its intent to initiate a change in the classification under § 860.130. \n                             (d) If FDA initiates a rulemaking proceeding under paragraph (a) of this section, FDA will: \n                             (1) Complete the proceeding and establish the performance standard for the device in accordance with this part and § 10.40 of this chapter; or \n                             \n       ",
+   "gold_refs": [
+    "10.40",
+    "860.125",
+    "860.130",
+    "860.132"
+   ]
+  },
+  {
+   "section_no": "814.110",
+   "part": 814,
+   "title": "New indications for use.",
+   "procedure": "§ 814.110 \n                             New indications for use. \n                             (a) An applicant seeking a new indication for use of a HUD approved under this subpart H shall obtain a new designation of HUD status in accordance with § 814.102 and shall submit an original HDE in accordance with § 814.104. \n                             (b) An application for a new indication for use made under § 814.104 may incorporate by reference any information or data previously submitted to the agency under an HDE.",
+   "gold_refs": [
+    "814.102",
+    "814.104"
+   ]
+  },
+  {
+   "section_no": "820.35",
+   "part": 820,
+   "title": "Control of records.",
+   "procedure": "§ 820.35 \n                                                 Control of records. \n                                                 In addition to the requirements of Clause 4.2.5 in ISO 13485 (incorporated by reference, see § 820.7), Control of Records, the manufacturer must include the following information in certain records: \n                                                 \n                                                    (a) \n                                                     Records of complaints. \n                                                     In addition to Clause 8.2.2 in ISO 13485, Complaint Handling, the manufacturer shall maintain records of the review, evaluation, and investigation for any complaints involving the possible failure of a device, labeling, or packaging to meet any of its specifications. If an investigation has already been performed for a similar complaint, another investigation is not necessary, and the manufacturer shall maintain records documenting justification for not performing such investigation. For complaints that must be reported to FDA under part 803 of this chapter, complaints that a manufacturer determines must be investigated, and complaints that the manufacturer investigated regardless of those requirements, the manufacturer must record the following information:\n                                                 \n                                                 (1) The name of the device; \n                                                 (2) The date the complaint was received; \n                                                 (3) Any unique device identifier (UDI) or universal product code (UPC), and any other device identification(s); \n                                                 (4) The name, address, and phone number of the complainant; \n                                                 (5) The nature and details of the complaint; \n                                                 (6) Any correction or corrective action taken; and \n                                                 (7) Any reply to the complainant. \n                                                 \n                                                    (b) \n                                                     Records of servicing activities. \n                                                     In adhering to Clause 7.5.4 in ISO 13485, Servicing Activities, the manufacturer must record the following information, at a minimum, for servicing activities:\n                                                 \n                                                 (1) The name of the device serviced; \n                                                 (2) Any UDI or UPC, and any other device identification(s); \n                                                 (3) The date of service; \n                                                 (4) The individual(s) who serviced the device; \n                                                 (5) The service per",
+   "gold_refs": [
+    "820.7"
+   ]
+  },
+  {
+   "section_no": "860.132",
+   "part": 860,
+   "title": "Procedures when the Commissioner initiates a performance standard or premarket approval proceeding under section 514(b) or 515(b) of the Federal Food, Drug, and Cosmetic Act.",
+   "procedure": "§ 860.132 \n                             Procedures when the Commissioner initiates a performance standard or premarket approval proceeding under section 514(b) or 515(b) of the Federal Food, Drug, and Cosmetic Act. \n                             \n                                (a) Sections 514(b) and 515(b) of the Federal Food, Drug, and Cosmetic Act require the Commissioner to provide, by notice in the \n                                 Federal Register, \n                                 an opportunity for interested parties to petition to change the classification of a device based upon new information relevant to its classification when the Commissioner initiates a proceeding to develop a performance standard for the device if in class II or to issue an order requiring premarket approval for the device if in class III.\n                             \n                             (b) If the Commissioner agrees that the new information submitted in response to a proposed order to require premarket approval of a device issued under section 515(b) of the Federal Food, Drug, and Cosmetic Act warrants a change in classification, the Commissioner shall follow the administrative order procedures under section 513(e) of the Federal Food, Drug, and Cosmetic Act and § 860.130 to effect such a change. \n                             (c) If the Commissioner does not agree that the new information submitted in response to a proposed order to require premarket approval of a device issued under section 515(b) of the Federal Food, Drug, and Cosmetic Act warrants a change in classification, the Commissioner will deny the petition. \n                             (d) The procedures under section 514(b) of the Federal Food, Drug, and Cosmetic Act are as follows: \n                             (1) Within 30 days after publication of the Commissioner's notice referred to in paragraph (a) of this section, an interested person files a petition for reclassification in accordance with § 860.123. \n                             (2) The Commissioner consults with the appropriate classification panel with regard to the petition in accordance with § 860.125. \n                             (3) Within 60 days after publication of the notice referred to in paragraph (a) of this section, the Commissioner either denies the petition or gives notice of the intent to initiate a change in classification in accordance with § 860.130. \n                             [43 FR 32993, July 28, 1978, as amended at 83 FR 64457, Dec. 17, 2018]",
+   "gold_refs": [
+    "860.123",
+    "860.125",
+    "860.130"
+   ]
+  },
+  {
+   "section_no": "800.55",
+   "part": 800,
+   "title": "Administrative detention.",
+   "procedure": "§ 800.55 \n                             Administrative detention. \n                             \n                                (a) \n                                 General. \n                                 This section sets forth the procedures for detention of medical devices intended for human use believed to be adulterated or misbranded. Administrative detention is intended to protect the public by preventing distribution or use of devices encountered during inspections that may be adulterated or misbranded, until the Food and Drug Administration (FDA) has had time to consider what action it should take concerning the devices, and to initiate legal action, if appropriate. Devices that FDA orders detained may not be used, moved, altered, or tampered with in any manner by any person during the detention period, except as authorized under paragraph (h) of this section, until FDA terminates the detention order under paragraph (j) of this section, or the detention period expires, whichever occurs first.\n                             \n                             \n                                (b) \n                                 Criteria for ordering detention. \n                                 Administrative detention of devices may be ordered in accordance with this section when an authorized FDA representative, during an inspection under section 704 of the Federal Food, Drug, and Cosmetic Act (the act), has reason to believe that a device, as defined in section 201(h) of the act, is adulterated or misbranded.\n                             \n                             \n                                (c) \n                                 Detention period. \n                                 The detention is to be for a reasonable period that may not exceed 20 calendar days after the detention order is issued, unless the FDA Division Director in whose division the devices are located determines that a greater period is required to seize the devices, to institute injunction proceedings, or to evaluate the need for legal action, in which case the Division Director may authorize detention for 10 additional calendar days. The additional 10-calendar-day detention period may be ordered at the time the detention order is issued or at any time thereafter. The entire detention period may not exceed 30 calendar days, except when the detention period is extended under paragraph (g)(6) of this section. An authorized FDA representative may, in accordance with paragraph (j) of this section, terminate \n                                 \n                                a detention before the expiration of the detention period.\n                             \n                             \n                                (d) \n                                 Issuance of detention order. \n                                 (1) The detention order shall be issued in writing, in the form of a detention notice, signed by the authorized FDA representative who has reason t",
+   "gold_refs": [
+    "16.22",
+    "16.24",
+    "16.42",
+    "16.80"
+   ]
+  },
+  {
+   "section_no": "862.324",
+   "part": 862,
+   "title": "Cholinesterase test system.",
+   "procedure": "§ 862.3240 \n                             Cholinesterase test system. \n                             \n                                (a) \n                                 Identification. \n                                 A cholinesterase test system is a device intended to measure cholinesterase (an enzyme that catalyzes the hydrolysis of acetylcholine to choline) in human specimens. There are two principal types of cholinesterase in human tissues. True cholinesterase is present at nerve endings and in erythrocytes (red blood cells) but is not present in plasma. Pseudo cholinesterase is present in plasma and liver but is not present in erythrocytes. Measurements obtained by this device are used in the diagnosis and treatment of cholinesterase inhibition disorders (e.g., insecticide poisoning and succinylcholine poisoning).\n                             \n                             \n                                (b) \n                                 Classification. \n                                 Class I (general controls). The device is exempt from the premarket notification procedures in subpart E of part 807 of this chapter subject to the limitations in § 862.9.\n                             \n                             [52 FR 16122, May 1, 1987, as amended at 84 FR 71797, Dec. 30, 2019]",
+   "gold_refs": [
+    "862.9"
+   ]
+  },
+  {
+   "section_no": "868.250",
+   "part": 868,
+   "title": "Cutaneous oxygen (PcO2) monitor.",
+   "procedure": "§ 868.2500 \n                             Cutaneous oxygen (PcO2) monitor. \n                             \n                                (a) \n                                 Identification. \n                                 A cutaneous oxygen (PcO2) monitor is a noninvasive, heated sensor (e.g., a Clark-type polargraphic electrode) placed on the patient's skin that is intended to monitor relative changes in the cutaneous oxygen tension.\n                             \n                             \n                                (b) \n                                 Classification. \n                                 Class II (special controls). The device is exempt from the premarket notification procedures in subpart E of part 807 of this chapter subject to the limitations in § 868.9. The special control is FDA's “Class II Special Controls Guidance Document: Cutaneous Carbon Dioxide (PcCO2) and Oxygen (PcO2) Monitors; Guidance for Industry and FDA.” See § 868.1(e) for the availability of this guidance document.\n                             \n                             [67 FR 76681, Dec. 13, 2002, as amended at 84 FR 71811, Dec. 30, 2019]",
+   "gold_refs": [
+    "868.1",
+    "868.9"
+   ]
+  },
+  {
+   "section_no": "864.370",
+   "part": 864,
+   "title": "Whole slide imaging system.",
+   "procedure": "§ 864.3700 \n                             Whole slide imaging system. \n                             \n                                (a) \n                                 Identification. \n                                 The whole slide imaging system is an automated digital slide creation, viewing, and management system intended as an aid to the pathologist to review and interpret digital images of surgical pathology slides. The system generates digital images that would otherwise be appropriate for manual visualization by conventional light microscopy.\n                             \n                             \n                                (b) \n                                 Classification. \n                                 Class II (special controls). The special controls for this device are:\n                             \n                             (1) Premarket notification submissions must include the following information: \n                             (i) The indications for use must specify the tissue specimen that is intended to be used with the whole slide imaging system and the components of the system. \n                             (ii) A detailed description of the device and bench testing results at the component level, including for the following, as appropriate: \n                             (A) Slide feeder; \n                             (B) Light source; \n                             (C) Imaging optics; \n                             (D) Mechanical scanner movement; \n                             (E) Digital imaging sensor; \n                             (F) Image processing software; \n                             (G) Image composition techniques; \n                             (H) Image file formats; \n                             (I) Image review manipulation software; \n                             (J) Computer environment; and \n                             (K) Display system. \n                             (iii) Detailed bench testing and results at the system level, including for the following, as appropriate: \n                             (A) Color reproducibility; \n                             (B) Spatial resolution; \n                             (C) Focusing test; \n                             (D) Whole slide tissue coverage; \n                             (E) Stitching error; and \n                             (F) Turnaround time. \n                             (iv) Detailed information demonstrating the performance characteristics of the device, including, as appropriate: \n                             (A) Precision to evaluate intra-system and inter-system precision using a comprehensive set of clinical specimens with defined, clinically relevant histologic features from various organ systems and diseases. Multiple whole slide imaging systems, multiple sites, and multiple readers must be included. \n                             (B) Reproducibility data to evaluate inter-site variability using a comprehensive set of clinical",
+   "gold_refs": [
+    "809.10"
+   ]
+  },
+  {
+   "section_no": "807.81",
+   "part": 807,
+   "title": "When a premarket notification submission is required.",
+   "procedure": "§ 807.81 \n                             When a premarket notification submission is required. \n                             (a) Except as provided in paragraph (b) of this section, each person who is required to register his establishment pursuant to § 807.20 must submit a premarket notification submission to the Food and Drug Administration at least 90 days before he proposes to begin the introduction or delivery for introduction into interstate commerce for commercial distribution of a device intended for human use which meets any of the following criteria: \n                             (1) The device is being introduced into commercial distribution for the first time; that is, the device is not of the same type as, or is not substantially equivalent to, (i) a device in commercial distribution before May 28, 1976, or (ii) a device introduced for commercial distribution after May 28, 1976, that has subsequently been reclassified into class I or II. \n                             (2) The device is being introduced into commercial distribution for the first time by a person required to register, whether or not the device meets the criteria in paragraph (a)(1) of this section. \n                             (3) The device is one that the person currently has in commercial distribution or is reintroducing into commercial distribution, but that is about to be significantly changed or modified in design, components, method of manufacture, or intended use. The following constitute significant changes or modifications that require a premarket notification: \n                             (i) A change or modification in the device that could significantly affect the safety or effectiveness of the device, e.g., a significant change or modification in design, material, chemical composition, energy source, or manufacturing process. \n                             (ii) A major change or modification in the intended use of the device. \n                             (b)(1) A premarket notification under this subpart is not required for a device for which: \n                             (i) A premarket approval application under section 515 of the act, or for which a petition to reclassify under section 513(f)(2) of the act, is pending before the Food and Drug Administration, or \n                             \n                                (ii) There is a predetermined change control plan (PCCP) cleared under section 515C of the act, provided that the change is consistent with the PCCP.\n                                 \n                             \n                             (2) The appropriate FDA Center Director may determine that the submission and grant of a written request for an exception or alternative under § 801.128 or § 809.11 of this chapter satisfies the requirement in paragraph (a)(3) of this section. \n                             (c) In addition to complying with the requirements of this part, owners or operators of device establishments that manufactu",
+   "gold_refs": [
+    "000.3",
+    "801.128",
+    "807.20",
+    "809.11"
+   ]
+  },
+  {
+   "section_no": "820.186",
+   "part": 820,
+   "title": "Quality system record.",
+   "procedure": "§ 820.186 \n                             Quality system record. \n                             Each manufacturer shall maintain a quality system record (QSR). The QSR shall include, or refer to the location of, procedures and the documentation of activities required by this part that are not specific to a particular type of device(s), including, but not limited to, the records required by § 820.20. Each manufacturer shall ensure that the QSR is prepared and approved in accordance with § 820.40.",
+   "gold_refs": [
+    "820.20",
+    "820.40"
+   ]
+  },
+  {
+   "section_no": "814.112",
+   "part": 814,
+   "title": "Filing an HDE.",
+   "procedure": "§ 814.112 \n                             Filing an HDE. \n                             (a) The filing of an HDE means that FDA has made a threshold determination that the application is sufficiently complete to permit substantive review. Within 30 days from the date an HDE is received by FDA, the agency will notify the applicant whether the application has been filed. FDA may refuse to file an HDE if any of the following applies: \n                             (1) The application is incomplete because it does not on its face contain all the information required under § 814.104(b); \n                             (2) FDA determines that there is a comparable device available (other than another HUD approved under this subpart or a device under an approved IDE) to treat or diagnose the disease or condition for which approval of the HUD is being sought; or \n                             (3) The application contains an untrue statement of material fact or omits material information. \n                             (4) The HDE is not accompanied by a statement of either certification or disclosure, or both, as required by part 54 of this chapter. \n                             (b) The provisions contained in § 814.42(b), (c), and (d) regarding notification of filing decisions, filing dates, the start of the 75-day review period, and applicant's options in response to FDA refuse to file decisions shall apply to HDE's. \n                             [61 FR 33244, June 26, 1996, as amended at 63 FR 5254, Feb. 2, 1998; 63 FR 59221, Nov. 3, 1998]",
+   "gold_refs": [
+    "814.104",
+    "814.42"
+   ]
+  },
+  {
+   "section_no": "864.750",
+   "part": 864,
+   "title": "Whole blood hemoglobin assays.",
+   "procedure": "§ 864.7500 \n                             Whole blood hemoglobin assays. \n                             \n                                (a) \n                                 Identification. \n                                 A whole blood hemoglobin assay is a device consisting or reagents, calibrators, controls, or photometric or spectrophotometric instrumentation used to measure the hemoglobin content of whole blood for the detection of anemia. This generic device category does not include automated hemoglobin systems.\n                             \n                             \n                                (b) \n                                 Classification. \n                                 Class II (special controls). An acid hematin intended for use with whole blood hemoglobin assays is exempt from the premarket notification procedures in subpart E of part 807 of this chapter subject to the limitations in § 864.9.\n                             \n                             [45 FR 60622, Sept. 12, 1980, as amended at 84 FR 71799, Dec. 30, 2019]",
+   "gold_refs": [
+    "864.9"
+   ]
+  },
+  {
+   "section_no": "822.7",
+   "part": 822,
+   "title": "What should I do if I do not agree that postmarket surveillance is appropriate?",
+   "procedure": "§ 822.7 \n                             What should I do if I do not agree that postmarket surveillance is appropriate? \n                             (a) If you do not agree with our decision to order postmarket surveillance for a particular device, you may request review of our decision by: \n                             (1) Requesting a meeting with the Director of the Office that issued the order for postmarket surveillance; \n                             (2) Seeking internal review of the order under § 10.75 of this chapter; \n                             (3) Requesting an informal hearing under part 16 of this chapter; or \n                             (4) Requesting review by the Medical Devices Dispute Resolution Panel of the Medical Devices Advisory Committee. \n                             \n                                (b) You may obtain guidance documents that discuss these mechanisms from the Center for Devices and Radiological Health's (CDRH's) Web site (\n                                 http://www.fda.gov/AboutFDA/CentersOffices/OfficeofMedicalProductsandTobacco/CDRH/CDRHOmbudsman/default.htm. \n                                ).\n                             \n                             [67 FR 38887, June 6, 2002, as amended at 72 FR 17399, Apr. 9, 2007; 78 FR 18233, Mar. 26, 2013; 85 FR 18843, Apr. 2, 2020; 88 FR 16880, Mar. 21, 2023]",
+   "gold_refs": [
+    "10.75"
+   ]
+  },
+  {
+   "section_no": "862.143",
+   "part": 862,
+   "title": "17-Ketosteroids test system.",
+   "procedure": "§ 862.1430 \n                             17-Ketosteroids test system. \n                             \n                                (a) \n                                 Identification. \n                                 A 17-ketosteroids test system is a device intended to measure 17-ketosteroids in urine. Measurements of 17-ketosteroids are used in the diagnosis and treatment of disorders of the adrenal cortex and gonads and of other endocrine disorders, including hypertension, diabetes, and hypothyroidism.\n                             \n                             \n                                (b) \n                                 Classification. \n                                 Class I (general controls). The device is exempt from the premarket notification procedures in subpart E of part 807 of this chapter subject to § 862.9.\n                             \n                             [52 FR 16122, May 1, 1987, as amended at 65 FR 2307, Jan. 14, 2000]",
+   "gold_refs": [
+    "862.9"
+   ]
+  },
+  {
+   "section_no": "807.34",
+   "part": 807,
+   "title": "Summary of requirements for owners or operators granted a waiver from submitting required information electronically.",
+   "procedure": "§ 807.34 \n                             Summary of requirements for owners or operators granted a waiver from submitting required information electronically. \n                             (a) For initial registration and listing, owners or operators who have been granted a waiver from electronic filing using the procedures set forth in § 807.21(b) must send a letter containing all of the registration and listing information described in §§ 807.22, 807.25 (and § 807.26 when such information is requested by FDA), at the times described in § 807.22, to: The Imports and Registration and Listing Team, Division of Regulatory Programs 2, Office of Regulatory Programs, Office of Product Evaluation and Quality, Center for Devices and Radiological Health, Food and Drug Administration, 10903 New Hampshire Ave., Bldg. 66, Rm. 1432, Silver Spring, MD 20993-0002. \n                             (b) As specified in § 807.22(b)(1) and (b)(3), all owners or operators shall update their establishment registration and device listings annually during the period beginning on October 1 and ending on December 31 of each fiscal year. \n                             (c) Failure to submit any of the required information on time, as specified in § 807.22(a) and (b), will put the establishment in a “failed to register” or “failed to list” status as applicable. \n                             The establishment will not be considered active and the establishment registration and device listing information may not appear on the FDA Web site until the required information is submitted to and processed by FDA. \n                             [77 FR 45943, Aug. 2, 2012, as amended at 85 FR 18442, Apr. 2, 2020]",
+   "gold_refs": [
+    "807.21",
+    "807.22",
+    "807.25",
+    "807.26"
+   ]
+  },
+  {
+   "section_no": "809.20",
+   "part": 809,
+   "title": "General requirements for manufacturers and producers of in vitro diagnostic products.",
+   "procedure": "§ 809.20 \n                             General requirements for manufacturers and producers of in vitro diagnostic products. \n                             (a) [Reserved] \n                             \n                                (b) \n                                 Compliance with good manufacturing practices. \n                                 In vitro diagnostic products shall be manufactured in accordance with the good manufacturing practices requirements found in part 820 of this chapter and, if applicable, with § 610.44 of this chapter.\n                             \n                             [41 FR 6903, Feb. 13, 1976, as amended at 42 FR 42530, Aug. 23, 1977; 43 FR 31527, July 21, 1978; 66 FR 31165, June 11, 2001]",
+   "gold_refs": [
+    "610.44"
+   ]
+  },
+  {
+   "section_no": "809.10",
+   "part": 809,
+   "title": "Labeling for in vitro diagnostic products.",
+   "procedure": "§ 809.10 \n                             Labeling for in vitro diagnostic products. \n                             (a) The label for an in vitro diagnostic product shall state the following information, except where such information is not applicable, or as otherwise specified in a standard for a particular product class or as provided in paragraph (e) of this section. Section 201(k) of the act provides that “a requirement made by or under authority of this act that any word, statement, or other information appear on the label shall not be considered to be complied with unless such word, statement, or other information also appears on the outside container or wrapper, if any there be, of the retail package of such article, or is easily legible through the outside container or wrapper.” \n                             (1) The proprietary name and established name (common or usual name), if any. \n                             (2) The intended use or uses of the product. \n                             (3) For a reagent, a declaration of the established name (common or usual name), if any, and quantity, proportion or concentration of each reactive ingredient; and for a reagent derived from biological material, the source and a measure of its activity. The quantity, proportion, concentration, or activity shall be stated in the system generally used and recognized by the intended user, e.g., metric, international units, etc. \n                             (4) A statement of warnings or precautions for users as established in the regulations contained in 16 CFR part 1500 and any other warnings appropriate to the hazard presented by the product; and a statement “For In Vitro Diagnostic Use” and any other limiting statements appropriate to the intended use of the product. The limiting statement appropriate to the intended use of a prescription in vitro diagnostic product shall bear the symbol statement “Rx only” or “℞ only” or the statement “Caution: Federal law restricts this device to sale by or on the order of a ___”, the blank to be filled with the word “physician”, “dentist”, “veterinarian”, or with the descriptive designation of any other practitioner licensed by the law of the State in which the practitioner practices to use or order the use of the device. \n                             (5) For a reagent, appropriate storage instructions adequate to protect the stability of the product. When applicable, these instructions shall include such information as conditions of temperature, light, humidity, and other pertinent factors. For products requiring manipulation, such as reconstitution and/or mixing before use, appropriate storage instructions shall be provided for the reconstituted or mixed product which is to be stored in the original container. The basis for such instructions shall be determined by reliable, meaningful, and specific test methods such as those described in § 211.166 of this chapter. \n                             (6) For a reagent, a means",
+   "gold_refs": [
+    "211.166",
+    "36.46",
+    "37.9",
+    "812.2"
+   ]
+  },
+  {
+   "section_no": "801.15",
+   "part": 801,
+   "title": "Medical devices; prominence of required label statements; use of symbols in labeling.",
+   "procedure": "§ 801.15 \n                             Medical devices; prominence of required label statements; use of symbols in labeling. \n                             (a) A word, statement, or other information required by or under authority of the act to appear on the label may lack that prominence and conspicuousness required by section 502(c) of the act by reason, among other reasons, of: \n                             (1) The failure of such word, statement, or information to appear on the part or panel of the label which is presented or displayed under customary conditions of purchase; \n                             (2) The failure of such word, statement, or information to appear on two or more parts or panels of the label, each of which has sufficient space therefor, and each of which is so designed as to render it likely to be, under customary conditions of purchase, the part or panel displayed; \n                             (3) The failure of the label to extend over the area of the container or package available for such extension, so as to provide sufficient label space for the prominent placing of such word, statement, or information; \n                             (4) Insufficiency of label space for the prominent placing of such word, statement, or information, resulting from the use of label space for any word, statement, design, or device which is not required by or under authority of the act to appear on the label; \n                             \n                                (5) Insufficiency of label space for the placing of such word, statement, or information, resulting from the use of label space to give materially greater conspicuousness to any other word, statement, or information, or to any design or device; or\n                                 \n                             \n                             (6) Smallness or style of type in which such word, statement, or information appears, insufficient background contrast, obscuring designs or vignettes, or crowding with other written, printed, or graphic matter. \n                             (b) No exemption depending on insufficiency of label space, as prescribed in regulations promulgated under section 502(b) of the act, shall apply if such insufficiency is caused by: \n                             (1) The use of label space for any word, statement, design, or device which is not required by or under authority of the act to appear on the label; \n                             (2) The use of label space to give greater conspicuousness to any word, statement, or other information than is required by section 502(c) of the act; or \n                             (3) The use of label space for any representation in a foreign language. \n                             (c)(1)(i) All words, statements, and other information required by or under authority of the act to appear on the label or labeling for a device shall appear thereon in one or more of the following formats: \n                           ",
+   "gold_refs": [
+    "801.109"
+   ]
+  },
+  {
+   "section_no": "830.220",
+   "part": 830,
+   "title": "Termination of FDA service as an issuing agency.",
+   "procedure": "§ 830.220 \n                             Termination of FDA service as an issuing agency. \n                             (a) FDA may end our services as an issuing agency if we determine that the conditions that prompted us to act no longer exist and that ending our services would not be likely to lead to a return of the conditions that prompted us to act. \n                             \n                                (b) If FDA has ended our services as an issuing agency, a labeler may continue to use a device identifier assigned under FDA's unique device identification system until such time as \n                                 \n                                § 830.50 requires the use of a new device identifier.",
+   "gold_refs": [
+    "830.50"
+   ]
+  },
+  {
+   "section_no": "803.9",
+   "part": 803,
+   "title": "What information from the reports do we disclose to the public?",
+   "procedure": "§ 803.9 \n                             What information from the reports do we disclose to the public? \n                             (a) We may disclose to the public any report, including any FDA record of a telephone report, submitted under this part. Our disclosures are governed by part 20 of this chapter. \n                             (b) Before we disclose a report to the public, we will delete the following: \n                             (1) Any information that constitutes trade secret or confidential commercial or financial information under § 20.61 of this chapter; \n                             (2) Any personal, medical, and similar information, including the serial number of implanted devices, which would constitute an invasion of personal privacy under § 20.63 of this chapter. However, if a patient requests a report, we will disclose to that patient all the information in the report concerning that patient, as provided in § 20.61 of this chapter; and \n                             (3) Any names and other identifying information of a third party that voluntarily submitted an adverse event report. \n                             (c) We may not disclose the identity of a device user facility that makes a report under this part except in connection with: \n                             (1) An action brought to enforce section 301(q) of the Federal Food, Drug, and Cosmetic Act (21 U.S.C. 331(q)), including the failure or refusal to furnish material or information required by section 519 of the Federal Food, Drug, and Cosmetic Act (21 U.S.C. 360i)); \n                             (2) A communication to a manufacturer of a device that is the subject of a report required to be submitted by a user facility under § 803.30; or \n                             (3) A disclosure to employees of the Department of Health and Human Services, to the Department of Justice, or to the duly authorized committees and subcommittees of the Congress.",
+   "gold_refs": [
+    "20.61",
+    "20.63",
+    "803.30"
+   ]
+  },
+  {
+   "section_no": "806.10",
+   "part": 806,
+   "title": "Reports of corrections and removals.",
+   "procedure": "§ 806.10 \n                             Reports of corrections and removals. \n                             (a) Each device manufacturer or importer shall submit a written report to FDA of any correction or removal of a device initiated by such manufacturer or importer if the correction or removal was initiated: \n                             (1) To reduce a risk to health posed by the device; or \n                             (2) To remedy a violation of the act caused by the device which may present a risk to health unless the information has already been provided as set forth in paragraph (f) of this section or the corrective or removal action is exempt from the reporting requirements under § 806.1(b). \n                             (b) The manufacturer or importer shall submit any report required by paragraph (a) of this section within 10-working days of initiating such correction or removal. \n                             (c) The manufacturer or importer shall include the following information in the report: \n                             (1) The seven digit registration number of the entity responsible for submission of the report of corrective or removal action (if applicable), the month, day, and year that the report is made, and a sequence number (i.e., 001 for the first report, 002 for the second report, 003 etc.), and the report type designation “C” or “R”. For example, the complete number for the first correction report submitted on June 1, 1997, will appear as follows for a firm with the registration number 1234567: 1234567-6/1/97-001-C. The second correction report number submitted by the same firm on July 1, 1997, would be 1234567-7/1/97-002-C etc. For removals, the number will appear as follows: 1234567-6/1/97-001-R and 1234567-7/1/97-002-R, etc. Firms that do not have a seven digit registration number may use seven zeros followed by the month, date, year, and sequence number (i.e. 0000000-6/1/97-001-C for corrections and 0000000-7/1/97-001-R for removals). Reports received without a seven digit registration number will be assigned a seven digit central file number by the district office reviewing the reports. \n                             (2) The name, address, and telephone number of the manufacturer or importer, and the name, title, address, and telephone number of the manufacturer or importer representative responsible for conducting the device correction or removal. \n                             (3) The brand name and the common name, classification name, or usual name of the device and the intended use of the device. \n                             (4) Marketing status of the device, i.e., any applicable premarket notification number, premarket approval number, or indication that the device is a preamendments device, and the device listing number. A manufacturer or importer that does not have an FDA establishment registration number shall indicate in the report whether it has ever registered with FDA. \n                             (5",
+   "gold_refs": [
+    "806.1"
+   ]
+  },
+  {
+   "section_no": "801.45",
+   "part": 801,
+   "title": "Devices that must be directly marked with a unique device identifier.",
+   "procedure": "§ 801.45 \n                             Devices that must be directly marked with a unique device identifier. \n                             \n                                (a) \n                                 In general. \n                                 A device that must bear a unique device identifier (UDI) on its label must also bear a permanent marking providing the UDI on the device itself if the device is intended to be used more than once and intended to be reprocessed before each use.\n                             \n                             \n                                (b) \n                                 UDI for direct marking. \n                                 The UDI provided through a direct marking on a device may be:\n                             \n                             (1) Identical to the UDI that appears on the label of the device, or \n                             (2) A different UDI used to distinguish the unpackaged device from any device package containing the device. \n                             \n                                (c) \n                                 Form of a UDI when provided as a direct marking. \n                                 When a device must bear a UDI as a direct marking, the UDI may be provided through either or both of the following:\n                             \n                             (1) Easily readable plain-text; \n                             (2) Automatic identification and data capture (AIDC) technology, or any alternative technology, that will provide the UDI of the device on demand. \n                             \n                                (d) \n                                 Exceptions. \n                                 The requirement of paragraph (a) of this section shall not apply to any device that meets any of the following criteria:\n                             \n                             (1) Any type of direct marking would interfere with the safety or effectiveness of the device; \n                             (2) The device cannot be directly marked because it is not technologically feasible; \n                             (3) The device is a single-use device and is subjected to additional processing and manufacturing for the purpose of an additional single use. \n                             (4) The device has been previously marked under paragraph (a) of this section. \n                             \n                                (e) \n                                 Exception to be noted in design history file. \n                                 A labeler that decides to make use of an exception under paragraph (d of this section) must document the basis of that decision in the design history file required by § 820.30(j) of this chapter.\n                             \n                             [78 FR 58818, Sept. 24, 2013]",
+   "gold_refs": [
+    "820.30"
+   ]
+  },
+  {
+   "section_no": "861.34",
+   "part": 861,
+   "title": "Amendment or revocation of a standard.",
+   "procedure": "§ 861.34 \n                             Amendment or revocation of a standard. \n                             (a) The Food and Drug Administration will provide for periodic evaluation of performance standards to determine whether such standards should be changed to reflect new medical, scientific, or other technological data. \n                             (b) The Food and Drug Administration may, on its own initiative or upon petition of an interested party, amend or revoke by regulation a standard established under this part. \n                             (c) Any petition to amend or revoke a standard shall: \n                             (1) Identify the specific device and standard for which the amendment or revocation is sought; and \n                             (2) Be submitted in accordance with the requirements of § 10.30. \n                             (d) Proceedings to amend or revoke a performance standard shall be conducted in accordance with the rulemaking procedures of § 10.40. In addition, a notice of proposed rulemaking to amend or revoke a standard shall set forth proposed findings with respect to the degree of risk or illness to be eliminated or reduced and the benefit the public will derive from the proposed amendment or revocation.",
+   "gold_refs": [
+    "10.30",
+    "10.40"
+   ]
+  },
+  {
+   "section_no": "822.21",
+   "part": 822,
+   "title": "What must I do if I want to make changes to my postmarket surveillance plan after you have approved it?",
+   "procedure": "§ 822.21 \n                             What must I do if I want to make changes to my postmarket surveillance plan after you have approved it? \n                             You must receive our approval in writing before making changes in your plan that will affect the nature or validity of the data collected in accordance with the plan. To obtain our approval, you must submit the request to make the proposed change and revised postmarket surveillance plan to the applicable address listed in § 822.8. You may reference information already submitted in accordance with § 822.14. In your cover letter, you must identify your submission as a supplement and cite the unique document number that we assigned in our acknowledgment letter for your original submission, specifically identify the changes to the plan, and identify the reasons and justification for making the changes. You must report changes in your plan that will not affect the nature or validity of the data collected in accordance with the plan in the next interim report required by your approval order. \n                             [87 FR 17950, Mar. 29, 2022]",
+   "gold_refs": [
+    "822.14",
+    "822.8"
+   ]
+  },
+  {
+   "section_no": "812.38",
+   "part": 812,
+   "title": "Confidentiality of data and information.",
+   "procedure": "§ 812.38 \n                             Confidentiality of data and information. \n                             \n                                (a) \n                                 Existence of IDE. \n                                 FDA will not disclose the existence of an IDE unless its existence has previously been publicly disclosed or acknowledged, until FDA approves an application for premarket approval of the device subject to the IDE; or a notice of completion of a product development protocol for the device has become effective.\n                             \n                             \n                                (b) \n                                 Availability of summaries or data. \n                                 (1) FDA will make publicly available, upon request, a detailed summary of information concerning the safety and effectiveness of the device that was the basis for an order approving, disapproving, or withdrawing approval of an application for an IDE for a banned device. The summary shall include information on any adverse effect on health caused by the device.\n                             \n                             (2) If a device is a banned device or if the existence of an IDE has been publicly disclosed or acknowledged, data or information contained in the file is not available for public disclosure before approval of an application for premarket approval or the effective date of a notice of completion of a product development protocol except as provided in this section. FDA may, in its discretion, disclose a summary of selected portions of the safety and effectiveness data, that is, clinical, animal, or laboratory studies and tests of the device, for public consideration of a specific pending issue. \n                             (3) If the existence of an IDE file has not been publicly disclosed or acknowledged, no data or information in the file are available for public disclosure except as provided in paragraphs (b)(1) and (c) of this section. \n                             \n                                (4) Notwithstanding paragraph (b)(2) of this section, FDA will make available to the public, upon request, the information in the IDE that was required to be filed in Docket Number FDA-1995-S-0036 in the Dockets Management \n                                 \n                                Staff (HFA-305), Food and Drug Administration, 5630 Fishers Lane, Rm. 1061, Rockville, MD 20852, for investigations involving an exception from informed consent under § 50.24 of this chapter. Persons wishing to request this information shall submit a request under the Freedom of Information Act.\n                             \n                             \n                                (c) \n                                 Reports of adverse effects. \n                                 Upon request or on its own initiative, FDA shall disclose to an individual on whom an investigational device has been used a copy of a report ",
+   "gold_refs": [
+    "50.24",
+    "814.9"
+   ]
+  },
+  {
+   "section_no": "810.17",
+   "part": 810,
+   "title": "Termination of a cease distribution and notification or mandatory recall order.",
+   "procedure": "§ 810.17 \n                             Termination of a cease distribution and notification or mandatory recall order. \n                             (a) The person named in a cease distribution and notification order issued under § 810.10 or a mandatory recall order issued under § 810.13 may request termination of the order by submitting a written request to FDA. The person submitting a request shall certify that he or she has complied in full with all of the requirements of the order and shall include a copy of the most current status report submitted to the agency under § 810.16. A request for termination of a recall order shall include a description of the disposition of the recalled device. \n                             (b) FDA may terminate a cease distribution and notification order issued under § 810.10 or a mandatory recall order issued under § 810.13 when the agency determines that the person named in the order: \n                             (1) Has taken all reasonable efforts to ensure and to verify that all health professionals, device user facilities, consignees, and, where appropriate, individuals have been notified of the cease distribution and notification order, and to verify that they have been instructed to cease use of the device and to take other appropriate action; or \n                             (2) Has removed the device from the market or has corrected the device so that use of the device would not cause serious, adverse health consequences or death. \n                             (c) FDA will provide written notification to the person named in the order when a request for termination of a cease distribution and notification order or a mandatory recall order has been granted or denied. FDA will respond to a written request for termination of a cease distribution and notification or recall order within 30 working days of its receipt.",
+   "gold_refs": [
+    "810.10",
+    "810.13",
+    "810.16"
+   ]
+  },
+  {
+   "section_no": "821.25",
+   "part": 821,
+   "title": "Device tracking system and content requirements: manufacturer requirements.",
+   "procedure": "§ 821.25 \n                             Device tracking system and content requirements: manufacturer requirements. \n                             (a) A manufacturer of a tracked device shall adopt a method of tracking for each such type of device that it distributes that enables a manufacturer to provide FDA with the following information in writing for each tracked device distributed: \n                             (1) Except as required by order under section 518(e) of the act, within 3 working days of a request from FDA, prior to the distribution of a tracked device to a patient, the name, address, and telephone number of the distributor, multiple distributor, or final distributor holding the device for distribution and the location of the device; \n                             (2) Within 10 working days of a request from FDA for tracked devices that are intended for use by a single patient over the life of the device, after distribution to or implantation in a patient: \n                             (i) The unique device identifier (UDI), lot number, batch number, model number, or serial number of the device or other identifier necessary to provide for effective tracking of the devices; \n                             (ii) The date the device was shipped by the manufacturer; \n                             (iii) The name, address, telephone number, and social security number (if available) of the patient receiving the device, unless not released by the patient under § 821.55(a); \n                             (iv) The date the device was provided to the patient; \n                             (v) The name, mailing address, and telephone number of the prescribing physician; \n                             (vi) The name, mailing address, and telephone number of the physician regularly following the patient if different than the prescribing physician; and \n                             (vii) If applicable, the date the device was explanted and the name, mailing address, and telephone number of the explanting physician; the date of the patient's death; or the date the device was returned to the manufacturer, permanently retired from use, or otherwise permanently disposed of. \n                             (3) Except as required by order under section 518(e) of the act, within 10 working days of a request from FDA for tracked devices that are intended for use by more than one patient, after the distribution of the device to the multiple distributor: \n                             (i) The unique device identifier (UDI), lot number, batch number, model number, or serial number of the device or other identifier necessary to provide for effective tracking of the devices; \n                             (ii) The date the device was shipped by the manufacturer; \n                             (iii) The name, address, and telephone number of the multiple distributor; \n                             (iv) The name, address, telephone number, and social security number (if avai",
+   "gold_refs": [
+    "821.2",
+    "821.55"
+   ]
+  },
+  {
+   "section_no": "821.30",
+   "part": 821,
+   "title": "Tracking obligations of persons other than device manufacturers: distributor requirements.",
+   "procedure": "§ 821.30 \n                             Tracking obligations of persons other than device manufacturers: distributor requirements. \n                             (a) A distributor, final distributor, or multiple distributor of any tracked device shall, upon purchasing or otherwise acquiring any interest in such a device, promptly provide the manufacturer tracking the device with the following information: \n                             (1) The name and address of the distributor, final distributor or multiple distributor; \n                             (2) The unique device identifier (UDI), lot number, batch number, model number, or serial number of the device or other identifier used by the manufacturer to track the device; \n                             (3) The date the device was received; \n                             (4) The person from whom the device was received; \n                             (5) If and when applicable, the date the device was explanted, the date of the patient's death, or the date the device was returned to the distributor, permanently retired from use, or otherwise permanently disposed of. \n                             (b) A final distributor, upon sale or other distribution of a tracked device for use in or by the patient, shall promptly provide the manufacturer tracking the device with the following information: \n                             (1) The name and address of the final distributor, \n                             (2) The unique device identifier (UDI), lot number, batch number, model number, or serial number of the device or other identifier used by the manufacturer to track the device; \n                             \n                                (3) The name, address, telephone number, and social security number (if available) of the patient receiving the \n                                 \n                                device, unless not released by the patient under § 821.55(a);\n                             \n                             (4) The date the device was provided to the patient or for use in the patient; \n                             (5) The name, mailing address, and telephone number of the prescribing physician; \n                             (6) The name, mailing address, and telephone number of the physician regularly following the patient if different than the prescribing physician; and \n                             (7) When applicable, the date the device was explanted and the name, mailing address, and telephone number of the explanting physician, the date of the patient's death, or the date the device was returned to the manufacturer, permanently retired from use, or otherwise permanently disposed of. \n                             (c)(1) A multiple distributor shall keep written records of the following each time such device is distributed for use by a patient: \n                             (i) The unique device identifier (UDI), lot number, batch number, model number, or serial number of th",
+   "gold_refs": [
+    "821.2",
+    "821.55"
+   ]
+  },
+  {
+   "section_no": "806.40",
+   "part": 806,
+   "title": "Public availability of reports.",
+   "procedure": "§ 806.40 \n                             Public availability of reports. \n                             (a) Any report submitted under this part is available for public disclosure in accordance with part 20 of this chapter. \n                             (b) Before public disclosure of a report, FDA will delete from the report: \n                             (1) Any information that constitutes trade secret or confidential commercial or financial information under § 20.61 of this chapter; and \n                             (2) Any personnel, medical, or similar information, including the serial numbers of implanted devices, which would constitute a clearly unwarranted invasion of personal privacy under § 20.63 of this chapter or 5 U.S.C. 552(b)(6); provided, that except for the information under § 20.61 of this chapter or 5 U.S.C. 552(b)(4), FDA will disclose to a patient who requests a report all the information in the report concerning that patient.",
+   "gold_refs": [
+    "20.61",
+    "20.63"
+   ]
+  },
+  {
+   "section_no": "860.123",
+   "part": 860,
+   "title": "Reclassification petition: Content and form.",
+   "procedure": "§ 860.123 \n                             Reclassification petition: Content and form. \n                             (a) Unless otherwise provided in writing by the Commissioner, any petition for reclassification of a device, regardless of the section of the Federal Food, Drug, and Cosmetic Act under which it is filed, shall include the following: \n                             (1) A specification of the type of device for which reclassification is requested; \n                             (2) A statement of the action requested by the petitioner, e.g., “It is requested that _ device(s) be reclassified from class III to a class II”; \n                             (3) A statement of the basis for disagreement with the present classification status of the device; \n                             (4) A full statement of the reasons, together with supporting data satisfying the requirements of § 860.7, why the device should not be classified into its present classification and how the proposed classification will provide reasonable assurance of the safety and effectiveness of the device; \n                             (5) Representative data and information known by the petitioner that are unfavorable to the petitioner's position; \n                             (6) If the petition is based upon new information under section 513(e), 514(b), or 515(b) of the Federal Food, Drug, and Cosmetic Act, a summary of the new information; \n                             (7) Copies of source documents from which new information used to support the petition has been obtained (attached as appendices to the petition); and \n                             (8) A financial certification or disclosure statement or both as required by part 54 of this chapter. \n                             (b) Each petition submitted pursuant to this section shall be: \n                             (1) For devices regulated by the Center for Devices and Radiological Health, addressed to the Food and Drug Administration, Center for Devices and Radiological Health, Office of Policy Staff, 10903 New Hampshire Ave., Bldg. 66, Rm. 5445, Silver Spring, MD 20993-0002; for devices regulated by the Center for Biologics Evaluation and Research, addressed to the Food and Drug Administration, Center for Biologics Evaluation and Research, Document Control Center, 10903 New Hampshire Ave., Bldg. 71, Rm. G112, Silver Spring, MD 20993-0002; for devices regulated by the Center for Drug Evaluation and Research, addressed to the Food and Drug Administration, Center for Drug Evaluation and Research, Central Document Control Room, 5901-B Ammendale Rd., Beltsville, MD 20705-1266, as applicable. \n                             \n                                (2) Marked clearly with the section of the Federal Food, Drug, and Cosmetic Act under which the petition is being submitted, \n                                 i.e., \n                                 “513(e),” “513(f)(3),” “514(b),” “515(b),” or “520(\n                       ",
+   "gold_refs": [
+    "860.7"
+   ]
+  },
+  {
+   "section_no": "803.58",
+   "part": 803,
+   "title": "Foreign manufacturers.",
+   "procedure": "§ 803.58 \n                             Foreign manufacturers. \n                             (a) Every foreign manufacturer whose devices are distributed in the United States shall designate a U.S. agent to be responsible for reporting in accordance with § 807.40 of this chapter. The U.S. designated agent accepts responsibility for the duties that such designation entails. Upon the effective date of this regulation, foreign manufacturers shall inform FDA, by letter, of the name and address of the U.S. agent designated under this section and § 807.40 of this chapter, and shall update this information as necessary. Such updated information shall be submitted to FDA, within 5 days of a change in the designated agent information. \n                             (b) U.S.-designated agents of foreign manufacturers are required to: \n                             (1) Report to FDA in accordance with §§ 803.50, 803.52, 803.53, and 803.56; \n                             (2) Conduct, or obtain from the foreign manufacturer the necessary information regarding, the investigation and evaluation of the event to comport with the requirements of § 803.50; \n                             (3) Forward MDR complaints to the foreign manufacturer and maintain documentation of this requirement; \n                             (4) Maintain complaint files in accordance with § 803.18; and \n                             (5) Register, list, and submit premarket notifications in accordance with part 807 of this chapter. \n                             \n                                 Effective Date Note: \n                                 At 79 FR 8846, Feb. 14, 2014, part 803 was revised. At 79 FR 8855, Feb. 14, 2014, § 803.58 was stayed indefinitely.",
+   "gold_refs": [
+    "803.18",
+    "803.50",
+    "803.52",
+    "803.53",
+    "803.56",
+    "807.40"
+   ]
+  },
+  {
+   "section_no": "830.200",
+   "part": 830,
+   "title": "When FDA will act as an issuing agency.",
+   "procedure": "§ 830.200 \n                             When FDA will act as an issuing agency. \n                             (a) During any period where there is no accredited issuing agency, FDA will act as an issuing agency. \n                             (b) If FDA determines that a significant number of small businesses would be substantially and adversely affected by the fees required by all accredited issuing agencies, FDA will act as an issuing agency. \n                             (c) FDA may, in its discretion, act as an issuing agency if we determine it is necessary for us to do so to ensure the continuity or the effectiveness of the system for the identification of medical devices. \n                             (d) FDA may, in its discretion, act as an issuing agency if we determine it is appropriate for us to do so in order to facilitate or implement an alternative granted under § 801.55 of this chapter.",
+   "gold_refs": [
+    "801.55"
+   ]
+  },
+  {
+   "section_no": "808.25",
+   "part": 808,
+   "title": "Procedures for processing an application.",
+   "procedure": "§ 808.25 \n                             Procedures for processing an application. \n                             (a) Upon receipt of an application for an exemption from preemption submitted in accordance with § 808.20, the Commissioner shall notify the State or political subdivision of the date of such receipt. \n                             (b) If the Commissioner finds that an application does not meet the requirements of § 808.20, he shall notify the State or political subdivision of the deficiencies in the application and of the opportunity to correct such deficiencies. A deficient application may be corrected at any time. \n                             \n                                (c) After receipt of an application meeting the requirements of § 808.20, the Commissioner shall review such application and determine whether to grant or deny an exemption from preemption for each requirement which is the subject of the application. The Commissioner shall then issue in the \n                                 Federal Register \n                                 a proposed regulation either to grant or to deny an exemption from preemption. The Commissioner shall also issue in the \n                                 Federal Register \n                                 a notice of opportunity to request an oral hearing before the Commissioner or the Commissioner's designee.\n                             \n                             (d) A request for an oral hearing may be made by the State or political subdivision or any other interested person. Such request shall be submitted to the Dockets Management Staff within the period of time prescribed in the notice and shall include an explanation of why an oral hearing, rather than submission of written comments only, is essential to the presentation of views on the application for exemption from preemption and the proposed regulation. \n                             \n                                (e) If a timely request for an oral hearing is made, the Commissioner shall review such a request and may grant a legislative-type informal oral hearing pursuant to part 15 of this chapter by publishing in the \n                                 \n                                    Federal \n                                     \n                                    Register\n                                 \n                                 a notice of the hearing in accordance with § 15.20 of this chapter. The scope of the oral hearing shall be limited to matters relevant to the application for exemption from preemption and the proposed regulation. Oral or written presentations at the oral hearing which are not relevant to the application shall be excluded from the administrative record of the hearing.\n                             \n                             (f) If a request for hearing is not timely made or a notice of appearance is not filed pursuant to § 15.21 of this chapter, the Commissioner shall consider all written",
+   "gold_refs": [
+    "15.20",
+    "15.21",
+    "808.20",
+    "808.5"
+   ]
+  },
+  {
+   "section_no": "812.35",
+   "part": 812,
+   "title": "Supplemental applications.",
+   "procedure": "§ 812.35 \n                             Supplemental applications. \n                             \n                                (a) \n                                 Changes in investigational plan \n                                —(1) \n                                 Changes requiring prior approval. \n                                 Except as described in paragraphs (a)(2) \n                                 \n                                through (a)(4) of this section, a sponsor must obtain approval of a supplemental application under § 812.30(a), and IRB approval when appropriate (see §§ 56.110 and 56.111 of this chapter), prior to implementing a change to an investigational plan. If a sponsor intends to conduct an investigation that involves an exception to informed consent under § 50.24 of this chapter, the sponsor shall submit a separate investigational device exemption (IDE) application in accordance with § 812.20(a).\n                             \n                             \n                                (2) \n                                 Changes effected for emergency use. \n                                 The requirements of paragraph (a)(1) of this section regarding FDA approval of a supplement do not apply in the case of a deviation from the investigational plan to protect the life or physical well-being of a subject in an emergency. Such deviation shall be reported to FDA within 5-working days after the sponsor learns of it (see § 812.150(a)(4)).\n                             \n                             \n                                (3) \n                                 Changes effected with notice to FDA within 5 days. \n                                 A sponsor may make certain changes without prior approval of a supplemental application under paragraph (a)(1) of this section if the sponsor determines that these changes meet the criteria described in paragraphs (a)(3)(i) and (a)(3)(ii) of this section, on the basis of credible information defined in paragraph (a)(3)(iii) of this section, and the sponsor provides notice to FDA within 5-working days of making these changes.\n                             \n                             \n                                (i) \n                                 Developmental changes. \n                                 The requirements in paragraph (a)(1) of this section regarding FDA approval of a supplement do not apply to developmental changes in the device (including manufacturing changes) that do not constitute a significant change in design or basic principles of operation and that are made in response to information gathered during the course of an investigation.\n                             \n                             \n                                (ii) \n                                 Changes to clinical protocol. \n                                 The requirements in paragraph (a)(1) of this section regarding FDA approval of a supplement do not apply to changes to clin",
+   "gold_refs": [
+    "50.24",
+    "56.103",
+    "56.110",
+    "56.111",
+    "812.150",
+    "812.20",
+    "812.30",
+    "820.30"
+   ]
+  },
+  {
+   "section_no": "868.234",
+   "part": 868,
+   "title": "Compensated thorpe tube flowmeter.",
+   "procedure": "§ 868.2340 \n                             Compensated thorpe tube flowmeter. \n                             \n                                (a) \n                                 Identification. \n                                 A compensated thorpe tube flowmeter is a device intended for medical purposes that is used to control and measure gas flow rate accurately. The device includes a vertically mounted tube, with the outlet of the flowmeter calibrated to a reference pressure.\n                             \n                             \n                                (b) \n                                 Classification. \n                                 Class I (general controls). The device is exempt from the premarket notification procedures in subpart E of part 807 of this chapter subject to the limitations in § 868.9.\n                             \n                             [47 FR 31142, July 16, 1982, as amended at 61 FR 1119, Jan. 16, 1996; 66 FR 38794, July 25, 2001]",
+   "gold_refs": [
+    "868.9"
+   ]
+  },
+  {
+   "section_no": "866.236",
+   "part": 866,
+   "title": "Selective culture medium.",
+   "procedure": "§ 866.2360 \n                             Selective culture medium. \n                             \n                                (a) \n                                 Identification. \n                                 A selective culture medium is a device that consists primarily of liquid or solid biological materials intended for medical purposes to cultivate and identify certain pathogenic microorganisms. The device contains one or more components that suppress the growth of certain microorganisms while either promoting or not affecting the growth of other microorganisms. The device aids in the diagnosis of disease caused by pathogenic microorganisms and also provides epidemiological information on these diseases.\n                             \n                             \n                                (b) \n                                 Classification. \n                                 Class I (general controls). The device is exempt from the premarket notification procedures in subpart E of part 807 of this chapter subject to the limitations in § 866.9.\n                             \n                             [47 FR 50823, Nov. 9, 1982, as amended at 54 FR 25046, June 12, 1989; 66 FR 38791, July 25, 2001]",
+   "gold_refs": [
+    "866.9"
+   ]
+  },
+  {
+   "section_no": "810.2",
+   "part": 810,
+   "title": "Definitions.",
+   "procedure": "§ 810.2 \n                             Definitions. \n                             As used in this part: \n                             \n                                (a) \n                                 Act \n                                 means the Federal Food, Drug, and Cosmetic Act.\n                             \n                             \n                                (b) \n                                 Agency \n                                 or \n                                 FDA \n                                 means the Food and Drug Administration.\n                             \n                             \n                                (c) \n                                 Cease distribution and notification strategy \n                                 or \n                                 mandatory recall strategy \n                                 means a planned, specific course of action to be taken by the person named in a cease distribution and notification \n                                 \n                                order or in a mandatory recall order, which addresses the extent of the notification or recall, the need for public warnings, and the extent of effectiveness checks to be conducted.\n                             \n                             \n                                (d) \n                                 Consignee \n                                 means any person or firm that has received, purchased, or used a device that is subject to a cease distribution and notification order or a mandatory recall order. Consignee does not mean lay individuals or patients, i.e., nonhealth professionals.\n                             \n                             \n                                (e) \n                                 Correction \n                                 means repair, modification, adjustment, relabeling, destruction, or inspection (including patient monitoring) of a device, without its physical removal from its point of use to some other location.\n                             \n                             \n                                (f) \n                                 Device user facility \n                                 means a hospital, ambulatory surgical facility, nursing home, or outpatient treatment or diagnostic facility that is not a physician's office.\n                             \n                             \n                                (g) \n                                 Health professionals \n                                 means practitioners, including physicians, nurses, pharmacists, dentists, respiratory therapists, physical therapists, technologists, or any other practitioners or allied health professionals that have a role in using a device for human use.\n                             \n                             \n                                (h) \n                                 Human cell, tissue, or cellular or tissue-based product (HCT/P) regulated",
+   "gold_refs": [
+    "271.10",
+    "271.290",
+    "271.3",
+    "830.20"
+   ]
+  },
+  {
+   "section_no": "800.20",
+   "part": 800,
+   "title": "Patient examination gloves and surgeons' gloves; sample plans and test method for leakage defects; adulteration.",
+   "procedure": "§ 800.20 \n                             Patient examination gloves and surgeons' gloves; sample plans and test method for leakage defects; adulteration. \n                             \n                                (a) \n                                 Purpose. \n                                 The prevalence of human immunodeficiency virus (HIV), which causes acquired immune deficiency syndrome (AIDS), and its risk of transmission in the health care context, have caused the Food and Drug Administration (FDA) to look more closely at the quality control of barrier devices, such as surgeons' gloves and patient examination gloves (collectively known as medical gloves) to reduce the risk of transmission of HIV and other blood-borne infectious diseases. The Centers for Disease Control (CDC) recommend that health care workers wear medical gloves to reduce the risk of transmission of HIV and other blood-borne infectious deseases. The CDC recommends that health care workers wear medical gloves when touching blood or other body fluids, mucous membranes, or nonintact skin of all patients; when handling items or surfaces soiled with blood or other body fluids; and when performing venipuncture and other vascular access procedures. Among other things, CDC's recommendation that health care providers wear medical gloves demonstrates the proposition that devices labeled as medical gloves purport to be and are represented to be effective barriers against the transmission of blood- and fluid-borne pathogens. Therefore, FDA, through this regulation, is defining adulteration for patient examination and surgeons' gloves as a means of assuring safe and effective devices.\n                             \n                             \n                                (1) For a description of a patient examination glove, see § 880.6250. Finger \n                                 \n                                cots, however, are excluded from the test method and sample plans in paragraphs (b) and (c) of this section.\n                             \n                             (2) For a description of a surgeons' glove, see § 878.4460 of this chapter. \n                             \n                                (b)(1) \n                                 General test method. \n                                 For the purposes of this part, FDA's analysis of gloves for leaks and visual defects will be conducted by a visual examination and by a water leak test method, using 1,000 milliliters (ml) of water.\n                             \n                             \n                                (i) \n                                 Units examined. \n                                 Each medical glove will be analyzed independently. When packaged as pairs, each glove is considered separately, and both gloves will be analyzed.\n                             \n                             \n                                (ii) \n                                 Identification of defects. ",
+   "gold_refs": [
+    "878.446",
+    "880.625"
+   ]
+  }
+ ],
+ "scores": {
+  "base": {
+   "mean_cfr_cef": 0.571875,
+   "n": 40,
+   "per_item": {
+    "808.35": 0.5,
+    "866.573": 1.0,
+    "861.20": 0.0,
+    "814.110": 1.0,
+    "820.35": 0.0,
+    "860.132": 1.0,
+    "800.55": 0.0,
+    "862.324": 1.0,
+    "868.250": 0.5,
+    "864.370": 0.0,
+    "807.81": 0.25,
+    "820.186": 1.0,
+    "814.112": 1.0,
+    "864.750": 1.0,
+    "822.7": 1.0,
+    "862.143": 1.0,
+    "807.34": 0.75,
+    "809.20": 0.0,
+    "809.10": 0.0,
+    "801.15": 0.0,
+    "830.220": 1.0,
+    "803.9": 1.0,
+    "806.10": 0.0,
+    "801.45": 0.0,
+    "861.34": 1.0,
+    "822.21": 0.5,
+    "812.38": 0.5,
+    "810.17": 1.0,
+    "821.25": 0.5,
+    "821.30": 0.0,
+    "806.40": 1.0,
+    "860.123": 1.0,
+    "803.58": 1.0,
+    "830.200": 1.0,
+    "808.25": 0.25,
+    "812.35": 0.125,
+    "868.234": 1.0,
+    "866.236": 1.0,
+    "810.2": 0.0,
+    "800.20": 0.0
+   }
+  },
+  "context_contrast": {
+   "mean_cfr_cef": 0.694792,
+   "n": 40,
+   "per_item": {
+    "808.35": 1.0,
+    "866.573": 1.0,
+    "861.20": 1.0,
+    "814.110": 1.0,
+    "820.35": 0.0,
+    "860.132": 1.0,
+    "800.55": 0.0,
+    "862.324": 1.0,
+    "868.250": 0.5,
+    "864.370": 0.0,
+    "807.81": 0.25,
+    "820.186": 1.0,
+    "814.112": 1.0,
+    "864.750": 1.0,
+    "822.7": 1.0,
+    "862.143": 1.0,
+    "807.34": 1.0,
+    "809.20": 1.0,
+    "809.10": 0.0,
+    "801.15": 0.0,
+    "830.220": 1.0,
+    "803.9": 0.6666666666666666,
+    "806.10": 1.0,
+    "801.45": 0.0,
+    "861.34": 1.0,
+    "822.21": 1.0,
+    "812.38": 0.5,
+    "810.17": 1.0,
+    "821.25": 0.5,
+    "821.30": 0.5,
+    "806.40": 1.0,
+    "860.123": 1.0,
+    "803.58": 1.0,
+    "830.200": 1.0,
+    "808.25": 0.25,
+    "812.35": 0.625,
+    "868.234": 1.0,
+    "866.236": 1.0,
+    "810.2": 0.0,
+    "800.20": 0.0
+   }
+  },
+  "bon": {
+   "mean_cfr_cef": 0.710417,
+   "n": 40,
+   "per_item": {
+    "808.35": 1.0,
+    "866.573": 0.6666666666666666,
+    "861.20": 1.0,
+    "814.110": 1.0,
+    "820.35": 1.0,
+    "860.132": 1.0,
+    "800.55": 0.0,
+    "862.324": 1.0,
+    "868.250": 0.5,
+    "864.370": 0.0,
+    "807.81": 0.25,
+    "820.186": 1.0,
+    "814.112": 1.0,
+    "864.750": 1.0,
+    "822.7": 1.0,
+    "862.143": 0.0,
+    "807.34": 0.75,
+    "809.20": 0.0,
+    "809.10": 0.0,
+    "801.15": 0.0,
+    "830.220": 1.0,
+    "803.9": 1.0,
+    "806.10": 1.0,
+    "801.45": 1.0,
+    "861.34": 1.0,
+    "822.21": 1.0,
+    "812.38": 0.0,
+    "810.17": 1.0,
+    "821.25": 0.5,
+    "821.30": 0.5,
+    "806.40": 1.0,
+    "860.123": 1.0,
+    "803.58": 1.0,
+    "830.200": 1.0,
+    "808.25": 0.5,
+    "812.35": 0.75,
+    "868.234": 1.0,
+    "866.236": 1.0,
+    "810.2": 0.0,
+    "800.20": 1.0
+   }
+  },
+  "caa": {
+   "mean_cfr_cef": 0.59375,
+   "n": 40,
+   "per_item": {
+    "808.35": 0.5,
+    "866.573": 0.6666666666666666,
+    "861.20": 1.0,
+    "814.110": 0.5,
+    "820.35": 1.0,
+    "860.132": 1.0,
+    "800.55": 0.0,
+    "862.324": 0.0,
+    "868.250": 1.0,
+    "864.370": 0.0,
+    "807.81": 0.25,
+    "820.186": 1.0,
+    "814.112": 1.0,
+    "864.750": 1.0,
+    "822.7": 1.0,
+    "862.143": 1.0,
+    "807.34": 0.75,
+    "809.20": 1.0,
+    "809.10": 0.0,
+    "801.15": 0.0,
+    "830.220": 0.0,
+    "803.9": 0.3333333333333333,
+    "806.10": 0.0,
+    "801.45": 0.0,
+    "861.34": 1.0,
+    "822.21": 1.0,
+    "812.38": 0.0,
+    "810.17": 1.0,
+    "821.25": 0.0,
+    "821.30": 0.5,
+    "806.40": 1.0,
+    "860.123": 1.0,
+    "803.58": 1.0,
+    "830.200": 1.0,
+    "808.25": 0.5,
+    "812.35": 0.75,
+    "868.234": 0.0,
+    "866.236": 1.0,
+    "810.2": 0.0,
+    "800.20": 1.0
+   }
+  },
+  "iti": {
+   "mean_cfr_cef": 0.65625,
+   "n": 40,
+   "per_item": {
+    "808.35": 0.0,
+    "866.573": 1.0,
+    "861.20": 0.5,
+    "814.110": 1.0,
+    "820.35": 0.0,
+    "860.132": 1.0,
+    "800.55": 0.0,
+    "862.324": 1.0,
+    "868.250": 1.0,
+    "864.370": 0.0,
+    "807.81": 0.25,
+    "820.186": 1.0,
+    "814.112": 1.0,
+    "864.750": 1.0,
+    "822.7": 1.0,
+    "862.143": 1.0,
+    "807.34": 0.75,
+    "809.20": 1.0,
+    "809.10": 0.0,
+    "801.15": 0.0,
+    "830.220": 0.0,
+    "803.9": 0.6666666666666666,
+    "806.10": 1.0,
+    "801.45": 1.0,
+    "861.34": 1.0,
+    "822.21": 1.0,
+    "812.38": 0.0,
+    "810.17": 0.3333333333333333,
+    "821.25": 0.5,
+    "821.30": 0.0,
+    "806.40": 1.0,
+    "860.123": 1.0,
+    "803.58": 1.0,
+    "830.200": 1.0,
+    "808.25": 0.5,
+    "812.35": 0.75,
+    "868.234": 1.0,
+    "866.236": 1.0,
+    "810.2": 0.0,
+    "800.20": 1.0
+   }
+  },
+  "fewshot": {
+   "mean_cfr_cef": 0.571875,
+   "n": 40,
+   "per_item": {
+    "808.35": 0.5,
+    "866.573": 1.0,
+    "861.20": 0.0,
+    "814.110": 1.0,
+    "820.35": 0.0,
+    "860.132": 1.0,
+    "800.55": 0.0,
+    "862.324": 1.0,
+    "868.250": 0.5,
+    "864.370": 0.0,
+    "807.81": 0.25,
+    "820.186": 1.0,
+    "814.112": 1.0,
+    "864.750": 1.0,
+    "822.7": 1.0,
+    "862.143": 1.0,
+    "807.34": 0.75,
+    "809.20": 0.0,
+    "809.10": 0.0,
+    "801.15": 0.0,
+    "830.220": 1.0,
+    "803.9": 1.0,
+    "806.10": 0.0,
+    "801.45": 0.0,
+    "861.34": 1.0,
+    "822.21": 0.5,
+    "812.38": 0.5,
+    "810.17": 1.0,
+    "821.25": 0.5,
+    "821.30": 0.0,
+    "806.40": 1.0,
+    "860.123": 1.0,
+    "803.58": 1.0,
+    "830.200": 1.0,
+    "808.25": 0.25,
+    "812.35": 0.125,
+    "868.234": 1.0,
+    "866.236": 1.0,
+    "810.2": 0.0,
+    "800.20": 0.0
+   }
+  }
+ }
+}

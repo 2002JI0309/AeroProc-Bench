@@ -1,0 +1,114 @@
+{
+ "judge_validation_task_d": {
+  "design": "one annotator, blinded to the judge's verdict; stratified over 15 systems; 18 judgments repeated",
+  "n_primary": 180,
+  "n_systems": 15,
+  "all": [
+   0.95,
+   0.9005
+  ],
+  "ambiguous_excluded": [
+   0.9771,
+   0.953
+  ],
+  "open_7b": {
+   "agreement": 1.0,
+   "n": 84,
+   "judge_covered_human_not": 0,
+   "human_covered_judge_not": 0
+  },
+  "frontier": {
+   "agreement": 0.9062,
+   "n": 96,
+   "judge_covered_human_not": 4,
+   "human_covered_judge_not": 0
+  },
+  "repeat_self_consistency": {
+   "agree": 16,
+   "n": 18
+  }
+ },
+ "gold_validation_task_c": {
+  "design": "one maintenance expert; each line shown with one line of context above and below",
+  "per_subset": {
+   "scored_set": {
+    "n": 154,
+    "must_carry": 151,
+    "explicit_check_or_precaution": 51
+   },
+   "corpus_sample": {
+    "n": 60,
+    "must_carry": 58,
+    "explicit_check_or_precaution": 19
+   },
+   "missed_by_lexicon": {
+    "n": 70,
+    "must_carry": 58,
+    "explicit_check_or_precaution": 21
+   }
+  },
+  "categories_all_284": {
+   "explicit_check_or_precaution": 91,
+   "ordinary_procedure_step": 142,
+   "other": 40,
+   "fault_symptom_or_title": 9,
+   "not_decidable": 2
+  }
+ },
+ "blinded_citation_audit_task_a": {
+  "design": "one maintenance expert, blinded to the system, audited every reference emitted by three systems on 40 items",
+  "n_rows": 810,
+  "n_items": 40,
+  "per_system": {
+   "Qwen2.5-7B base": {
+    "emitted_references": 145,
+    "gold_hits": 46,
+    "gold_hit_unjudgeable": 36,
+    "gold_hit_judgeable": 10,
+    "gold_hit_wrong_operation": 4,
+    "non_gold": 99,
+    "non_gold_judgeable": 56,
+    "non_gold_correct_operation": 52
+   },
+   "Qwen2.5-7B SFT": {
+    "emitted_references": 240,
+    "gold_hits": 118,
+    "gold_hit_unjudgeable": 116,
+    "gold_hit_judgeable": 2,
+    "gold_hit_wrong_operation": 0,
+    "non_gold": 122,
+    "non_gold_judgeable": 54,
+    "non_gold_correct_operation": 53
+   },
+   "DeepSeek-V4-Pro": {
+    "emitted_references": 423,
+    "gold_hits": 195,
+    "gold_hit_unjudgeable": 118,
+    "gold_hit_judgeable": 77,
+    "gold_hit_wrong_operation": 36,
+    "non_gold": 228,
+    "non_gold_judgeable": 138,
+    "non_gold_correct_operation": 113
+   }
+  },
+  "pooled": {
+   "emitted_references": 810,
+   "gold_hits": 359,
+   "gold_hit_unjudgeable": 270,
+   "gold_hit_judgeable": 89,
+   "gold_hit_wrong_operation": 40,
+   "non_gold_judgeable": 248,
+   "non_gold_correct_operation": 218
+  },
+  "wrong_operation_by_aspect": {
+   "action_mismatch": 32,
+   "part_or_object_mismatch": 7
+  },
+  "repeat_self_consistency": {
+   "duplicated_outputs": 8,
+   "identical_on_every_row": 6,
+   "compared_rows": 37,
+   "identical_rows": 34
+  }
+ }
+}

@@ -1,0 +1,1879 @@
+{
+ "note": "for each evaluation item: Jaccard similarity of its fault-isolation text to the nearest SFT training item, and whether a training item has an identical gold reference set",
+ "pool_240": {
+  "095e0f671e4483f0": {
+   "max_jaccard": 0.93125,
+   "identical_gold": true
+  },
+  "11ce2e7c84d57b22": {
+   "max_jaccard": 0.45652173913043476,
+   "identical_gold": false
+  },
+  "424c4ad469d4ba75": {
+   "max_jaccard": 0.8878504672897196,
+   "identical_gold": true
+  },
+  "806e398631535b8e": {
+   "max_jaccard": 0.7640449438202247,
+   "identical_gold": false
+  },
+  "55707a51a340f16d": {
+   "max_jaccard": 0.45,
+   "identical_gold": false
+  },
+  "ca8df5b16d74e01e": {
+   "max_jaccard": 0.5652173913043478,
+   "identical_gold": false
+  },
+  "a215cd2eb856155f": {
+   "max_jaccard": 0.20905923344947736,
+   "identical_gold": false
+  },
+  "fbdc49f2e4c0881d": {
+   "max_jaccard": 0.27607361963190186,
+   "identical_gold": false
+  },
+  "e80dfd2bae064643": {
+   "max_jaccard": 0.808,
+   "identical_gold": false
+  },
+  "d491a5c7c78b2a32": {
+   "max_jaccard": 0.4124293785310734,
+   "identical_gold": false
+  },
+  "62fb2f1375fa46ff": {
+   "max_jaccard": 0.554140127388535,
+   "identical_gold": false
+  },
+  "fbca857a9e694ab3": {
+   "max_jaccard": 0.3508771929824561,
+   "identical_gold": false
+  },
+  "bab6ef1e960632b6": {
+   "max_jaccard": 0.3722627737226277,
+   "identical_gold": false
+  },
+  "ded110d2bd141ab4": {
+   "max_jaccard": 0.4523809523809524,
+   "identical_gold": false
+  },
+  "067a912f5cb7704a": {
+   "max_jaccard": 0.7534246575342466,
+   "identical_gold": false
+  },
+  "26c034a9b93c8671": {
+   "max_jaccard": 0.3644859813084112,
+   "identical_gold": false
+  },
+  "992f7c0d1c6dc310": {
+   "max_jaccard": 0.6701030927835051,
+   "identical_gold": false
+  },
+  "bb96dd6b95e6f926": {
+   "max_jaccard": 0.6153846153846154,
+   "identical_gold": true
+  },
+  "019ee4d9a888d156": {
+   "max_jaccard": 0.8253012048192772,
+   "identical_gold": false
+  },
+  "4d0cf4afd22bb2a7": {
+   "max_jaccard": 0.3719806763285024,
+   "identical_gold": false
+  },
+  "0f05ee1f434f5618": {
+   "max_jaccard": 0.9130434782608695,
+   "identical_gold": true
+  },
+  "8932ef0debf2707d": {
+   "max_jaccard": 0.22333333333333333,
+   "identical_gold": false
+  },
+  "833f19aa1028566a": {
+   "max_jaccard": 0.8402777777777778,
+   "identical_gold": false
+  },
+  "b735b31c6b380f2b": {
+   "max_jaccard": 0.4838709677419355,
+   "identical_gold": false
+  },
+  "a10bd11d49d9d45a": {
+   "max_jaccard": 0.8333333333333334,
+   "identical_gold": false
+  },
+  "d92221abd086b47a": {
+   "max_jaccard": 0.5769230769230769,
+   "identical_gold": false
+  },
+  "ce956c49ffec4304": {
+   "max_jaccard": 0.40217391304347827,
+   "identical_gold": false
+  },
+  "93efc0dd68a79411": {
+   "max_jaccard": 0.4264705882352941,
+   "identical_gold": false
+  },
+  "e47de14f3a630c6a": {
+   "max_jaccard": 0.42342342342342343,
+   "identical_gold": false
+  },
+  "178de6ad8e90153d": {
+   "max_jaccard": 0.9724137931034482,
+   "identical_gold": true
+  },
+  "2fd51b1a77b90c9e": {
+   "max_jaccard": 0.5729166666666666,
+   "identical_gold": false
+  },
+  "58226b00518802c5": {
+   "max_jaccard": 0.644808743169399,
+   "identical_gold": false
+  },
+  "0d47f7447aa2c442": {
+   "max_jaccard": 0.4859154929577465,
+   "identical_gold": false
+  },
+  "fb1f02c0dc31ac7a": {
+   "max_jaccard": 0.32432432432432434,
+   "identical_gold": false
+  },
+  "45749472b7d4e489": {
+   "max_jaccard": 0.3271604938271605,
+   "identical_gold": false
+  },
+  "5466c2f2780ea101": {
+   "max_jaccard": 0.32727272727272727,
+   "identical_gold": false
+  },
+  "62c7665b07210aef": {
+   "max_jaccard": 0.8350515463917526,
+   "identical_gold": false
+  },
+  "0f78d37f33cb3d7f": {
+   "max_jaccard": 0.746031746031746,
+   "identical_gold": false
+  },
+  "100e88d4b98ee2c7": {
+   "max_jaccard": 0.3057324840764331,
+   "identical_gold": true
+  },
+  "15d35eccff5dcf34": {
+   "max_jaccard": 0.5192307692307693,
+   "identical_gold": false
+  },
+  "84fbddc274b363a6": {
+   "max_jaccard": 0.45248868778280543,
+   "identical_gold": false
+  },
+  "f22b718748d15848": {
+   "max_jaccard": 0.296875,
+   "identical_gold": false
+  },
+  "eb3274564d41eb95": {
+   "max_jaccard": 0.9395973154362416,
+   "identical_gold": true
+  },
+  "693326d43b235c17": {
+   "max_jaccard": 0.26811594202898553,
+   "identical_gold": false
+  },
+  "936da3c038e1b7a8": {
+   "max_jaccard": 0.63,
+   "identical_gold": true
+  },
+  "63ee1c650b72e68d": {
+   "max_jaccard": 0.7368421052631579,
+   "identical_gold": false
+  },
+  "7514e6e06ec7d000": {
+   "max_jaccard": 0.6338028169014085,
+   "identical_gold": false
+  },
+  "bc34db2c6797d743": {
+   "max_jaccard": 0.3120567375886525,
+   "identical_gold": false
+  },
+  "1e68e69464a4c2d2": {
+   "max_jaccard": 0.5047619047619047,
+   "identical_gold": false
+  },
+  "3361ee9c4eb4d19c": {
+   "max_jaccard": 0.3232758620689655,
+   "identical_gold": false
+  },
+  "344d01c9b484bb33": {
+   "max_jaccard": 0.8012048192771084,
+   "identical_gold": false
+  },
+  "149d7adec83d84db": {
+   "max_jaccard": 0.27402135231316727,
+   "identical_gold": false
+  },
+  "e03371d5652f7f32": {
+   "max_jaccard": 0.3581081081081081,
+   "identical_gold": false
+  },
+  "fea04ebf945515ce": {
+   "max_jaccard": 0.67,
+   "identical_gold": true
+  },
+  "300a51cd4c175674": {
+   "max_jaccard": 0.3333333333333333,
+   "identical_gold": false
+  },
+  "c734b565cd45e4e1": {
+   "max_jaccard": 0.9411764705882353,
+   "identical_gold": true
+  },
+  "5657a98cc939fb3c": {
+   "max_jaccard": 0.7582417582417582,
+   "identical_gold": true
+  },
+  "d44c6b6eaff87629": {
+   "max_jaccard": 0.7305389221556886,
+   "identical_gold": false
+  },
+  "834dfcac27b01280": {
+   "max_jaccard": 0.5246913580246914,
+   "identical_gold": true
+  },
+  "c5ede10b6d0d6540": {
+   "max_jaccard": 0.6190476190476191,
+   "identical_gold": false
+  },
+  "a582b048d3349b64": {
+   "max_jaccard": 0.56,
+   "identical_gold": false
+  },
+  "18fa8fbd91aff079": {
+   "max_jaccard": 0.44041450777202074,
+   "identical_gold": false
+  },
+  "2a1c997192cb582c": {
+   "max_jaccard": 0.7692307692307693,
+   "identical_gold": false
+  },
+  "1ca3c5f20c723621": {
+   "max_jaccard": 0.7058823529411765,
+   "identical_gold": true
+  },
+  "626b54b2acf6627d": {
+   "max_jaccard": 0.3507853403141361,
+   "identical_gold": false
+  },
+  "2dbd719de9689d58": {
+   "max_jaccard": 0.3039647577092511,
+   "identical_gold": false
+  },
+  "e10aaf2422cf731a": {
+   "max_jaccard": 0.2727272727272727,
+   "identical_gold": false
+  },
+  "e78d8249e4a6217e": {
+   "max_jaccard": 0.635593220338983,
+   "identical_gold": true
+  },
+  "9c07ab1878781a76": {
+   "max_jaccard": 0.7865168539325843,
+   "identical_gold": true
+  },
+  "62786565ba6bdfa1": {
+   "max_jaccard": 0.3407821229050279,
+   "identical_gold": false
+  },
+  "4663522fb37d5f85": {
+   "max_jaccard": 0.3181818181818182,
+   "identical_gold": false
+  },
+  "d17bc806919ab628": {
+   "max_jaccard": 0.9603960396039604,
+   "identical_gold": true
+  },
+  "fa770f2a4cc2d03c": {
+   "max_jaccard": 0.33548387096774196,
+   "identical_gold": false
+  },
+  "0de61bb7fb0efc54": {
+   "max_jaccard": 0.26455026455026454,
+   "identical_gold": false
+  },
+  "9b2c8e45962ac532": {
+   "max_jaccard": 0.4304635761589404,
+   "identical_gold": false
+  },
+  "b03260a265ec36d7": {
+   "max_jaccard": 0.5816993464052288,
+   "identical_gold": false
+  },
+  "77c426de165bc118": {
+   "max_jaccard": 0.5581395348837209,
+   "identical_gold": false
+  },
+  "10bc9b54ea4d41ae": {
+   "max_jaccard": 0.5,
+   "identical_gold": false
+  },
+  "ea266993fa728f51": {
+   "max_jaccard": 0.3433734939759036,
+   "identical_gold": false
+  },
+  "cedc0f0aee24acfd": {
+   "max_jaccard": 0.5058823529411764,
+   "identical_gold": false
+  },
+  "f1a01760f1359915": {
+   "max_jaccard": 0.3904109589041096,
+   "identical_gold": false
+  },
+  "0e917606874a1ff1": {
+   "max_jaccard": 0.3189873417721519,
+   "identical_gold": false
+  },
+  "fc51923ff2cdefea": {
+   "max_jaccard": 0.25357142857142856,
+   "identical_gold": false
+  },
+  "32d142c2614e5237": {
+   "max_jaccard": 0.49056603773584906,
+   "identical_gold": false
+  },
+  "a7686599855f04b3": {
+   "max_jaccard": 0.3945945945945946,
+   "identical_gold": false
+  },
+  "c8739cf7590fee96": {
+   "max_jaccard": 0.5775862068965517,
+   "identical_gold": false
+  },
+  "d0cb707b1291fd70": {
+   "max_jaccard": 0.7558139534883721,
+   "identical_gold": false
+  },
+  "6810d16012852546": {
+   "max_jaccard": 0.3434343434343434,
+   "identical_gold": false
+  },
+  "b7df3f858e872d6f": {
+   "max_jaccard": 0.7348066298342542,
+   "identical_gold": false
+  },
+  "372c2dbc22de0f41": {
+   "max_jaccard": 0.22705314009661837,
+   "identical_gold": false
+  },
+  "cb7851d452af67eb": {
+   "max_jaccard": 0.47093023255813954,
+   "identical_gold": false
+  },
+  "3bf5e99886cc9632": {
+   "max_jaccard": 0.28125,
+   "identical_gold": false
+  },
+  "987f846929fb11ab": {
+   "max_jaccard": 0.5096153846153846,
+   "identical_gold": false
+  },
+  "9d67df5c64192d6b": {
+   "max_jaccard": 0.3611111111111111,
+   "identical_gold": false
+  },
+  "7752f3ab64ed7524": {
+   "max_jaccard": 0.5681818181818182,
+   "identical_gold": false
+  },
+  "41c07127bad27a09": {
+   "max_jaccard": 0.5668202764976958,
+   "identical_gold": false
+  },
+  "98b5a20031f73a43": {
+   "max_jaccard": 0.265,
+   "identical_gold": false
+  },
+  "1f8231834bf9aedc": {
+   "max_jaccard": 0.8695652173913043,
+   "identical_gold": true
+  },
+  "1cac6b251b955b36": {
+   "max_jaccard": 0.3106796116504854,
+   "identical_gold": false
+  },
+  "f41ade9567ba20e7": {
+   "max_jaccard": 0.6992481203007519,
+   "identical_gold": false
+  },
+  "60f80fe9a2e86708": {
+   "max_jaccard": 0.4772727272727273,
+   "identical_gold": false
+  },
+  "554330b87a600b8b": {
+   "max_jaccard": 0.6633165829145728,
+   "identical_gold": false
+  },
+  "0b3781bcdfe46ed9": {
+   "max_jaccard": 0.78,
+   "identical_gold": false
+  },
+  "363e9cf0ed798bfb": {
+   "max_jaccard": 0.30952380952380953,
+   "identical_gold": false
+  },
+  "63821751d4da6278": {
+   "max_jaccard": 0.26424870466321243,
+   "identical_gold": false
+  },
+  "959d51041199e909": {
+   "max_jaccard": 0.30943396226415093,
+   "identical_gold": false
+  },
+  "1f9559b8f0d9c43c": {
+   "max_jaccard": 0.432258064516129,
+   "identical_gold": false
+  },
+  "c87b5c62107f9046": {
+   "max_jaccard": 0.3274647887323944,
+   "identical_gold": false
+  },
+  "087b23eea069ea6d": {
+   "max_jaccard": 0.6,
+   "identical_gold": false
+  },
+  "839450cdf1d1d0e0": {
+   "max_jaccard": 0.3813559322033898,
+   "identical_gold": false
+  },
+  "d6a4f56ca11c4b86": {
+   "max_jaccard": 0.5277777777777778,
+   "identical_gold": false
+  },
+  "8d20c46b415612e1": {
+   "max_jaccard": 0.7070707070707071,
+   "identical_gold": false
+  },
+  "91f72e689dba661f": {
+   "max_jaccard": 0.3232758620689655,
+   "identical_gold": false
+  },
+  "26e52fef37837319": {
+   "max_jaccard": 0.48148148148148145,
+   "identical_gold": false
+  },
+  "3afa5e18e5932a42": {
+   "max_jaccard": 0.24675324675324675,
+   "identical_gold": false
+  },
+  "aa15b0f11c08ca2c": {
+   "max_jaccard": 0.22402597402597402,
+   "identical_gold": false
+  },
+  "f0ccce1c5d622960": {
+   "max_jaccard": 0.5796178343949044,
+   "identical_gold": true
+  },
+  "3a77e73d19494631": {
+   "max_jaccard": 0.782258064516129,
+   "identical_gold": true
+  },
+  "571d8329d7f16cbc": {
+   "max_jaccard": 0.5701754385964912,
+   "identical_gold": false
+  },
+  "49015accd1c46590": {
+   "max_jaccard": 0.8156028368794326,
+   "identical_gold": true
+  },
+  "187b7a79eec0f9b8": {
+   "max_jaccard": 0.2805755395683453,
+   "identical_gold": false
+  },
+  "30f1f674587d0f9e": {
+   "max_jaccard": 0.7012987012987013,
+   "identical_gold": false
+  },
+  "3b225dca75851dd4": {
+   "max_jaccard": 0.44672131147540983,
+   "identical_gold": false
+  },
+  "5175820a1a2cfdeb": {
+   "max_jaccard": 0.3034188034188034,
+   "identical_gold": false
+  },
+  "c41d12c83af32211": {
+   "max_jaccard": 0.3093220338983051,
+   "identical_gold": false
+  },
+  "06b7457789c6e642": {
+   "max_jaccard": 0.7283950617283951,
+   "identical_gold": false
+  },
+  "0b9e714bcfd10b10": {
+   "max_jaccard": 0.288135593220339,
+   "identical_gold": false
+  },
+  "bf3ceef8f5ec39c1": {
+   "max_jaccard": 0.23049645390070922,
+   "identical_gold": false
+  },
+  "4053a9552d9bc5dd": {
+   "max_jaccard": 0.8703703703703703,
+   "identical_gold": true
+  },
+  "b184e8e8d744e57a": {
+   "max_jaccard": 0.40186915887850466,
+   "identical_gold": false
+  },
+  "edb3e2c41b68a1cb": {
+   "max_jaccard": 0.6081081081081081,
+   "identical_gold": false
+  },
+  "dc98e1f5ebb3f58e": {
+   "max_jaccard": 0.3463414634146341,
+   "identical_gold": false
+  },
+  "6a0771c57134fcb0": {
+   "max_jaccard": 0.4,
+   "identical_gold": false
+  },
+  "954fb85786fff165": {
+   "max_jaccard": 0.3007518796992481,
+   "identical_gold": false
+  },
+  "5c4dd6ce967ade63": {
+   "max_jaccard": 0.42857142857142855,
+   "identical_gold": false
+  },
+  "0cee7a3da3fa21e4": {
+   "max_jaccard": 0.8363636363636363,
+   "identical_gold": false
+  },
+  "45f32beb3cf6be78": {
+   "max_jaccard": 0.4523809523809524,
+   "identical_gold": false
+  },
+  "f08e6a572e59046e": {
+   "max_jaccard": 0.43617021276595747,
+   "identical_gold": false
+  },
+  "1e28482477b966e0": {
+   "max_jaccard": 0.2740963855421687,
+   "identical_gold": false
+  },
+  "bec8aafef0bb6cba": {
+   "max_jaccard": 0.9520958083832335,
+   "identical_gold": true
+  },
+  "c44f70eb0bb9ac2f": {
+   "max_jaccard": 0.75,
+   "identical_gold": true
+  },
+  "7e0115bf99a4921f": {
+   "max_jaccard": 0.6324786324786325,
+   "identical_gold": false
+  },
+  "6d8f13f7a59f5dac": {
+   "max_jaccard": 0.7398843930635838,
+   "identical_gold": false
+  },
+  "ed55a3df03e1b2b3": {
+   "max_jaccard": 0.7906976744186046,
+   "identical_gold": true
+  },
+  "6faa44db0460b6e6": {
+   "max_jaccard": 0.423728813559322,
+   "identical_gold": false
+  },
+  "ec13b0a1f102f457": {
+   "max_jaccard": 0.511520737327189,
+   "identical_gold": false
+  },
+  "8cd39ddac55b6caa": {
+   "max_jaccard": 0.3359375,
+   "identical_gold": false
+  },
+  "20a5fa5badb0d617": {
+   "max_jaccard": 0.39263803680981596,
+   "identical_gold": false
+  },
+  "dec927aa5aeda85f": {
+   "max_jaccard": 0.43137254901960786,
+   "identical_gold": false
+  },
+  "7eaa68a428e13508": {
+   "max_jaccard": 0.8571428571428571,
+   "identical_gold": false
+  },
+  "be5415cedd436d84": {
+   "max_jaccard": 0.46120689655172414,
+   "identical_gold": false
+  },
+  "597a4d91422ba480": {
+   "max_jaccard": 0.6626506024096386,
+   "identical_gold": false
+  },
+  "dbacb72e1e03131c": {
+   "max_jaccard": 0.4567901234567901,
+   "identical_gold": false
+  },
+  "53fa4c04508b68b8": {
+   "max_jaccard": 0.5,
+   "identical_gold": false
+  },
+  "f1229c51bd0e1923": {
+   "max_jaccard": 0.36619718309859156,
+   "identical_gold": false
+  },
+  "4b6226d9c06a813f": {
+   "max_jaccard": 0.3710691823899371,
+   "identical_gold": false
+  },
+  "0efbcfc7bdcd066d": {
+   "max_jaccard": 0.8958333333333334,
+   "identical_gold": true
+  },
+  "a5af40b224abc986": {
+   "max_jaccard": 0.926829268292683,
+   "identical_gold": true
+  },
+  "8ed052561625a36e": {
+   "max_jaccard": 0.44339622641509435,
+   "identical_gold": false
+  },
+  "4a9ecd6dfddbb3f3": {
+   "max_jaccard": 0.853448275862069,
+   "identical_gold": true
+  },
+  "39ef6b561c123410": {
+   "max_jaccard": 0.6012658227848101,
+   "identical_gold": false
+  },
+  "cb1e9b5f88a2f84c": {
+   "max_jaccard": 0.2350597609561753,
+   "identical_gold": false
+  },
+  "0854f980dbb44b54": {
+   "max_jaccard": 0.5029239766081871,
+   "identical_gold": false
+  },
+  "921e1e64fabd3a7b": {
+   "max_jaccard": 0.8020833333333334,
+   "identical_gold": false
+  },
+  "66f6bc09da25f080": {
+   "max_jaccard": 0.558252427184466,
+   "identical_gold": false
+  },
+  "076aa75599c0e45a": {
+   "max_jaccard": 0.7980769230769231,
+   "identical_gold": true
+  },
+  "7d6f35f22a715510": {
+   "max_jaccard": 0.4782608695652174,
+   "identical_gold": false
+  },
+  "906eb6a30bd5385d": {
+   "max_jaccard": 0.7777777777777778,
+   "identical_gold": false
+  },
+  "402cadffee839eee": {
+   "max_jaccard": 0.8571428571428571,
+   "identical_gold": true
+  },
+  "d50f12bc56676e5c": {
+   "max_jaccard": 0.6369047619047619,
+   "identical_gold": false
+  },
+  "fb2f4224c308b355": {
+   "max_jaccard": 0.8374384236453202,
+   "identical_gold": false
+  },
+  "c222813f10cfe1e5": {
+   "max_jaccard": 0.8151260504201681,
+   "identical_gold": false
+  },
+  "2c9e851f9545708f": {
+   "max_jaccard": 0.4852941176470588,
+   "identical_gold": false
+  },
+  "57e1ae9ca8f71002": {
+   "max_jaccard": 0.5606060606060606,
+   "identical_gold": false
+  },
+  "22243e756ff1d072": {
+   "max_jaccard": 0.9069767441860465,
+   "identical_gold": true
+  },
+  "895d353c7f1b7022": {
+   "max_jaccard": 0.4043478260869565,
+   "identical_gold": false
+  },
+  "5447b68c23560fba": {
+   "max_jaccard": 0.45977011494252873,
+   "identical_gold": false
+  },
+  "13ce750ce946ffa4": {
+   "max_jaccard": 0.5696969696969697,
+   "identical_gold": false
+  },
+  "548bce281d1310b4": {
+   "max_jaccard": 0.8859649122807017,
+   "identical_gold": true
+  },
+  "1947ed877265a478": {
+   "max_jaccard": 0.3125,
+   "identical_gold": false
+  },
+  "fee541b2f3bc0133": {
+   "max_jaccard": 0.2490118577075099,
+   "identical_gold": false
+  },
+  "6dcd32614564cc4b": {
+   "max_jaccard": 0.3,
+   "identical_gold": false
+  },
+  "a4c947ba35256384": {
+   "max_jaccard": 0.43956043956043955,
+   "identical_gold": false
+  },
+  "195ce33f84b1089d": {
+   "max_jaccard": 0.49504950495049505,
+   "identical_gold": false
+  },
+  "951d930122cdb731": {
+   "max_jaccard": 0.6527777777777778,
+   "identical_gold": false
+  },
+  "6f8af37392676de5": {
+   "max_jaccard": 0.5668202764976958,
+   "identical_gold": false
+  },
+  "536a945e9d4b0dd0": {
+   "max_jaccard": 0.3034188034188034,
+   "identical_gold": false
+  },
+  "7f76d470115ff4b0": {
+   "max_jaccard": 0.3157894736842105,
+   "identical_gold": false
+  },
+  "884911c826b5bc0b": {
+   "max_jaccard": 0.48854961832061067,
+   "identical_gold": false
+  },
+  "946d073fe2427532": {
+   "max_jaccard": 0.43902439024390244,
+   "identical_gold": false
+  },
+  "79f6fcbd90f7dcfe": {
+   "max_jaccard": 0.6339285714285714,
+   "identical_gold": true
+  },
+  "4650478722c02198": {
+   "max_jaccard": 0.6057692307692307,
+   "identical_gold": false
+  },
+  "32a2c36ef3ac986c": {
+   "max_jaccard": 0.7558139534883721,
+   "identical_gold": false
+  },
+  "443c37b6454280f8": {
+   "max_jaccard": 0.9072847682119205,
+   "identical_gold": true
+  },
+  "f63fdcc4fa4b5f3e": {
+   "max_jaccard": 0.6845238095238095,
+   "identical_gold": true
+  },
+  "47fcdd3a0944528c": {
+   "max_jaccard": 0.3381294964028777,
+   "identical_gold": false
+  },
+  "722c796f33b6895f": {
+   "max_jaccard": 0.6235294117647059,
+   "identical_gold": false
+  },
+  "7b2e05f75b3e3a51": {
+   "max_jaccard": 0.4215686274509804,
+   "identical_gold": false
+  },
+  "d84803d9f051ece2": {
+   "max_jaccard": 0.42035398230088494,
+   "identical_gold": false
+  },
+  "eb9b3b33dda8e135": {
+   "max_jaccard": 0.5722543352601156,
+   "identical_gold": false
+  },
+  "6c0cecbb39528507": {
+   "max_jaccard": 0.5723684210526315,
+   "identical_gold": false
+  },
+  "f394b716ae6251e2": {
+   "max_jaccard": 0.28688524590163933,
+   "identical_gold": false
+  },
+  "97e551822efde608": {
+   "max_jaccard": 0.3742690058479532,
+   "identical_gold": false
+  },
+  "88cd094917af55ac": {
+   "max_jaccard": 0.42105263157894735,
+   "identical_gold": false
+  },
+  "138bc6328802ef96": {
+   "max_jaccard": 0.7349397590361446,
+   "identical_gold": false
+  },
+  "b713dc14d5edc67f": {
+   "max_jaccard": 0.8987341772151899,
+   "identical_gold": true
+  },
+  "f4bebb2ce7ddd5f6": {
+   "max_jaccard": 0.24644549763033174,
+   "identical_gold": false
+  },
+  "774e8890a70bd44b": {
+   "max_jaccard": 0.3935483870967742,
+   "identical_gold": false
+  },
+  "e71fcfa313b39d96": {
+   "max_jaccard": 0.22745098039215686,
+   "identical_gold": false
+  },
+  "77557f2447402670": {
+   "max_jaccard": 0.9295774647887324,
+   "identical_gold": true
+  },
+  "4c4850e6e5b9a148": {
+   "max_jaccard": 0.725925925925926,
+   "identical_gold": false
+  },
+  "68f845448a5ab909": {
+   "max_jaccard": 0.6731707317073171,
+   "identical_gold": false
+  },
+  "5cf269537ee59378": {
+   "max_jaccard": 0.6582278481012658,
+   "identical_gold": false
+  },
+  "e162a22df72c6c28": {
+   "max_jaccard": 0.8214285714285714,
+   "identical_gold": true
+  },
+  "33ada0fd45c1f6f1": {
+   "max_jaccard": 0.4027777777777778,
+   "identical_gold": true
+  },
+  "43d972ce744d7b92": {
+   "max_jaccard": 0.8645833333333334,
+   "identical_gold": true
+  },
+  "5c2c494da658ee9b": {
+   "max_jaccard": 0.5560538116591929,
+   "identical_gold": false
+  },
+  "7fc54ba4484846f6": {
+   "max_jaccard": 0.2737642585551331,
+   "identical_gold": false
+  },
+  "6dabea65bb194c58": {
+   "max_jaccard": 0.3905325443786982,
+   "identical_gold": false
+  },
+  "5c2a90ae84e62067": {
+   "max_jaccard": 0.6330935251798561,
+   "identical_gold": true
+  },
+  "f3e2641ad4659e3f": {
+   "max_jaccard": 0.7007874015748031,
+   "identical_gold": false
+  },
+  "8149b20aeee9c6ef": {
+   "max_jaccard": 0.7216494845360825,
+   "identical_gold": false
+  },
+  "74deaab866dc2619": {
+   "max_jaccard": 0.3699421965317919,
+   "identical_gold": false
+  },
+  "212393fa7ea31ea1": {
+   "max_jaccard": 0.29959514170040485,
+   "identical_gold": false
+  },
+  "1b37febf1058a858": {
+   "max_jaccard": 0.3357664233576642,
+   "identical_gold": false
+  },
+  "3c8ae8a04f9eab2f": {
+   "max_jaccard": 0.5925925925925926,
+   "identical_gold": true
+  },
+  "7e458ac4da724d95": {
+   "max_jaccard": 0.25263157894736843,
+   "identical_gold": false
+  },
+  "75291b18068a73f8": {
+   "max_jaccard": 0.2737642585551331,
+   "identical_gold": false
+  },
+  "6e6a34c9ba43d266": {
+   "max_jaccard": 0.7816901408450704,
+   "identical_gold": true
+  },
+  "f9365f392380f414": {
+   "max_jaccard": 0.6835443037974683,
+   "identical_gold": false
+  },
+  "6bec9bdb3677bbde": {
+   "max_jaccard": 0.4303030303030303,
+   "identical_gold": false
+  },
+  "fd23067e5ba9b025": {
+   "max_jaccard": 0.3605150214592275,
+   "identical_gold": false
+  },
+  "4cc535dd89e04f86": {
+   "max_jaccard": 0.23015873015873015,
+   "identical_gold": false
+  },
+  "bb1f90973cf492a6": {
+   "max_jaccard": 0.31095406360424027,
+   "identical_gold": false
+  },
+  "a9c9449ebe86daf9": {
+   "max_jaccard": 0.632183908045977,
+   "identical_gold": false
+  },
+  "e6cd883f7c36620c": {
+   "max_jaccard": 0.38317757009345793,
+   "identical_gold": false
+  },
+  "ccb6ecbd6e0649d7": {
+   "max_jaccard": 0.8947368421052632,
+   "identical_gold": true
+  }
+ },
+ "sef_80": {
+  "ae20e1846cf7f953": {
+   "max_jaccard": 0.8012048192771084,
+   "identical_gold": false
+  },
+  "230ef3233f267f51": {
+   "max_jaccard": 0.24675324675324675,
+   "identical_gold": false
+  },
+  "55574c934cd3bdda": {
+   "max_jaccard": 0.26424870466321243,
+   "identical_gold": false
+  },
+  "113606e80d8b3cd7": {
+   "max_jaccard": 0.5652173913043478,
+   "identical_gold": false
+  },
+  "2af55f218a239436": {
+   "max_jaccard": 0.22745098039215686,
+   "identical_gold": false
+  },
+  "0c0688de1e11021e": {
+   "max_jaccard": 0.8947368421052632,
+   "identical_gold": true
+  },
+  "f6e9e61f4fbadf59": {
+   "max_jaccard": 0.2740963855421687,
+   "identical_gold": false
+  },
+  "9f761224064069c3": {
+   "max_jaccard": 0.6081081081081081,
+   "identical_gold": false
+  },
+  "d6d9a9348900ab77": {
+   "max_jaccard": 0.5722543352601156,
+   "identical_gold": false
+  },
+  "2e7f3381d2223433": {
+   "max_jaccard": 0.6633165829145728,
+   "identical_gold": false
+  },
+  "76a1fd50952ad7f4": {
+   "max_jaccard": 0.3271604938271605,
+   "identical_gold": false
+  },
+  "2629a31845ba4314": {
+   "max_jaccard": 0.25357142857142856,
+   "identical_gold": false
+  },
+  "21dc9b2c83e78cb3": {
+   "max_jaccard": 0.9724137931034482,
+   "identical_gold": true
+  },
+  "b2d6e594f1af1223": {
+   "max_jaccard": 0.36619718309859156,
+   "identical_gold": false
+  },
+  "fc4a31c395452622": {
+   "max_jaccard": 0.7007874015748031,
+   "identical_gold": false
+  },
+  "be0822dd9a219b30": {
+   "max_jaccard": 0.5,
+   "identical_gold": false
+  },
+  "e1431a4a70035d8d": {
+   "max_jaccard": 0.7906976744186046,
+   "identical_gold": true
+  },
+  "27e10873dec43250": {
+   "max_jaccard": 0.554140127388535,
+   "identical_gold": false
+  },
+  "df1b117accee2d37": {
+   "max_jaccard": 0.6845238095238095,
+   "identical_gold": true
+  },
+  "4e876a2f4b4f8ecc": {
+   "max_jaccard": 0.3181818181818182,
+   "identical_gold": false
+  },
+  "ad7740c460b9c86a": {
+   "max_jaccard": 0.3034188034188034,
+   "identical_gold": false
+  },
+  "1fb2a93664a6c547": {
+   "max_jaccard": 0.3644859813084112,
+   "identical_gold": false
+  },
+  "70e86ca42e81f48b": {
+   "max_jaccard": 0.4852941176470588,
+   "identical_gold": false
+  },
+  "9d2bab17a7ca0e52": {
+   "max_jaccard": 0.8156028368794326,
+   "identical_gold": true
+  },
+  "1e396193406bab08": {
+   "max_jaccard": 0.6057692307692307,
+   "identical_gold": false
+  },
+  "9600342a35a1eb92": {
+   "max_jaccard": 0.9069767441860465,
+   "identical_gold": true
+  },
+  "a24f9f5115bfeaca": {
+   "max_jaccard": 0.8571428571428571,
+   "identical_gold": true
+  },
+  "4723016bbd799f0b": {
+   "max_jaccard": 0.44672131147540983,
+   "identical_gold": false
+  },
+  "8c64f201149bbe4d": {
+   "max_jaccard": 0.5668202764976958,
+   "identical_gold": false
+  },
+  "a2bac9e3c8f13ef1": {
+   "max_jaccard": 0.5560538116591929,
+   "identical_gold": false
+  },
+  "53f7dda0090cc750": {
+   "max_jaccard": 0.3120567375886525,
+   "identical_gold": false
+  },
+  "5a19983820d1da13": {
+   "max_jaccard": 0.9603960396039604,
+   "identical_gold": true
+  },
+  "6847c519d6f9b790": {
+   "max_jaccard": 0.5058823529411764,
+   "identical_gold": false
+  },
+  "0cb5c5196f22516f": {
+   "max_jaccard": 0.6731707317073171,
+   "identical_gold": false
+  },
+  "2e1de5a17eb1481d": {
+   "max_jaccard": 0.3274647887323944,
+   "identical_gold": false
+  },
+  "7f29015fa8730427": {
+   "max_jaccard": 0.5696969696969697,
+   "identical_gold": false
+  },
+  "7dcfbdc4e7fbd06d": {
+   "max_jaccard": 0.3093220338983051,
+   "identical_gold": false
+  },
+  "25cf0760b566969c": {
+   "max_jaccard": 0.49504950495049505,
+   "identical_gold": false
+  },
+  "c1c87d306b5e2169": {
+   "max_jaccard": 0.2350597609561753,
+   "identical_gold": false
+  },
+  "37757d717a9896df": {
+   "max_jaccard": 0.27402135231316727,
+   "identical_gold": false
+  },
+  "4ae9a027dbb67da6": {
+   "max_jaccard": 0.4772727272727273,
+   "identical_gold": false
+  },
+  "5cea22004df6c9fa": {
+   "max_jaccard": 0.3742690058479532,
+   "identical_gold": false
+  },
+  "76a6a23e99bd6ceb": {
+   "max_jaccard": 0.9411764705882353,
+   "identical_gold": true
+  },
+  "f75cb7e8b1420462": {
+   "max_jaccard": 0.7640449438202247,
+   "identical_gold": false
+  },
+  "b76f814a847b6ba7": {
+   "max_jaccard": 0.5581395348837209,
+   "identical_gold": false
+  },
+  "e9f79a7c26b65cf5": {
+   "max_jaccard": 0.28125,
+   "identical_gold": false
+  },
+  "97bc8cf88d4a55ea": {
+   "max_jaccard": 0.7070707070707071,
+   "identical_gold": false
+  },
+  "26205d70cd91d7ee": {
+   "max_jaccard": 0.808,
+   "identical_gold": false
+  },
+  "691c415475122abe": {
+   "max_jaccard": 0.47093023255813954,
+   "identical_gold": false
+  },
+  "11b7bc65ba6fd91d": {
+   "max_jaccard": 0.3007518796992481,
+   "identical_gold": false
+  },
+  "e048df0a10ebaee1": {
+   "max_jaccard": 0.5816993464052288,
+   "identical_gold": false
+  },
+  "e6ae56a2abcdeb56": {
+   "max_jaccard": 0.42342342342342343,
+   "identical_gold": false
+  },
+  "aea2ea650fbae1c0": {
+   "max_jaccard": 0.7348066298342542,
+   "identical_gold": false
+  },
+  "8d991e5180655b0a": {
+   "max_jaccard": 0.9395973154362416,
+   "identical_gold": true
+  },
+  "0643fbad90dee425": {
+   "max_jaccard": 0.33548387096774196,
+   "identical_gold": false
+  },
+  "869f203d650b3042": {
+   "max_jaccard": 0.3904109589041096,
+   "identical_gold": false
+  },
+  "2b9c8b2a651b4310": {
+   "max_jaccard": 0.8350515463917526,
+   "identical_gold": false
+  },
+  "4dc632644937196a": {
+   "max_jaccard": 0.32432432432432434,
+   "identical_gold": false
+  },
+  "cc2eddbe75bf5add": {
+   "max_jaccard": 0.8402777777777778,
+   "identical_gold": false
+  },
+  "ee39fb00214cf88c": {
+   "max_jaccard": 0.29959514170040485,
+   "identical_gold": false
+  },
+  "19fc3beb6d66200f": {
+   "max_jaccard": 0.2805755395683453,
+   "identical_gold": false
+  },
+  "0afd391840da63f8": {
+   "max_jaccard": 0.42035398230088494,
+   "identical_gold": false
+  },
+  "39857ea21037393b": {
+   "max_jaccard": 0.49056603773584906,
+   "identical_gold": false
+  },
+  "756dd91c51fc5ee1": {
+   "max_jaccard": 0.9130434782608695,
+   "identical_gold": true
+  },
+  "49db80390c9ff909": {
+   "max_jaccard": 0.4,
+   "identical_gold": false
+  },
+  "1e068116174d13ff": {
+   "max_jaccard": 0.4567901234567901,
+   "identical_gold": false
+  },
+  "938516cbaf2bebac": {
+   "max_jaccard": 0.4859154929577465,
+   "identical_gold": false
+  },
+  "c04c88ea55d8511e": {
+   "max_jaccard": 0.7349397590361446,
+   "identical_gold": false
+  },
+  "8cf5b8facb993d12": {
+   "max_jaccard": 0.6330935251798561,
+   "identical_gold": true
+  },
+  "6105dc4223193cde": {
+   "max_jaccard": 0.423728813559322,
+   "identical_gold": false
+  },
+  "58d4857ac5269d93": {
+   "max_jaccard": 0.3611111111111111,
+   "identical_gold": false
+  },
+  "4143c005112f65b8": {
+   "max_jaccard": 0.46120689655172414,
+   "identical_gold": false
+  },
+  "ae42c335c96231fb": {
+   "max_jaccard": 0.38317757009345793,
+   "identical_gold": false
+  },
+  "cc0864e851b2d7d9": {
+   "max_jaccard": 0.8363636363636363,
+   "identical_gold": false
+  },
+  "ee6bf69152b209a0": {
+   "max_jaccard": 0.4303030303030303,
+   "identical_gold": false
+  },
+  "47a3cf1822ab3a88": {
+   "max_jaccard": 0.22705314009661837,
+   "identical_gold": false
+  },
+  "1194c239b6bc14e6": {
+   "max_jaccard": 0.22402597402597402,
+   "identical_gold": false
+  },
+  "ef758ac47d9833c1": {
+   "max_jaccard": 0.4124293785310734,
+   "identical_gold": false
+  },
+  "4f3022e78f3bf032": {
+   "max_jaccard": 0.4215686274509804,
+   "identical_gold": false
+  },
+  "b3e63e1c89dbb1f8": {
+   "max_jaccard": 0.3507853403141361,
+   "identical_gold": false
+  }
+ },
+ "clc_probe_in_training": {
+  "006221c9ad3fa2e0": false,
+  "26528b4f5545634c": false,
+  "310e3177f484e01b": false,
+  "c867c1897d78a25a": false,
+  "56e62c35d5561aae": false,
+  "1c34519ce5cfed16": false,
+  "f11c0794136b973c": false,
+  "beb03061e0d8a456": false,
+  "2c64f02593025b31": true,
+  "5171fe0f9e2fdd31": false,
+  "b14c62a7db2a2ac5": false,
+  "b36ac9fdbfd84b5e": false,
+  "dcc86758f004dd0b": false,
+  "7927c64146593210": false,
+  "dbd02a745a622343": false,
+  "59aac67d259e2a5d": false,
+  "19c153a1efb02641": false,
+  "2f4d60174387d063": false,
+  "e957e5fb09dacfb1": false,
+  "3b1c36dbd50f59e5": false,
+  "9df2f1e41b40f885": true,
+  "128ee8bb4011e9e5": true,
+  "29b64c240ac54594": false,
+  "198f965a991fb4d2": false,
+  "6880a729d7d653ba": false,
+  "f508f9c8f29fcb9f": false,
+  "f698b734184a9ae3": false,
+  "9dd31b868ff5b328": false,
+  "4d215296dcd5a1a6": false,
+  "6a22676068e6379d": false,
+  "090d139293a45acf": false,
+  "734b6672c0968c09": false,
+  "c5f169cf46d5c166": false,
+  "8563464f78ddc0fa": false,
+  "a20025f664801846": false,
+  "67ed687a5a5273b5": false,
+  "9b9bf437481add35": true,
+  "1cee32f209591f09": false,
+  "84a7d9807f71478c": false,
+  "ce057d01e48154ab": false,
+  "d0dcdfe2a20fdb42": false,
+  "b7ff0b274dd11b45": false,
+  "5103905c00acae2a": true,
+  "3854d2e888c7cd9e": false,
+  "a12fac974b3ec20a": true,
+  "563bddbce6ab93a3": true,
+  "53f8cd3046452f3b": false,
+  "ecd55c1827afb9c1": false,
+  "f41872d8866fce1f": false,
+  "902d5c8559189d4b": false,
+  "baa2bf7928daf6b0": false,
+  "f5ed59e1348f4611": false,
+  "c93e3315597dd4ed": false,
+  "cc7d32fed051b51c": false,
+  "f3be5638daeb6406": false,
+  "5ed53e5a53832a84": false,
+  "3f82f85fe9225768": false,
+  "b5098cf21d202be3": false,
+  "89832b3e7d0ef38e": false,
+  "a7056bba4dc1e145": false,
+  "c5c67d4de748aa27": true,
+  "d68ed917960c446f": false,
+  "491abd5dfaa5dd9c": true,
+  "f2546ac0344b8c54": true,
+  "96f25f6c8053b43c": true,
+  "4ba550c990299c09": false,
+  "853807f1d7509aaf": true,
+  "8abfeebd42b4dae3": false,
+  "cf04e249c118bf6a": false,
+  "170a0e561848f689": false,
+  "7daf7ab9ea0cb16c": false,
+  "aad22c1183014c7b": true,
+  "333a8cb7ab90adcc": false,
+  "59dbf994b4075a38": false,
+  "de17f6ec819c0a17": false,
+  "0677449268b96e90": false,
+  "eaa9843002f8db6e": false,
+  "c939724096e63249": false,
+  "022afe70924e9d87": false,
+  "a4056ec259a64e6b": false,
+  "0b5b20333ef03aa0": true,
+  "cbf99ad91cf511a6": false,
+  "271c0e4fe2a4bbb1": true,
+  "c78aaa27fcd2ffa3": false,
+  "f3405a0a1feabd40": true,
+  "ddf2e2bc387753d7": false,
+  "e74b17c88e75837b": false,
+  "ba84e3b54ec59a3b": false,
+  "8ea23e62e44bdf06": false,
+  "0575d83f731c4b3f": false,
+  "70bea1baf834e24f": false,
+  "80e76bea5db7b974": false,
+  "018cd17a61a3d2b9": false,
+  "9f3bf8918e0850fc": false,
+  "fe6ca29c33eb75db": true,
+  "feeae342dc35b65f": false,
+  "eff46ec9d241b13f": false,
+  "b9f1ece9068a0e00": false,
+  "e86bf2f028e4045e": false,
+  "407ca74d0b9ce1f3": false,
+  "eb1aba95c22d562a": false,
+  "954f764f24bb64d9": true,
+  "23388834796161a2": false,
+  "7bf556d19162d167": false,
+  "52b825dd4b07dffd": false,
+  "4fd73208193500a0": false,
+  "8a7d8bcad552e333": false,
+  "7c38697d99f1af2d": true,
+  "e22bcb68a8a438de": false,
+  "96a797ad4a9bea76": false,
+  "6bb2d0fde34641e5": false,
+  "fbeb1e8a031e5605": false,
+  "ef4b1065d31f5a23": false,
+  "032fe10f62e33c4f": false,
+  "2b1688f3d1242fad": false,
+  "2c55d0c15665962e": false,
+  "40e8172ca7c9ad2c": false,
+  "d9f50c6b4e6d5e5f": false,
+  "551ee7da71985b9c": true,
+  "bb17776a0ac1f0b3": false,
+  "9dbe9e5671b6e850": true,
+  "c74662454fb54a65": false,
+  "cc1671139071e5e0": false,
+  "5564f1ff9d977771": false,
+  "2ecc31d4ba0de04d": false,
+  "51098c6ff2cf2003": false,
+  "987235555ba05f13": false,
+  "a72b73b6e895fb6d": false,
+  "d4e17c1a8d382f96": true,
+  "dd4856ea61f1bee6": false,
+  "e2287c208f09163d": false,
+  "52d09de31d1646fd": false,
+  "d814510ac2b3f551": false,
+  "7547929479250368": false,
+  "1b9bd7f1261d1734": true,
+  "bc9c55850722bd5d": false,
+  "943aaef28a0b567d": false,
+  "22efbb819eaf12ce": false,
+  "4eea55a9ebbcac23": false,
+  "049a712651498530": true,
+  "367022447faaa018": false,
+  "40f69ee363a0a913": false,
+  "14276b3ea35a692b": false,
+  "7fbe55ce5fa27778": false,
+  "28bcea64807f51d7": false,
+  "31ec7c3fb4f9cfb8": false,
+  "e1042c1a9cf86e66": false,
+  "c0b55769399e8d8c": false,
+  "661b10dd52872717": true,
+  "b4a9c2a20bf841c7": false,
+  "7e0ef356a5700922": false,
+  "05651371d02612fd": false,
+  "c3da63efe4ba3b90": false,
+  "b658b3fd1f4772b0": false,
+  "4bb56d08106625d2": false,
+  "9a13084d998ccc1d": false,
+  "742fbb913f41d70d": false,
+  "7f0c0e090fb87320": false,
+  "258198054336e64f": false,
+  "4f2448bebda3dcf6": false,
+  "3cfa216e7a4b4346": false,
+  "031520140f1c0f06": false,
+  "4ffc90575194c501": true,
+  "e3b5a26b8743e20c": false,
+  "3fe1bf9a370388f4": false,
+  "6fda473d7c37ad3c": false,
+  "6c2a7ca0d2094776": false,
+  "d38e0121cea7a00a": false,
+  "15ae7a05f4cc2072": false,
+  "8689be5f5a3844ae": false,
+  "a6e8976a1872cccb": true,
+  "7b0d2ecdcc6af13a": false,
+  "0f3979b6c11993a8": false,
+  "30f5f86a1fbbf344": false,
+  "e406ae8055a77c7f": false,
+  "87fb65dca29e2b72": false,
+  "4dfe6ecd86309d08": false,
+  "4c24b8b55a12543c": false,
+  "d3b98191fa2e7b4d": true,
+  "5c3a7404788373be": false,
+  "a1193b26d8ae2780": false,
+  "9f3fdb7470841386": false,
+  "9ed226c3cf0baab9": false,
+  "c2be6ebc459ec3aa": false,
+  "38612b91a74f51ee": false,
+  "40361ec7461c6890": false,
+  "2b4d6e0d50b77634": false,
+  "3e2d5f29c59e5906": false,
+  "03bf36d26c586b88": false,
+  "e29cc8d5d5ca29f4": false,
+  "f083a0f915974388": false,
+  "71a39882e74e6591": false,
+  "c392daca5cc95680": false,
+  "8a4e01f764131d26": true,
+  "2c72c7e9bb83f1ad": false,
+  "3f5e37c1cfd5fbf0": false,
+  "690dbbf2e17e76b8": false,
+  "2215aee46b1360cf": false,
+  "16dd1553b6c792f2": false,
+  "565505b1b5962370": false,
+  "936fbc540e4a6b37": true,
+  "abdbee6f180a7247": false,
+  "016d4c70dd3612f7": false,
+  "86193ba85dbc5b69": false,
+  "9c4afd5d4bf5ad12": false,
+  "a623f454c715516d": false,
+  "c469636aa4e8c657": false,
+  "420bf752f1a3f422": false,
+  "f9e4ca098bea7b14": false,
+  "68579d4251cbac32": false,
+  "3bf18ddb3e29ec85": false,
+  "4267b995008b9f54": false,
+  "14657951da222b5f": false,
+  "2bf3178a8b84c099": true,
+  "d64f651e96ccab9e": false,
+  "d98d90f0f3ef6692": false,
+  "1c3ab6fbcb15ef88": false,
+  "9982e052626e1463": false,
+  "5e2915831d4c81ab": true,
+  "8c8f0c2375f47671": false,
+  "a6d0894f65322339": false,
+  "1c6aeac73eccc301": false,
+  "fc3fdac69b4c3a4a": false,
+  "c22497461024c51f": false,
+  "02307f310dabc174": false,
+  "c091aa449b7020ad": false,
+  "434cec707a14a740": false,
+  "75f20f62b95dd72f": true,
+  "9ca17b4101dc524e": true,
+  "b0f80f6e53554db3": false,
+  "80981b4bc7821134": false,
+  "01e16fc05be4ddd5": false,
+  "916a0d0c9e1be3e3": false,
+  "5e2ca3dd872be2eb": false,
+  "debf3d7e2caf118b": false,
+  "a22be02221a9dd09": false,
+  "5429e9d7a1ac5683": true,
+  "7db4fefb11796d81": false,
+  "5bc79a6230e07e10": false,
+  "2aca5f82eff9be51": true,
+  "9af240eb37ecde0c": false,
+  "256dbb2011e55a52": false,
+  "04b5641b4c1ff41c": false,
+  "a7530976e998a237": false,
+  "78ddb3efcb2023b8": false,
+  "b0a0be63c4200ec5": false,
+  "1aa6123d342875d9": true,
+  "f899db1ff24aaff3": false,
+  "010447f42cd15484": false,
+  "33381002d00e45b7": false,
+  "f3989bdfe80b7e75": true,
+  "170334140dfe0923": false,
+  "d048de34d2c3d463": false,
+  "c09813c1a42c2cfe": false,
+  "1966fc0934cc687f": false,
+  "b7395d2fd1168cea": false,
+  "681d44474d2b63e0": false,
+  "775cde17094475db": false,
+  "dbcef01130e2de46": false,
+  "495baf05e0fd948b": false,
+  "27c6f0e99111f640": true,
+  "92d7302e4905b33e": false,
+  "cd917f3c97796eb8": true,
+  "8acf6ae3c652aee0": false,
+  "2573c156318094c9": false,
+  "98131aff3449c3ae": false,
+  "c3d5c9f266f1135c": false,
+  "bdef0630fe584006": false,
+  "44eb9ec5bfe87a60": true,
+  "f0fe65163336c346": false,
+  "e2d7c3c3d8774036": false,
+  "9ebd545401e5cd12": false,
+  "a78bb7db2b6a9263": false,
+  "68943429f32da78d": false,
+  "c60d2d81443e47f1": false,
+  "49d819e6dd7ff132": false,
+  "4a53271e35392390": false,
+  "a5806d82dc5c4ec5": false,
+  "93c09b0f8cbd0024": true,
+  "0f9c1db665cf3621": false,
+  "42f078942c019b70": false,
+  "739726b0e1f65fab": true,
+  "95771cc790bd32d9": false,
+  "1121650b1c5c64af": false,
+  "6361e697c19b9621": false,
+  "c6eaec94afbc4e26": false,
+  "577320a201694c7d": false,
+  "730edf3d8b60b3df": false,
+  "3c3b65533c2ba4b6": false,
+  "961a9fd77cbbd8d6": false,
+  "3a1e51921dfa788f": false,
+  "09ee2b03ddcdff60": false,
+  "721c45065211547e": false,
+  "5b094734e49b21f5": false,
+  "956b26bea5dcdefc": false,
+  "683ad7e19c763848": false,
+  "7813536154bdc3f3": true,
+  "5f9466a6f3c864ba": false,
+  "9be15a4f7acd5352": false,
+  "a051d6aea6ad4a9a": false
+ },
+ "xfa_pair_in_training": {
+  "ab51c6682a900578": false,
+  "e4a3e8a0f96229e8": false,
+  "d9705565ad683b41": true,
+  "11ec768fef7c8933": true,
+  "657931a814e8e25a": false,
+  "1e7d5f61a9a351f6": false,
+  "75b28a1021a45d41": false,
+  "8e9d76147508402b": true,
+  "86f93ced422493ab": false,
+  "bca97ba7d20df2d7": true,
+  "ebd4f417223a8c2e": false,
+  "a6be2e5e4f6b6656": false,
+  "db3e778a4cd7f647": true,
+  "37283837e2678c24": false,
+  "0d5fbf7de74e132a": false,
+  "d9ecc74515ce776e": true,
+  "31c91d511cf8f2c2": false,
+  "d1308d3375a153ab": false,
+  "b43a556defb1b99d": false,
+  "1f243dcb1bd6c8c3": true,
+  "fa4090f956816be7": false,
+  "6e50ae2490287cbf": true,
+  "a8a0ef395c83068c": false,
+  "c18195e946cb4576": true,
+  "00697f2c5aecd3c7": true,
+  "565da507839bb452": false,
+  "8ae78156f8853322": false,
+  "083a0a3192928daf": false,
+  "f18bbe054d5565a7": true,
+  "a4e70c7f5fddb785": true,
+  "f7c47f1153005188": false,
+  "573fd44385e85c9f": false,
+  "8e650dbcdb34ed71": true,
+  "3a743ec9a51fce2b": true,
+  "8a6ce8e1c38575dd": true,
+  "981db2fd79be8aea": false,
+  "a4e572512fb86905": true,
+  "e027666867e13b4b": false,
+  "b9c4e69cdfe0f6f2": false,
+  "444e0fa5ac850892": false,
+  "55c382f61e9b3c6e": false,
+  "f37aa2eb45a5a6ce": false,
+  "7b7a788352717aa8": false,
+  "7288f480f0399b4a": true,
+  "957f9320d5a4e217": false,
+  "7a346601bae2e366": false,
+  "16ee3e3e26033771": false,
+  "0ff2c35d2869abf0": false,
+  "858c8eceff4e05c3": true,
+  "21b2514b721b5e3a": true,
+  "8ee396bd6cca96f6": true,
+  "62392d834bcb8df6": true,
+  "0ddae4adfc42037d": false,
+  "e4be851908e977f7": false,
+  "6c52e17ac7395a8d": false,
+  "403905e0108cfdf9": false,
+  "65e66e7da94ddb32": false,
+  "50c9c75c46678a74": true,
+  "9b2dbf7d8cc9c11c": true,
+  "323a17b95bdad069": true,
+  "29f5f575c15d4e07": false,
+  "9c2fd4b57f00ce65": true,
+  "d06e2622d8d7899a": true,
+  "e224d1d6d2ca0934": false,
+  "253c96e1d3a7bf4b": false,
+  "0b9784e775348b5c": true,
+  "0bb185531bc35e05": false,
+  "a573e65a2a885c72": true,
+  "8318ad033d0bb5cd": false,
+  "48870c316c498ba0": false,
+  "e1d482c717d0cdd2": true,
+  "9295a0bc7de78f77": false,
+  "9ca6e388cc44fd45": false,
+  "a46a96d9cf85c46e": false,
+  "35cfb58005801003": false,
+  "71e706ec63d15182": false,
+  "fb3d0ab534af5117": false,
+  "f8fcc9a8ebedc0e9": false,
+  "caa7c882afc58d31": false,
+  "03bc1d87f2d841de": true,
+  "b04fe96ff50556a3": false,
+  "272f8d296334b972": false,
+  "d6b4c8bc633d492a": false,
+  "876a1ff9791bb6bb": false,
+  "3cb0fb31dc975f50": false,
+  "6913ccf4aa89d46e": false,
+  "05a4cb5d925f425c": false,
+  "f765f14d2cc2c789": false,
+  "ff54d4508a1dc58f": false,
+  "63acda576b2f9717": false,
+  "1f7758c49288a6f0": false,
+  "5a372c93a5532706": false,
+  "c484195f519eab4f": false,
+  "531378303b4112e0": false,
+  "20e4dd124db40ee3": true,
+  "f9ee5eac9f99aded": false,
+  "7a181f22dbc9e7c0": false,
+  "9654414ee31d8ea7": false,
+  "95df402bc91b7684": true,
+  "baa193ba5ce6d71e": true,
+  "668603cd75ac2d2d": false,
+  "96f55bf540d5d987": true,
+  "464a75f0a8f5fd00": false,
+  "3bdf42a2f0c5b79d": false,
+  "2be8bf552c4946a7": false,
+  "13cde2eb6f0553f0": false,
+  "f9cfb6f73b4f283b": false,
+  "040055567d31a352": false,
+  "d8b19f83e5e81019": true,
+  "4483f2977cb5c595": false,
+  "9df5bc2d19bca08d": true,
+  "e416927ca3f36107": false,
+  "8d2fbd9ca25ec0bf": false,
+  "ba19ca79e2da8eb6": false,
+  "88c6137e91a73e3b": false,
+  "5feaf0c87bb7f723": true,
+  "aab18c354b88e5ea": false,
+  "a73a970a776fc218": false,
+  "cc22dd2a2270d4e6": false,
+  "2385dd0ce00c01fd": true,
+  "bdd78f76a99c5451": false,
+  "a7aceb3dc0d2ce29": false,
+  "70acd66c605713b6": false,
+  "654dfe177c22d4cf": false,
+  "93f467c876d473fe": false,
+  "4cdf0dca937acf4f": false,
+  "c9b845917789f30e": true,
+  "3761d56fec4505e2": false,
+  "d8a1fcfb8494f5c6": false,
+  "0e18ba9770a8906a": false,
+  "8866f2f3c1d582c1": true,
+  "c00a3dd5ae91b9f0": true,
+  "445959c54627b2a3": false,
+  "984f6754095510b2": false,
+  "b1dd8c3e97fbd0eb": false,
+  "d7a98870a50f4cdd": true,
+  "e08965ecc890291d": false,
+  "718a30813ddc4fa9": false,
+  "c2fa354b45280648": false,
+  "5be58e797a52a535": false,
+  "869872218ed46d34": true,
+  "130d4922145e9fd0": true,
+  "6ec639de299c890c": false,
+  "4013fef31de96207": true,
+  "db9e8a9d7e869202": true,
+  "d21d409cef7a9bc5": true,
+  "beb9a0fbd735437d": true,
+  "a5dc89143bbe1055": false,
+  "e6dcc2b02e975bf1": true,
+  "a067dcdc9d7ef860": false,
+  "74a545c785e963bb": true,
+  "904e65be5fda5605": false,
+  "c58e658d8940079c": true,
+  "245a130cf88386e3": false,
+  "0ca5edb2f531b467": false,
+  "d65b3c7dba5bfb63": false,
+  "7a3db43e89e9d352": false,
+  "977c118b2b919925": false,
+  "c6fb79e51c0e639d": true,
+  "8befbb39ee47dedb": true,
+  "2e1d4a86dae34026": false,
+  "2f1b103460179fc6": false,
+  "bb79b09e186b802f": true,
+  "a44cdc1c54e2ca20": false,
+  "4b233fd884e0f110": true,
+  "8cdac51f52725260": false,
+  "bb48c6f33e43cc01": false,
+  "16acedb84a64020c": true,
+  "23b8a4bb2137f820": false,
+  "b19e78ea695e0ebb": true,
+  "3910475037051e63": true,
+  "0a50dea38cc845eb": false,
+  "6a539009cfc28452": false,
+  "c41640f0e0f05332": false,
+  "de1df33df5ad7569": true,
+  "97370cd3e1a2bd66": true,
+  "67bab81b7b7605d6": false,
+  "af20177ef8282c73": false,
+  "6f04b5882fdcf407": false,
+  "5446de27981c87ab": true,
+  "e2a7ef0cbe41c4aa": false,
+  "596a301e84d72305": true,
+  "1467685c78dcd4d7": false,
+  "def5407b098d26bb": true,
+  "40a6e7e5fe33736c": false,
+  "a14abb8558843e1b": false,
+  "5ee5dcf78d28920b": false,
+  "55acb663ed5df05b": false,
+  "6a2fb5e07c6abd4b": true,
+  "fd57ee9fe677ee3f": true,
+  "dcd05744ae3fd387": false,
+  "a1f347c5f8c6b0a8": false,
+  "074c48490939a3e8": true,
+  "158ab6d3c437d242": false,
+  "abfa480d748c0c2e": true,
+  "5f3082384388c564": false,
+  "6a781cc1c705d18f": false,
+  "cc401663af81f677": false,
+  "b49141550338ffcd": false,
+  "ae69931a16da8579": false,
+  "def47d78b6358fde": false,
+  "37f0e8014518d45e": true,
+  "a8248ac5a2f2210b": true,
+  "f58edf974fbf9aa7": false,
+  "e8c8f127d292676f": true,
+  "58be56d2fb73fe01": false,
+  "1032e482ecc26fc9": false,
+  "bbeef2a1671ac5ab": false,
+  "4d3899ad38d59905": false,
+  "0db53a40e4c6ef96": true,
+  "fa1548897cd3f4b8": false,
+  "43cd9bf9c9b9b204": true,
+  "41ff5dfc68229d88": true,
+  "5777a1f21083e50e": true,
+  "22cba612bfac7dba": false,
+  "15059baa2c1bd90b": true,
+  "3b71710434d6671d": true,
+  "6a8004921114ad4a": false,
+  "dc13e33e6fab37f9": false,
+  "6cdd1019686fbb4d": true,
+  "d5e3be86c05eed82": false,
+  "8690a5f186554a2a": false,
+  "7ea998cfbe53831b": true,
+  "cfb08d0db0bf671e": false,
+  "8cb779cf5e45c09f": true,
+  "46d74529f51064e9": true,
+  "547429cc83c1d5c3": true,
+  "2002d0c0119ed97c": false,
+  "bca5c84e6a7fc31e": true,
+  "746712982bd4723a": false,
+  "12e4943794e666d5": false,
+  "0d16e780098e9ae3": true,
+  "b2e401d57185653e": false,
+  "1baab58f8a60cc66": false,
+  "2b1a78f6d9679f48": true,
+  "e605622dc012b963": false,
+  "7c335148387ba2d4": false,
+  "fc58e0aff34bfabf": false,
+  "77540486ce70d03c": true,
+  "67b470b35a40f82d": true,
+  "143d949f08015892": false,
+  "56cb80a043a8dc53": true,
+  "0e355946fe2f6e3c": false,
+  "9eb62b16b6a94c36": true,
+  "e0673fb754e2cbf5": false,
+  "635032ee88e1e1c1": false,
+  "de405def53ec34c7": false,
+  "bdcdeee422e9e72d": false,
+  "ff0e986a420b7107": false,
+  "fde5da36f5cd7b61": true,
+  "b136145307eabd19": false,
+  "7ae932f0a9383a37": false,
+  "0e20daebf2dce7d7": false,
+  "fb1b7cefae296d6a": false,
+  "931bca52ec17d4e0": false,
+  "6745c89512896a6e": true,
+  "901efecb94b090dd": false,
+  "1ce5fe813afd16eb": false,
+  "c6e3f79fbaffbe20": true,
+  "9a0d42eae12c50ab": false,
+  "c89190cf2f717aba": true,
+  "bbdbc50609af98e0": false,
+  "8c24340003db89f9": true,
+  "2029cddbd863dc36": false,
+  "1c6351092059f837": true,
+  "155c0f01747327d0": false,
+  "7088a364f02eb154": false,
+  "844083ddc3bd25a8": false,
+  "57f51141ec0a2fcc": true,
+  "3291c5f8ba2901ad": false,
+  "31dfd96c4efca56c": false,
+  "58b0cd41ea5a28fb": false,
+  "2415cabd2b897010": false,
+  "e83cd606822dd8cf": false,
+  "e9612fdcfc546395": true,
+  "16f7ae345bef783d": false,
+  "453df22213cce5c9": false,
+  "2b50450185f6a981": false,
+  "52ae60d02f021758": false,
+  "87294431337efcca": true,
+  "e09417c0b758e7da": false,
+  "edd7c16a42249466": false,
+  "7a3299d8e4523dee": true,
+  "da93bc58a00e6ada": true,
+  "f1e3ba6d63ba2708": false,
+  "ecef00c99ad6be43": false,
+  "4bf4b8ee6ccd4d0c": true,
+  "24ddc498d3953242": false,
+  "7b73baca116c5381": false,
+  "513905a54cfeeed2": false,
+  "4caa94a4a8d26af7": false,
+  "1eef6676c00cd4af": false,
+  "6a0794dc53046a2b": false,
+  "93944cc087301f8c": false,
+  "ce0f71361d3f498e": false,
+  "2051cd56309f80d4": true,
+  "40cce216e106192c": true,
+  "e89dfeb9aff52f55": false,
+  "1cd04f13e21b960c": false,
+  "26ca19daed1eaf9a": false
+ }
+}

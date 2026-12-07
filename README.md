@@ -1,0 +1,92 @@
+# AeroProc-Bench: reviewer artifact
+
+Per-item scores behind Tables 3-7 of the manuscript *AeroProc-Bench: ...* (Knowledge-Based Systems,
+submission), the per-line judge verdicts of the frozen precondition gold, the copy baselines, and a
+script that recomputes every table from this folder alone.
+
+## What is here, and what is not
+
+The maintenance corpus is licensed and cannot be released. Nothing in this folder is text from the
+manuals: there are no task prompts, no gold reference numbers, no gold precondition lines, no model
+outputs, no task titles and no probe conditions. Every file holds numbers, verdict labels, boolean
+flags and counts, keyed by pseudonymous identifiers.
+
+Identifiers are keyed hashes (HMAC-SHA256, first 16 hex characters). The same item carries the same
+hash in every file, so rows can be joined across files; a task number cannot be recovered from a
+hash. The authors hold the key and can resolve a hash to an item on request.
+
+Two properties of the scores are stated openly. A recall value implies the size of the item's gold
+set (its denominator), and a per-item precondition recall implies how many frozen lines the item
+carries. Both are counts; neither reveals the content of an item, and without the key neither can be
+tied to a task number.
+
+## Files
+
+| File | Content |
+| --- | --- |
+| `recompute_tables.py` | Recomputes Tables 3-7, the paired differences, the per-item association and the audit counts from this folder (numpy, scipy). |
+| `scoring_rules.py` | The deterministic scoring rules as the evaluation scripts use them: reference extraction, citation recall and precision, causal-branch and attribution scoring, the gold precondition cleaning rule, the judge prompt and verdict parser, the bootstrap interval. Self-contained; no path, endpoint or credential. |
+| `per_item/cef_240.json` | Citation recall per item for the 240-row pool (219 identifiers with gold references), one entry per system. |
+| `per_item/cef_80_subset.json` | Citation recall per item on the 80-item precondition run, recomputed from the archived outputs (subset of the 240 pool). |
+| `per_item/clc_300.json` | Causal-branch recall and confusion per probe, 300 probes, one entry per system. |
+| `per_item/xfa_300.json` | Attribution hit and confusion per pair (two sides each), 300 pairs; plus the four-outcome decomposition (only-own / both / only-other / neither) for the systems whose outputs are archived and for the copy baseline. |
+| `per_item/sef_154_lines.json` | The frozen precondition gold (154 lines on 53 items) and the verdict of every judge on each line: the main judge for 33 systems, the V4.1-Flash re-judge, and two second judges on stratified samples. Lines are grouped by item. |
+| `per_item/sef_copy_visibility.json` | Per frozen line: whether its first 60 normalised characters occur verbatim in the prompt the model saw. |
+| `per_item/cef_copy_visibility.json` | Per item of the 240 pool: whether every gold reference occurs in the prompt. |
+| `per_item/sft_overlap.json` | Per evaluation item: text similarity to the nearest fine-tuning item and whether a training item has the same gold set; per probe and per pair: whether it appears in the fine-tuning data. |
+| `expert_audit/aggregate_counts.json` | Counts of the blinded audits: judge validation, precondition gold validation, and the citation audit. No audited sentence is included. |
+| `expert_audit/PROTOCOL.md` | What the expert was shown and asked in each audit, and the design of each. |
+| `cross_domain_cfr/cfr_probe_set.json` | The public cross-domain probe set (40 items from 21 CFR Parts 800-899, US public regulation text) with per-item citation recall. |
+
+## Running the recompute script
+
+```
+python recompute_tables.py
+```
+
+It prints, in order: precondition recall for every row of Tables 3, 5, 6 and 7 with item-level
+bootstrap intervals (20,000 resamples, seed 0); the three-seed means and standard deviations of the
+sampled methods; the paired differences; citation recall for the 240 pool; causal-branch and
+attribution scores; the four-outcome decomposition; the per-item association of Section 5.4; the audit
+counts; and the public regulation probe.
+
+Bootstrap intervals can differ from the printed ones in the third decimal: the resampling stream
+depends on the order of the items, and hashes order the items differently from task numbers. Point
+estimates are unaffected.
+
+## Conventions a reader needs
+
+- **Citation recall** of an item is the share of its gold references that the output restates. Items
+  without gold references are null and are left out of the mean.
+- **Causal-branch recall and confusion** are the share of the correct-branch and of the wrong-branch
+  references that the output restates on a conditional probe.
+- **Attribution hit** counts a side when the output states at least one of the item's own references,
+  whether or not it also states a reference of the paired item. **Confusion** counts a side that
+  states a paired reference and none of its own. The four-outcome decomposition separates the
+  only-own cases from the both cases.
+- **Precondition recall** of an item is the share of its frozen lines the judge marked COVERED;
+  UNSURE is not covered. Reported values are means over the 53 items that carry frozen lines.
+- **Sampled methods** (bon, SC-union, SC-vote). Table 3 reports the mean over three seeds for
+  precondition recall and seed 0 for the other columns; all seeds are in the files.
+- **Three task numbers are shared by two different items** in the 240 pool (different title, prompt
+  and gold set). A checkpoint keyed by identifier holds one row for the pair, a checkpoint keyed by
+  row holds two. Each cell follows its own producing script, so `cef_240.json` has 219 scored
+  entries for most systems and 222 for SFT and fs+cc. The difference is below one thousandth.
+
+## Conventions of the rerun cells
+
+The cells that were first stored only as summaries were rerun per item on 2026-12-05 with the
+original algorithms (greedy, 400 new tokens, bf16; the intervention run uses the cached probe heads
+of the original run): citation recall of few-shot, cc, DoLa and ITI, causal-branch recall and
+confusion of the base model and of few-shot, and attribution of the base model and of few-shot.
+`per_item/cef_80_subset.json` keeps the earlier per-item records of the 80-item precondition run.
+
+Averages follow each producing script: most citation cells average over the 240 evaluation rows (a
+task number shared by two items enters twice; 222 scored entries for few-shot, cc, DoLa, SFT and
+fs+cc, 219 for the others), the intervention cell of ITI averages over the 237 identifiers (first
+row of each), and the causal-branch and attribution cells follow `eval_clc_xfa.py`.
+
+## Licence
+
+Code and data in this folder are released under the MIT licence (see `LICENSE`). The public
+regulation text in `cross_domain_cfr/` is US Government material and is not subject to it.
