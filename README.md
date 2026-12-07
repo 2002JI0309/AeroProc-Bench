@@ -79,10 +79,13 @@ estimates are unaffected.
 
 This folder is the artifact of the Knowledge-Based Systems submission; the manuscript's data-availability
 statement refers to this state of the repository (7 December 2026). Per-item records back every cell of
-Tables 3, 5, 6 and 7 and Table 4 except its small-scale base, few-shot, CAA and ITI cells, which are the
-producing scripts' stored aggregates. Each printed value is the mean over that run's stored rows, under the
-convention of its producing script; the stored-summaries of some July runs differ from their final
-checkpoints by up to 0.005 (resumed appends), and the printed values follow the checkpoints.
+Tables 3, 5 and 6; of Table 7, the SEF, CEF, CLC and XFA columns (its non-gold-citation column reports
+the archived per-item values of a 68-item scoring subset); and of Table 4 except the small-scale base,
+few-shot, CAA and ITI cells, which are the producing scripts' stored aggregates. Not covered by per-item
+records: the de-overlapped SFT retrain (its Table 3 robustness row reports the archived summary values),
+and the CLC cells of cc-union and cchyb in Table 7. Each printed value is the mean over that run's stored
+rows, under the convention of its producing script; the stored-summaries of some July runs differ from
+their final checkpoints by up to 0.005 (resumed appends), and the printed values follow the checkpoints.
 
 ## Conventions of the rerun cells
 
@@ -101,12 +104,15 @@ probe rows (292-300), and the attribution cells as sums over the 600 sides.
 ## Reusing the evaluation on your own data
 
 `evaluate_example.py --mine answers.json` applies the paper's three separation axes to your own
-procedure text: give it your gold references, the references of a confusable wrong branch and the
-mandated precondition lines, plus any answers you want to compare, and it reports citation recall,
-wrong-branch citations and mandated-line coverage per answer - item by item, never merged into one
-score. The precondition judge of the paper is not part of the example; for precondition coverage on
-your own data, supply per-line verdicts from your own judge or annotator and combine them with
-`precondition_recall` and `bootstrap_ci` from `scoring_rules.py`.
+procedure text. You supply everything: the gold references of your procedure, the references of a
+confusable wrong branch, the mandated precondition lines, and the answers to compare. It reports
+citation recall, wrong-branch citations, and a LEXICAL hit/miss on the mandated lines - per answer,
+item by item, never merged into one score. The lexical hit is not semantic coverage: an answer that
+mentions a line but contradicts it still counts as a hit. For precondition coverage in the paper's
+sense, supply per-line verdicts (COVERED / NOT_COVERED / UNSURE) from your own judge or annotator
+and aggregate them with `precondition_recall` and `bootstrap_ci` from `scoring_rules.py`. The tool
+does not build a benchmark from raw source documents - that step needs the licensed manuals and is
+not part of this package.
 
 ## Licence
 

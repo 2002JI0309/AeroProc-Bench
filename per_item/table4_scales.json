@@ -23,7 +23,7 @@
     "source_record": "baseline_iti_Qwen2.5-0.5B-Instruct_a1.0_backup.json"
    },
    "cc": {
-    "value": 0.427186,
+    "value": 0.430522,
     "per_item": {
      "095e0f671e4483f0": 0.176471,
      "11ce2e7c84d57b22": 1.0,
@@ -263,7 +263,7 @@
      "e6cd883f7c36620c": 0.5,
      "ccb6ecbd6e0649d7": 0.052632
     },
-    "source_record": "baseline_context_contrast_Qwen2.5-0.5B-Instruct_n240.ckpt.jsonl"
+    "source_record": "baseline_context_contrast_Qwen2.5-0.5B-Instruct_n240.ckpt.jsonl (value: stored summary)"
    },
    "DoLa": {
     "value": 0.0,
@@ -774,7 +774,7 @@
     "source_record": "baseline_iti_Qwen2.5-1.5B-Instruct.json"
    },
    "cc": {
-    "value": 0.361527,
+    "value": 0.361446,
     "per_item": {
      "095e0f671e4483f0": 0.176471,
      "11ce2e7c84d57b22": 1.0,
@@ -1014,7 +1014,7 @@
      "e6cd883f7c36620c": 0.45,
      "ccb6ecbd6e0649d7": 0.0
     },
-    "source_record": "baseline_context_contrast_Qwen2.5-1.5B-Instruct_n240.ckpt.jsonl"
+    "source_record": "baseline_context_contrast_Qwen2.5-1.5B-Instruct_n240.ckpt.jsonl (value: stored summary)"
    },
    "DoLa": {
     "value": 0.237864,

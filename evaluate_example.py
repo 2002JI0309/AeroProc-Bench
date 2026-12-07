@@ -15,6 +15,7 @@ merging them into one score.
 """
 import argparse
 import json
+import re
 import os
 import sys
 from pathlib import Path
@@ -62,16 +63,15 @@ def evaluate(answer, gold_refs, wrong_refs):
 
 
 def _restates(line, ans):
-    """A mandated line counts as restated when the answer carries the line's content words in order
-    (a case-insensitive longest-substring check on the normalised words)."""
+    """A mandated line counts as restated when the answer carries every content word of the line
+    (order-free, on whole-word boundaries). A lexical test, NOT a semantic one: it does not know
+    that an answer contradicting the line still 'mentions' it. Semantic coverage needs per-line
+    verdicts from a judge or annotator; feed those to scoring_rules.precondition_recall instead."""
     words = [w for w in "".join(c if c.isalnum() else " " for c in line.lower()).split() if len(w) > 2]
-    norm = "".join(c if c.isalnum() else " " for c in ans.lower())
-    i = 0
+    norm = " " + "".join(c if c.isalnum() else " " for c in ans.lower()) + " "
     for w in words:
-        j = norm.find(w, i)
-        if j < 0:
+        if not re.search(r"(?<![a-z0-9])" + re.escape(w) + r"(?![a-z0-9])", norm):
             return False
-        i = j + len(w)
     return bool(words)
 
 
@@ -90,8 +90,8 @@ def run_fictional():
             print(f"    WRONG-BRANCH citations  {wrong_in}   <- invisible to citation recall")
         else:
             print(f"    wrong-branch citations  none")
-        hits = [1.0 if _restates(line, ans) else 0.0 for line in FICTION["mandated_lines"]]
-        print(f"    mandated lines restated {precondition_recall(hits):.2f}")
+        hits = [_restates(line, ans) for line in FICTION["mandated_lines"]]
+        print(f"    mandated lines restated {sum(hits)}/{len(hits)}")
         for line, h in zip(FICTION["mandated_lines"], hits):
             print(f"      {'ok      ' if h else 'MISSING '} {line[:66]}...")
     print("\nWhat the citation score alone would say: A and B are equivalent.")
@@ -112,7 +112,8 @@ def run_mine(path):
         if wrong_in:
             print(f"    WRONG-BRANCH citations: {wrong_in}")
         for line in d.get("mandated_lines", []):
-            print(f"    mandated line {'restated' if line.lower()[:30] in ans.lower() else 'MISSING'}: {line[:60]}...")
+            print(f"    mandated line {'lexical hit' if _restates(line, ans) else 'no lexical hit'}: {line[:60]}...")
+        print("    (lexical hits are not semantic coverage; supply per-line judge verdicts for SEF)")
         print()
 
 
