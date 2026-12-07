@@ -78,16 +78,15 @@ estimates are unaffected.
 ## Coverage and version
 
 This folder is the artifact of the Knowledge-Based Systems submission; the manuscript's data-availability
-statement refers to the repository state tagged v1.0-submission (7 December 2026). Per-item records back every cell of
-Tables 3, 5 and 6; of Table 7, the SEF, CEF, CLC and XFA columns (its non-gold-citation column reports
-the archived per-item values of a 68-item scoring subset); and of Table 4 except the small-scale base,
-few-shot, CAA and ITI cells, which are the producing scripts' stored aggregates. Not covered by per-item
-records: the de-overlapped SFT retrain (its Table 3 robustness row reports the archived summary values),
-and the CLC cells of cc-union and cchyb in Table 7. Each printed value is the mean over that run's stored
-rows, under the convention of its producing script; the stored-summaries of some July runs differ from
-their final checkpoints by up to 0.005 (resumed appends), and the printed values follow the checkpoints.
-`recompute_tables.py` reproduces the results these records support; the cells released only as archived
-summaries (listed above) are printed as such and sit outside its recomputation.
+statement refers to the repository state tagged v1.0-submission (7 December 2026). The public artifact
+provides item-level scores for selected results and archived aggregates for others. The aggregate-only
+cells are the small-scale base, few-shot, CAA, ITI and cc cells of Table 4, the de-overlapped SFT row's
+CEF/CLC/XFA values (Table 3 robustness row), and the cc-union and cchyb CLC cells and the non-gold-citation
+column (computed on the 68-item precondition subset) of Table 7. Each printed value is the mean over that
+run's stored rows, under the convention of its producing script; the stored-summaries of some July runs
+differ from their final checkpoints by up to 0.005 (resumed appends), and the printed values follow the
+checkpoints. `recompute_tables.py` recomputes the results supported by the released records; the
+aggregate-only cells are printed as such and sit outside its recomputation.
 
 ## Conventions of the rerun cells
 

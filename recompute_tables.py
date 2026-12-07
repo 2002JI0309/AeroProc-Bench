@@ -229,4 +229,5 @@ cfr = J("cross_domain_cfr", "cfr_probe_set.json")
 for m, v in cfr["scores"].items():
     print(f"  {m:<16} mean CFR citation recall {v['mean_cfr_cef']:.3f}  (n = {v['n']})")
 print()
-print("All values above are recomputed from this package; compare with Tables 3-7 of the paper.")
+print("Values above are recomputed from this package where the released records support them;")
+print("cells marked [aggregate] report archived summary values. Compare with Tables 3-7 of the paper.")
