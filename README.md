@@ -78,7 +78,7 @@ estimates are unaffected.
 ## Coverage and version
 
 This folder is the artifact of the Knowledge-Based Systems submission; the manuscript's data-availability
-statement refers to this state of the repository (7 December 2026). Per-item records back every cell of
+statement refers to the repository state tagged v1.0-submission (7 December 2026). Per-item records back every cell of
 Tables 3, 5 and 6; of Table 7, the SEF, CEF, CLC and XFA columns (its non-gold-citation column reports
 the archived per-item values of a 68-item scoring subset); and of Table 4 except the small-scale base,
 few-shot, CAA and ITI cells, which are the producing scripts' stored aggregates. Not covered by per-item

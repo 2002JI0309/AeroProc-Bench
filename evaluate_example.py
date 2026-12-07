@@ -95,7 +95,8 @@ def run_fictional():
         for line, h in zip(FICTION["mandated_lines"], hits):
             print(f"      {'ok      ' if h else 'MISSING '} {line[:66]}...")
     print("\nWhat the citation score alone would say: A and B are equivalent.")
-    print("What the separation shows: A works the wrong causal branch and drops a mandate; B does neither.")
+    print("What the separation shows: A works the wrong causal branch and misses both mandates; B stays on the")
+    print("right branch but still misses one of the two - visible only on the axes the citation score does not measure.")
 
 
 def run_mine(path):
